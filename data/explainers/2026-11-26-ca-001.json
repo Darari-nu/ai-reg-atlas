@@ -1,0 +1,61 @@
+{
+  "id": "2026-11-26-ca-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-11-29T02:24:45Z",
+  "record_id": "2026-11-26-ca-001",
+  "source_kind": "official",
+  "published_at": "2026-11-29T02:24:45Z",
+  "headline": "カナダ政府、AI計算資源支援ファンドを7億ドル増額",
+  "lead": "カナダ政府は2026年11月26日、AIコンピュート・アクセス・ファンドに7億ドルを追加すると発表しました。ファンドの総額は10億ドルになります。あわせて、ヘルスケア・ライフサイエンス分野の公募を始め、45社への支援も公表しました。これは規制ではなく、中小企業向けの支援策です。",
+  "facts": [
+    {
+      "text": "カナダ政府は、国家AI戦略「AI for All」の下で、AIコンピュート・アクセス・ファンドに7億ドルを投じる次の段階を発表しました。",
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html"
+    },
+    {
+      "text": "今回の追加は、主権型AI計算資源戦略による当初の3億ドルに上積みするもので、ファンドの総額は10億ドルになります。",
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html"
+    },
+    {
+      "text": "ファンドは、カナダの中小企業が高性能な計算資源を使うための費用を補助し、AI製品の試験、展開、拡大、商業化を支えます。",
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html"
+    },
+    {
+      "text": "最初の重点公募はヘルスケア・ライフサイエンス分野で、申請はすでに受け付けが始まっています。",
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html"
+    },
+    {
+      "text": "当初の段階では45社に5,200万ドル超の支援が決まり、支援の約束額は89社で1億1,800万ドル超になりました。",
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html"
+    },
+    {
+      "text": "次の段階では、カナダ国内の主権型計算資源の優先、対象範囲の拡大、費用分担の水準の見直しが変更点とされています。",
+      "source_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html"
+    }
+  ],
+  "who_is_affected": "カナダでAI製品を開発する中小企業が主な対象とみられます。ヘルスケアやライフサイエンスの事業者は、最初の公募の対象になる場合があります。カナダ国内で計算資源を提供する事業者にも、需要が増える場合があります。",
+  "japan_impact": "日本の会社が直接受ける義務は、資料からは読み取れません。カナダに子会社や拠点がある場合は、申請資格をプログラムガイドで確認するとよいでしょう。カナダの取引先がこの補助を使うと、計算資源の調達先がカナダ国内の事業者に寄る場合があります。日本から計算資源を提供する会社は、この動きを注視するとよいでしょう。",
+  "next_steps": "資料によると、ヘルスケア・ライフサイエンス分野の申請はすでに受付中です。申請の資格や方法は、ファンドのページとプログラムガイドで確認できます。締切日や他分野の公募の予定は、資料に書かれていません。今後ほかの重点分野の公募が出るかどうかは、推測の域を出ません。",
+  "unknowns": [
+    "申請の締切日",
+    "外国資本の企業やカナダ拠点を持つ外国企業の申請資格",
+    "変更後の費用分担の具体的な割合",
+    "主権型計算資源を使わない場合の扱い",
+    "ヘルスケア以外の重点分野と公募の時期"
+  ],
+  "glossary": [
+    {
+      "term": "AIコンピュート・アクセス・ファンド",
+      "explanation": "カナダの中小企業がAI開発に使う計算資源の費用を補助する政府の資金枠です。"
+    },
+    {
+      "term": "主権型AI計算資源",
+      "explanation": "カナダ国内で所有、運用、管理される計算資源のことです。"
+    },
+    {
+      "term": "AI for All",
+      "explanation": "カナダの国家AI戦略の名称です。"
+    }
+  ]
+}

@@ -1,92 +1,4 @@
 {
-  "https://www.soumu.go.jp/menu_news/gyouji/02ryutsu06_04000263.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.federalregister.gov/documents/2026/10/29/2026-22112/eunice-kennedy-shriver-national-institute-of-child-health-and-human-development-notice-of-meeting": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.federalregister.gov/documents/2026/10/29/2026-22047/request-for-information": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://e.vnexpress.net/news/tech/tech-news/nus-scientists-develop-world-s-first-washable-touchscreen-woven-into-clothing-5138271.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://e.vnexpress.net/news/tech/tech-news/world-s-best-airport-becomes-first-to-earn-international-digital-identity-certification-5138212.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://e.vnexpress.net/news/tech/enterprises/tesla-begins-hiring-in-vietnam-5138187.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01toukei08_01000356.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01toukei04_01000307.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01kiban07_02000134.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01kiban07_02000133.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00309.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001290.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12601": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12600": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12597": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12596": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-kachchh-area-including": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.ey.gov.tw/Page/9277F759E41CCD91//759ee580-119f-4bd2-8b9d-0a1a45b4aa7d": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.ey.gov.tw/Page/9277F759E41CCD91//5290e58c-af6c-4052-870d-884d8ddb68a1": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.ey.gov.tw/Page/9277F759E41CCD91//f1ff74a8-06f3-45cc-b901-c63fce7d624c": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.ey.gov.tw/Page/9277F759E41CCD91//9cadd6c0-cde2-48c0-8aa8-a11e462e1b5d": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
-  "https://www.ey.gov.tw/Page/9277F759E41CCD91//13a268ad-c0cd-419f-b4a9-0527c6ac0506": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-10-30"
-  },
   "https://www.federalregister.gov/documents/2026/10/30/2026-22174/accreditation-innovation-and-modernization-the-secretarys-recognition-of-accrediting-agencies": {
     "verdict": "triage-irrelevant",
     "date": "2026-10-31"
@@ -6182,5 +6094,105 @@
   "http://en.kremlin.ru/acts/news/81361": {
     "verdict": "triage-irrelevant",
     "date": "2026-11-29"
+  },
+  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi04_01000089.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.pm.gov.au/media/recognising-bravery-bondi-terror-attack": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/how-three-generations-of-us-family-built-7-2b-tech-business-without-loss-in-108-years-5149733.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/jensen-huang-to-face-us-lawmakers-from-both-parties-after-returning-to-nvidia-amid-china-spy-scandal-5150180.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.bloomberg.com/jp/news/articles/2026-11-30/TP39OHKJH6V500": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.cac.gov.cn/hdfw/A0938index_1.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.cac.gov.cn/gzzt/ztzl/A092001index_1.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.cac.gov.cn/2026-11/27/c_1797537998706695.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.cac.gov.cn/2026-11/27/c_1797537998599677.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.cac.gov.cn/2026-11/27/c_1797536668617190.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.cac.gov.cn/2026-11/26/c_1797453575920530.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-solan-himachal-pradesh-himachal-upbhokta-sanrakchan": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://mst.gov.vn/doan-dbqh-tinh-quang-ngai-tiep-xuc-cu-tri-tang-qua-va-cham-soc-suc-khoe-nguoi-dan-tai-kon-dao-va-dak-to-197261129095626064.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://mst.gov.vn/ung-dung-tri-tue-nhan-tao-trong-du-bao-mua-lon-canh-bao-nguy-co-ngap-ung-tai-dong-bang-song-cuu-long-197261127235603075.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://mst.gov.vn/cong-nghe-thu-gom-xu-ly-va-tai-su-dung-nuoc-tai-dong-bang-song-cuu-long-197261127235019988.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://mst.gov.vn/phat-trien-ung-dung-di-dong-canh-bao-thien-tai-den-nguoi-dan-dong-bang-song-cuu-long-197261128001321426.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://mst.gov.vn/nang-cao-ky-nang-so-giup-nguoi-dan-chu-dong-phong-tranh-thien-tai-197261128000913766.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://mst.gov.vn/doi-moi-noi-dung-truyen-thong-so-huong-dan-nguoi-dan-ung-pho-voi-thien-tai-19726112800234842.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.sanews.gov.za/south-africa/idac-oversight-office-fields-320-complaints-17-under-active-investigation": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.sanews.gov.za/south-africa/transport-minister-urges-provinces-reverse-road-deaths": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.sanews.gov.za/south-africa/zero-tolerance-transport-minister-vows-crackdown-reckless-holiday-drivers": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.sanews.gov.za/south-africa/transport-department-launch-festive-season-road-safety-campaing": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.sanews.gov.za/south-africa/sars-backs-government-drive-deploy-ai-improved-public-services": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
+  },
+  "https://www.sanews.gov.za/south-africa/sp-upgrades-south-africa-moving-country-closer-investment-grade": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-11-30"
   }
 }

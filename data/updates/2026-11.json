@@ -1168,5 +1168,95 @@
       "https://www.medianama.com/2026/11/223-uk-cma-ai-agent-user-control-meta-muse-launch/"
     ],
     "country_anchor": "/country/uk/#axis-transparency"
+  },
+  {
+    "id": "2026-11-30-ca-001",
+    "date": "2026-11-30",
+    "country": "ca",
+    "axis": "transparency",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "カナダプライバシー委員会、脆弱層に対するAIのプライバシー影響に関する勧告を公表",
+    "summary": {
+      "what": "AIが女性や性的少数者等に与えるプライバシー影響の緩和策に関する意見書を議会委員会に提出した",
+      "who": "カナダプライバシー委員会（OPC）",
+      "when_impact": "2026年11月30日公表"
+    },
+    "detail": "カナダプライバシー委員会のフィリップ・デュフレヌ（Philippe Dufresne）委員長は、下院女性地位常任委員会（FEWO）のAIの影響に関する調査に対し、AIツールにおけるプライバシー保護の組み込みが女性や少女、2SLGBTQIA+の個人に対する悪影響の緩和に役立つとする意見書を提出した。委員会への提出日は11月25日。委員長は、AIバイアス、AI生成推論、ディープフェイクを含む合成コンテンツの3つのリスク要因を指摘し、組織に対して差別的取扱いの防止、不適切なプロファイリングを避けること、非同意の性的画像等の生成防止に向けた個人情報利用の回避を求めている。",
+    "so_what": "AI開発・利用企業は、バイアス防止、不適切なプロファイリングの回避、非同意の性的ディープフェイク生成防止などのプライバシーリスク対策を求められる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Privacy Commissioner of Canada shares advice on mitigating negative privacy impacts of AI on vulnerable groups",
+    "publication_date": "2026-11-30",
+    "discovered_at": "2026-12-01",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261130_01/"
+    ],
+    "country_anchor": "/country/ca/#axis-transparency"
+  },
+  {
+    "id": "2026-11-30-kr-001",
+    "date": "2026-11-30",
+    "country": "kr",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "other",
+    "source_kind": "official",
+    "title": "個人情報保護委員会、職員のAI活用による業務改善コンテストを開催",
+    "summary": {
+      "what": "個人情報保護委員会が職員によるAI業務改善コンテストの表彰式を実施",
+      "who": "個人情報保護委員会",
+      "when_impact": "2026年11月30日に受賞6作品を発表"
+    },
+    "detail": "個人情報保護委員会は11月30日、政府서울청사에서 직원들이 업무 개선을 위해 직접 개발한 인공지능(AI) 시제품 중 6개 우수 제품を 선정하고 시상했다. '개인정보위 업무혁신 바이브코딩 챌린지'には総15개 팀이 참가했으며, 11월 27일에 열린 본선을 통해 수상 순위가 결정됐다. 今回の取り組みは、自発的研究モイム「個人情報 AX エンジン룸」の活動成果を共有し、職員のAI活用を拡散するために開催された。",
+    "so_what": "行政機関内部のAI活用推進に関する取り組みであり、直接的な企業のAIコンプライアンス義務への影響はない。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "South Korea PIPC internal implementation of AI tools for administrative improvement",
+    "publication_date": "2026-11-30",
+    "discovered_at": "2026-12-01",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12678"
+    ],
+    "country_anchor": "/country/kr/#updates"
+  },
+  {
+    "id": "2026-11-30-br-001",
+    "date": "2026-11-30",
+    "country": "br",
+    "axis": "transparency",
+    "change_type": "other",
+    "legal_stage": "other",
+    "source_kind": "official",
+    "title": "ブラジル下院科学技術委員会、アルゴリズムの透明性などを議論する公聴会を開催へ",
+    "summary": {
+      "what": "デジタルプラットフォームのアルゴリズム透明性や選挙広告に関する公聴会の開催",
+      "who": "下院科学技術イノベーション委員会（CCT）およびファウスト・ピナト議員",
+      "when_impact": "2026年11月30日公表、同年12月2日開催"
+    },
+    "detail": "ブラジル下院の科学技術イノベーション委員会（CCT）は、ファウスト・ピナト議員の要請に基づき、プラットフォーム上のアルゴリズムの透明性、政治・選挙広告、コンテンツモデレーションを議論する公聴会を12月2日に開催すると発表した。議論では、プラットフォームによる政治広告の識別方法、自動化されたコンテンツブロックの基準、選挙関連の広告主や資金の追跡可能性、自動化の兆候を示すアカウントに関する技術文書などが取り上げられる予定である。",
+    "so_what": "ブラジルにおけるプラットフォーム上のコンテンツモデレーションや政治広告の透明性確保に向けた議論の動向を注視する。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Brazil committee discusses algorithm transparency and content moderation on digital platforms",
+    "publication_date": "2026-11-30",
+    "discovered_at": "2026-12-01",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais"
+    ],
+    "country_anchor": "/country/br/#axis-transparency"
   }
 ]

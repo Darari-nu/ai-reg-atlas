@@ -1,0 +1,65 @@
+{
+  "id": "2026-11-30-br-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-01T10:24:11Z",
+  "record_id": "2026-11-30-br-001",
+  "source_kind": "official",
+  "published_at": "2026-12-01T10:24:11Z",
+  "headline": "ブラジル下院委員会、アルゴリズム透明性の公聴会を開催",
+  "lead": "ブラジル下院の科学技術イノベーション委員会（CCT）が、2026年12月2日に公聴会を開きます。議題はアルゴリズムの透明性、政治・選挙広告、コンテンツモデレーションです。法律の制定や改正ではなく、議論の場の告知です。",
+  "facts": [
+    {
+      "text": "ブラジル下院の科学技術イノベーション委員会は、12月2日（水）9時30分から、13号プレナリオで公聴会を開きます。",
+      "source_url": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais"
+    },
+    {
+      "text": "この公聴会は、ファウスト・ピナト議員（União-SP）の要請によるものです。",
+      "source_url": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais"
+    },
+    {
+      "text": "公聴会は、プラットフォームが政治広告を見分ける方法、投稿の監視方法、コンテンツ規則の運用方法を明らかにすることを目的とします。",
+      "source_url": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais"
+    },
+    {
+      "text": "議員は、リオデジャネイロ連邦大学のNetLabが、7月から9月にMetaの各サービスで選挙関連広告1,613件を確認したと説明しています。",
+      "source_url": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais"
+    },
+    {
+      "text": "議員によると、Metaは連邦検察庁に対し、10月1日から5日に206,910件を自動的にブロックしたと報告しました。",
+      "source_url": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais"
+    },
+    {
+      "text": "公聴会では、IriaのNota Técnica 03/2026も扱います。同文書は3万3千超のアカウントのうち約24%に自動化の可能性を示す指標があるとしています。",
+      "source_url": "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais"
+    }
+  ],
+  "who_is_affected": "直接の対象は、ブラジルで広告やSNSを運営するプラットフォーム事業者です。ブラジルで政治広告や選挙関連の広告を出す広告主にも、関係する場合があります。ただし、今回は義務が定まったわけではありません。",
+  "japan_impact": "日本企業がブラジルでSNSや広告サービスを提供する場合、今後の議論に関心を持つとよいでしょう。広告主の情報開示や自動ブロックの基準、人による見直しの仕組みが論点です。自社の運用がどこまで説明できるか、整理しておくとよいでしょう。ブラジルの取引先や広告代理店の対応も、確認するとよいでしょう。",
+  "next_steps": "資料によると、公聴会は2026年12月2日に開かれます。その後の法案化や規則づくりの予定は、資料に書かれていません。推測ですが、公聴会の内容が今後の議論の材料になる可能性があります。公聴会の結果や、議員の追加の動きを確認するとよいでしょう。",
+  "unknowns": [
+    "公聴会に招かれた人や団体の顔ぶれ（本文では別ページに案内されています）",
+    "公聴会の後に法案や規則が作られるかどうか",
+    "新しい義務や罰則が設けられるかどうか",
+    "日本企業を含む海外事業者が対象になる範囲",
+    "NetLabやIriaの調査結果の正確さ（本文は議員の説明として紹介しています）"
+  ],
+  "glossary": [
+    {
+      "term": "コンテンツモデレーション",
+      "explanation": "プラットフォームが投稿や広告を確認し、規則に沿って削除や制限をする運用のことです。"
+    },
+    {
+      "term": "公聴会（audiência pública）",
+      "explanation": "委員会が関係者や専門家から意見を聞く場です。それ自体が法的な拘束力を持つものではありません。"
+    },
+    {
+      "term": "NetLab",
+      "explanation": "リオデジャネイロ連邦大学（UFRJ）の研究機関で、本文では広告の調査を行ったと紹介されています。"
+    },
+    {
+      "term": "Iria",
+      "explanation": "ブラジルの団体「AI規制のためのブラジル研究所」の略称で、Nota Técnica 03/2026を出しています。"
+    }
+  ]
+}

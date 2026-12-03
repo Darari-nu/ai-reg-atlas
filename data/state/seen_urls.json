@@ -1,164 +1,4 @@
 {
-  "https://e.vnexpress.net/news/tech/personalities/how-german-billionaire-skipped-college-and-learned-robotics-on-youtube-to-build-7b-company-5138827.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://e.vnexpress.net/news/tech/tech-news/world-s-best-airport-upgrades-ai-surveillance-to-spot-runway-debris-as-small-as-4-cm-5139043.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/no-more-chores-the-female-tsinghua-graduate-behind-dreame-s-push-to-automate-housework-5139081.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/no-point-professor-at-world-s-top-10-university-stops-grading-homework-for-accuracy-amid-ai-use-5137994.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/chinese-professor-challenges-world-to-solve-1-000-math-problems-offers-cash-rewards-5138378.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://e.vnexpress.net/news/tech/vietnam-needs-smart-infrastructure-to-boost-competitiveness-wef-expert-5138933.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://e.vnexpress.net/news/tech/tech-news/indonesia-warns-undersea-cable-cuts-could-threaten-80-of-singapore-s-internet-connectivity-5138869.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.politico.eu/article/eu-quantum-act-boost-europe-tech-competitiveness/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.wam.ae/en/article/c31bwl4-ministry-finance-federal-authority-for-government": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.spa.gov.sa/en/N2480268": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.milliyet.com.tr/haberleri/bilgi-teknolojileri-ve-iletisim-kurumu": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01kanbo01_02001186.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001279.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/10/government-of-canada-to-promote-trade-and-investment-with-sweden-and-northern-europe.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.sanews.gov.za/south-africa/natjoints-ready-safeguard-local-government-elections": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.sanews.gov.za/south-africa/weather-alerts-issued-ahead-special-voting": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.sanews.gov.za/south-africa/natjoints-no-campaigning-permitted-voting-day": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.sanews.gov.za/south-africa/iec-assures-readiness-special-votes-and-voting-day": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.sanews.gov.za/south-africa/special-voters-urged-remain-home-until-iec-officials-arrive": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.sanews.gov.za/south-africa/gcis-welcomes-appointment-new-director-general": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.sanews.gov.za/south-africa/gauteng-reports-progress-implementing-gbvf-directives": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.sanews.gov.za/south-africa/electoral-commission-hold-media-briefing-ahead-special-votes": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.sanews.gov.za/south-africa/lge-2026-call-peaceful-free-elections": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://www.sanews.gov.za/south-africa/eskom-confirms-retirement-calib-cassim": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-president-akpabio-urges-germany-to-convert-diplomatic-ties-into-industrial-powerhouse/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/author/maliyu/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-president-akpabio-calls-for-unity-bags-arewa-par-excellence-award/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/category/news/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/category/the-senate/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-plenary-highlights-for-october-28-2026/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/bill-to-transform-nilds-into-west-african-university-scales-first-reading/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-confirms-7-frc-board-nominees-appointed-by-president-tinubu/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-committee-clears-nominees-for-national-human-rights-commission-board/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-president-akpabio-urges-african-self-reliance-in-defence/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-demands-immediate-military-and-security-crackdown-following-tragic-taraba-banditry-attacks/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-receives-executive-bill-on-transfer-of-nigerians-jailed-abroad/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-passes-bill-to-jail-oil-polluters-and-impose-heavier-fines-to-protect-niger-delta-environment/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-receives-executive-bill-on-transfer-of-convicted-offenders/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/senate-vows-state-police-law-enactment-before-year-end/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
-  "https://naltf.gov.ng/speaker-abbas-to-present-10th-house-scorecard-tinubus-achievements-at-monday-media-briefing/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-02"
-  },
   "https://www.pm.gov.au/media/chogm-joint-forums-and-side-events-official-launch": {
     "verdict": "triage-irrelevant",
     "date": "2026-11-03"
@@ -6270,5 +6110,109 @@
   "https://naltf.gov.ng/reps-urge-federal-action-on-abandoned-ondo-projects-to-avert-oil-production-disruption/": {
     "verdict": "triage-irrelevant",
     "date": "2026-12-01"
+  },
+  "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000529.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_yukoriyo/02kiban09_04000752.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.pm.gov.au/media/victoria-cross-australia-mr-david-hore-0": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.pm.gov.au/media/victoria-cross-australia-mr-david-hore": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://sabq.org/article/25qnbbt": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12679": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12678": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.camara.leg.br/noticias/1325185-especialistas-apontam-irregularidades-na-veiculacao-de-conteudos-nas-redes-sociais-durante-campanha-eleitoral-deste-ano": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.camara.leg.br/noticias/1325194-camara-aprova-prorrogacao-de-regra-que-facilita-financiamentos-a-inovacao-pelo-bndes": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.oaic.gov.au/news/speeches/government-tech-day": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.gov.kz/memleket/entities/maidd/press/news/details/1341521?lang=en": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.gov.kz/org/maidd/press/news/details/1341521?lang=en": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://minciencias.gov.co/sala_de_prensa/colombia-indice-global-innovacion-cauce-2026": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://minciencias.gov.co/sala_de_prensa/talento-cientifico-regiones-colombia": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://sedeelectronica.sic.gov.co/noticias/la-sic-designa-los-organismos-autorizados-de-verificacion-metrologica-oavm-para-balanzas-y-surtidores-de-combustible-liquido": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.senado.gob.ar/prensa/24691/noticias": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.senado.gob.ar/prensa/24683/noticias": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "https://www.senado.gob.ar/prensa/24682/noticias": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "http://en.kremlin.ru/acts/news/81401": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "http://en.kremlin.ru/acts/news/81393": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "http://en.kremlin.ru/acts/news/81392": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "http://en.kremlin.ru/acts/news/81389": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "http://en.kremlin.ru/acts/news/81390": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "http://en.kremlin.ru/acts/news/81395": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "http://en.kremlin.ru/acts/news/81405": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
+  },
+  "http://en.kremlin.ru/acts/news/81408": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-03"
   }
 }

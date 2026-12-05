@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-03-in-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-05T03:00:59Z",
+  "record_id": "2026-12-03-in-001",
+  "source_kind": "media",
+  "published_at": "2026-12-05T03:00:59Z",
+  "headline": "インド準備銀行、AIのモデルリスク管理指針を確定",
+  "lead": "インド準備銀行（RBI）は2026年12月3日、モデルリスク管理の指針を確定しました。銀行やNBFCなどの金融機関は、AIの安全対策を整える必要があります。キルスイッチや人間による監督、エージェント型AIの権限制限などが盛り込まれています。",
+  "facts": [
+    {
+      "text": "RBIは2026年12月3日に「Guidance on Regulatory Principles for Model Risk Management, 2026」を確定し、規制対象機関にAIモデルの安全対策を求めています。",
+      "source_url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+    },
+    {
+      "text": "指針の対象は、商業銀行、小規模金融銀行、決済銀行、協同組合銀行、地方農村銀行、全階層のNBFC、全インド金融機関、資産再construction会社、信用情報会社です。",
+      "source_url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+    },
+    {
+      "text": "取締役会が承認するモデルリスク管理方針を、社内開発か第三者提供かを問わず、AIを含むすべてのモデルに適用する必要があります。",
+      "source_url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+    },
+    {
+      "text": "高リスクモデルと生成AIモデルの承認は、モデルリスク管理委員会などの上級管理職の委員会が担います。",
+      "source_url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+    },
+    {
+      "text": "人間による監督として、ヒューマン・イン・ザ・ループまたはヒューマン・オン・ザ・ループ、定期的な出力の確認、キルスイッチを含む停止の仕組みが求められています。",
+      "source_url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+    },
+    {
+      "text": "エージェント型AIには、利用範囲の定義、行動の制限、最小権限のアクセス、行動の追跡可能性、定期的なアクセス確認が求められています。",
+      "source_url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+    },
+    {
+      "text": "顧客と対話するモデルでは、AIとの対話であることの開示、限界の説明、要請時に人が対応する選択肢の提供が求められています。",
+      "source_url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+    }
+  ],
+  "who_is_affected": "インドで規制を受ける銀行やNBFCなどの金融機関が対象です。AIモデルを提供するベンダーも、取引先の金融機関から検証への協力を求められる場合があります。",
+  "japan_impact": "インドに拠点を持つ日本の金融機関やその子会社は、対象となるかどうかの確認が必要です。対象の場合は、AIの管理方針や停止の仕組みを点検するとよいでしょう。インドの金融機関へAIを提供する日本企業は、文書提供や監査権、検証への対応を求められる場合があります。顧客向けチャットボットを使う場合も、AI利用の開示と人による対応窓口を確認するとよいでしょう。",
+  "next_steps": "施行日や対応期限は、資料には書かれていません。推測ですが、各機関は方針の策定や承認体制の整備を進めると考えられます。RBIの原文で対象と要件を確認するとよいでしょう。",
+  "unknowns": [
+    "指針の施行日や、対応を終える期限",
+    "違反した場合の罰則や監督上の措置",
+    "外資系金融機関の現地拠点が対象になる範囲の詳細",
+    "高リスクモデルの分類基準の具体的な内容",
+    "AIベンダーなど、規制対象外の事業者への直接の義務の有無"
+  ],
+  "glossary": [
+    {
+      "term": "エージェント型AI",
+      "explanation": "ツールやシステムを自ら呼び出し、行動を始めたり実行したりできるAIです。"
+    },
+    {
+      "term": "NBFC",
+      "explanation": "非銀行系金融会社のことで、銀行免許を持たずに貸付などを行う会社です。"
+    },
+    {
+      "term": "キルスイッチ",
+      "explanation": "AIを緊急時に止めたり無効にしたりする仕組みです。"
+    },
+    {
+      "term": "最小権限アクセス",
+      "explanation": "AIに、必要な範囲の権限だけを与える考え方です。"
+    },
+    {
+      "term": "プロンプトインジェクション",
+      "explanation": "悪意ある指示を入力して、AIの動作を不正に操作する攻撃です。"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-04-za-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-05T03:00:59Z",
+  "record_id": "2026-12-04-za-001",
+  "source_kind": "media",
+  "published_at": "2026-12-05T03:00:59Z",
+  "headline": "南アフリカの金融3当局、AI統治の討議文書を公表",
+  "lead": "南アフリカの金融業界行為規制庁（FSCA）、健全性規制庁（PA）、南アフリカ準備銀行は、2026年12月1日に金融分野のAI討議文書を公表しました。文書は11の考慮事項を示し、意見を募っています。書面での意見は2027年2月26日まで受け付けています。",
+  "facts": [
+    {
+      "text": "FSCA、PA、南アフリカ準備銀行は2026年12月1日に、金融分野のAIの統治と規制の考慮事項に関する討議文書を公表しました。",
+      "source_url": "https://techcentral.co.za/regulators-ai-south-africa-financial-sector/289119/"
+    },
+    {
+      "text": "文書は11の考慮事項を示しており、書面での意見提出は2027年2月26日に締め切られます。",
+      "source_url": "https://techcentral.co.za/regulators-ai-south-africa-financial-sector/289119/"
+    },
+    {
+      "text": "当局は、この文書が規則を定めるものではなく、規制対応が必要ない項目もありうると述べ、実際の対応は別の正式な意見募集を経るとしています。",
+      "source_url": "https://techcentral.co.za/regulators-ai-south-africa-financial-sector/289119/"
+    },
+    {
+      "text": "文書は、少数のAI提供者への依存がシステム全体の集中リスクを生むか、外部委託の枠組みがAI特有のリスクに対応できているかを問うています。",
+      "source_url": "https://techcentral.co.za/regulators-ai-south-africa-financial-sector/289119/"
+    },
+    {
+      "text": "ほかの考慮事項には、高・中・低の3段階のリスク分類、責任者の明確化、大規模言語モデルとエージェント型AIへのモデルリスク管理の拡張、透明性と説明可能性が含まれます。",
+      "source_url": "https://techcentral.co.za/regulators-ai-south-africa-financial-sector/289119/"
+    },
+    {
+      "text": "意見の提出は、金融機関、業界団体、技術提供者、学者、市民団体、個人に開かれています。",
+      "source_url": "https://techcentral.co.za/regulators-ai-south-africa-financial-sector/289119/"
+    }
+  ],
+  "who_is_affected": "南アフリカの銀行、保険会社、年金基金などの金融機関が主な対象になる場合があります。AIを外部ベンダーに頼る小規模な機関や、金融機関にAIを提供するITベンダーにも関わる場合があります。",
+  "japan_impact": "南アフリカに拠点や顧客を持つ日本の金融機関やITベンダーは、討議内容を確認するとよいでしょう。自社AIを現地金融機関に提供している場合は、集中リスクや説明可能性への問いが将来の取引条件に響く場合があります。意見提出は技術提供者にも開かれているため、提出を検討する余地があります。",
+  "next_steps": "資料に書かれた予定は、2027年2月26日の意見締め切りです。当局は、規制対応を行う場合は別の正式な意見募集を経るとしています。国のAI政策の改訂も考慮して次の手順を決めるとしています。施行日は資料にありません。",
+  "unknowns": [
+    "規制対応の最終的な形と、法的拘束力を持つ時期",
+    "正式な意見募集の時期",
+    "システム上重要なAI提供者という区分を実際に設けるかどうか",
+    "南アフリカ国外の事業者への適用範囲",
+    "罰則の有無"
+  ],
+  "glossary": [
+    {
+      "term": "討議文書",
+      "explanation": "規則案ではなく、論点を示して意見を集めるための文書です。"
+    },
+    {
+      "term": "集中リスク",
+      "explanation": "少数の提供者に依存することで、その障害が業界全体に広がるリスクです。"
+    },
+    {
+      "term": "エージェント型AI",
+      "explanation": "人の指示を細かく受けずに、自律的に動くAIです。"
+    }
+  ]
+}

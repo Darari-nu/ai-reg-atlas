@@ -1,0 +1,92 @@
+[
+  {
+    "id": "2026-12-03-in-001",
+    "date": "2026-12-03",
+    "country": "in",
+    "axis": "general",
+    "change_type": "new_regulation",
+    "legal_stage": "final_guidance",
+    "source_kind": "media",
+    "title": "インド準備銀行（RBI）、AIおよびエージェント型AIのリスク管理指針を確定",
+    "summary": {
+      "what": "金融機関向けモデルリスク管理指針を確定し、AIやエージェント型AIの安全対策・キルスイッチ導入等を規定",
+      "who": "インド準備銀行（RBI）および規制対象の金融機関（銀行、NBFC等）",
+      "when_impact": "2026年12月3日の指針公表より各金融機関のガバナンス体制構築に影響"
+    },
+    "detail": "インド準備銀行（RBI）は2026年12月3日、「モデルリスク管理に関する規制原則指針（2026年）」を公表した。本指針は銀行や非銀行系金融会社（NBFC）などの規制対象機関に適用され、AI、生成AI、エージェント型AIを含むモデルのリスク管理原則を定めている。具体的には、取締役会が承認するリスク管理方針の策定、高リスクモデルに対する承認手続、ハルシネーションやバイアスの軽減、キルスイッチ（緊急停止機能）を含む人間による監督（ヒューマン・イン・ザ・ループ等）の整備を要求している。また、自律的にシステム操作を行うエージェント型AIに対しては、最小権限アクセスの適用、操作制限、履歴の追跡可能性確保、プロンプトインジェクション等のサイバー攻撃への対策など具体的な安全要件を義務付けている。",
+    "so_what": "インドで金融事業を展開する企業は、エージェント型AI等の導入にあたり、キルスイッチの設置や人間の監督、アクセス制限等のリスク管理体制の整備が必要となる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "RBIによる金融セクター向けの確定指針であり、横断的な国家AI法規制の比較差分（diff_vs_eu）自体に変更をもたらすものではないため、diff_itemsは空配列としdiff_changedはfalseとする。"
+    },
+    "canonical_event": "Reserve Bank of India issues final model risk management guidelines with agentic AI safeguards",
+    "publication_date": "2026-12-03",
+    "discovered_at": "2026-12-05",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+    ],
+    "country_anchor": "/country/in/#updates"
+  },
+  {
+    "id": "2026-12-04-za-001",
+    "date": "2026-12-04",
+    "country": "za",
+    "axis": "general",
+    "change_type": "guideline_draft",
+    "legal_stage": "draft_or_consultation",
+    "source_kind": "media",
+    "title": "南アフリカ金融規制当局、金融分野のAIガバナンス討議文書を公表",
+    "summary": {
+      "what": "金融セクターにおけるAI利用・ガバナンスに関する11箇条の討議文書を公表し意見募集を開始",
+      "who": "金融業界行為規制庁（FSCA）、健全性規制庁（PA）、南アフリカ準備銀行（SARB）",
+      "when_impact": "2027年2月26日まで書面によるパブリックコメントを受付中"
+    },
+    "detail": "南アフリカの金融業界行為規制庁（FSCA）、健全性規制庁（PA）、南アフリカ準備銀行（SARB）は、2026年12月1日に金融セクターにおけるAI利用とガバナンスに関する討議文書を公表しました。本文書は直ちに法的拘束力を持つルールを定めるものではありませんが、高・中・低の3段階のリスク分類、少数の外部AIベンダー依存によるシステム的集中リスクへの対応、責任体制の明確化、大規模型言語モデル（LLM）やエージェント型AIへのモデルリスク管理の拡張、透明性・説明可能性など11項目の考慮事項を提示しています。意見募集の締め切りは2027年2月26日です。",
+    "so_what": "南アフリカの金融機関および関係ITベンダーは、将来的な金融分野のAI規制を見据え、ベンダー集中リスクやリスク分類・説明可能性などの討議内容を確認しておく必要があります。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "legal_stageが草案・意見募集（draft_or_consultation）段階であるため、diff_changedはfalseです。"
+    },
+    "canonical_event": "South African financial regulators seek comments on AI use in financial sector",
+    "publication_date": "2026-12-04",
+    "discovered_at": "2026-12-05",
+    "effective_date": null,
+    "deadline_date": "2027-02-26",
+    "sources": [
+      "https://techcentral.co.za/regulators-ai-south-africa-financial-sector/289119/"
+    ],
+    "country_anchor": "/country/za/#updates"
+  },
+  {
+    "id": "2026-12-04-tw-001",
+    "date": "2026-12-04",
+    "country": "tw",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "台湾デジタル発展部（moda）、「台湾主権AI学習コーパス」運用1周年の成果を公表",
+    "summary": {
+      "what": "台湾主権AI学習コーパスの規模が65億トークンへ拡大した成果と活用事例を公表",
+      "who": "台湾デジタル発展部（moda）",
+      "when_impact": "2026年12月4日に成果交流会を開催し公表"
+    },
+    "detail": "台湾デジタル発展部（moda）は2026年12月4日、「台湾主権AI学習コーパス」の運用開始1周年を記念した成果・応用交流会を開催した。同コーパスのデータ規模は初期の6億トークンから65億トークンへと10倍以上に成長し、200を超える政府機関や民間事業者が参加、累積データセットは8,000件以上に達した。交流会では環境部や文化部、地方自治体などの績優機関を表彰したほか、繁体字中国語モデルや金融・司法・資安などの専門分野における具体的な活用事例が紹介された。",
+    "so_what": "台湾市場向けのAIモデル開発やローカライズを行う企業は、台湾独自の学習データセットの拡充状況と活用環境を把握できる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "本記事はAIデータインフラの整備成果に関する公表であり、AI規制の法的枠組みや差分項目に変更を生じさせないため。"
+    },
+    "canonical_event": "Taiwan sovereign AI training corpus project status",
+    "publication_date": "2026-12-04",
+    "discovered_at": "2026-12-05",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://moda.gov.tw/press/press-releases/21730"
+    ],
+    "country_anchor": "/country/tw/#updates"
+  }
+]

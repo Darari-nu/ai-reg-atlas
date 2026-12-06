@@ -1258,5 +1258,35 @@
       "https://www.camara.leg.br/noticias/1323346-comissao-debate-transparencia-de-algoritmos-e-moderacao-de-conteudo-nas-plataformas-digitais"
     ],
     "country_anchor": "/country/br/#axis-transparency"
+  },
+  {
+    "id": "2026-11-24-eg-001",
+    "date": "2026-11-24",
+    "country": "eg",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "other",
+    "source_kind": "official",
+    "title": "エジプト政府、グローバルAIパートナーシップ（GPAI）への正式加盟を発表",
+    "summary": {
+      "what": "OECDの招待を受諾し、人間中心で安全なAI開発を目指す国際枠組みGPAIへ正式加盟したこと",
+      "who": "エジプト通信情報省（MCIT）",
+      "when_impact": "2026年11月24日発表、今後の国際AIガバナンス協力に反映"
+    },
+    "detail": "エジプト通信情報省（MCIT）は2026年11月24日、経済協力開発機構（OECD）からの招待を受け入れ、人工知能に関するグローバルパートナーシップ（GPAI）に正式加盟したことを発表した。エジプトは2021年よりOECDのAI勧告を順守し、「国家AI戦略第2版（2025–2030）」にも責任あるAIの活用を盛り込んでいる。同国はGPAIへの参画を通じて、自国の政策経験の共有やアフリカ・新興国の視点を国際的なAIガバナンス議論に反映させる方針を示している。",
+    "so_what": "企業への直接的な規制義務の追加ではないが、エジプトのAI施策がOECD・GPAIの国際基準に連動して推進される方針が確認された。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Egypt joins Global Partnership on Artificial Intelligence",
+    "publication_date": "2026-11-24",
+    "discovered_at": "2026-12-06",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://mcit.gov.eg/en/Media_Center/Latest_News/News/121666"
+    ],
+    "country_anchor": "/country/eg/#updates"
   }
 ]

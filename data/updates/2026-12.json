@@ -88,5 +88,155 @@
       "https://moda.gov.tw/press/press-releases/21730"
     ],
     "country_anchor": "/country/tw/#updates"
+  },
+  {
+    "id": "2026-12-07-cl-001",
+    "date": "2026-12-07",
+    "country": "cl",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "bill",
+    "source_kind": "media",
+    "title": "チリ政府、リスク分類廃止を盛り込んだAI規制法案の代替修正案を提出",
+    "summary": {
+      "what": "政府がEU型リスク分類を廃止しイノベーションを重視するAI規制法案の代替修正案を上院に提出した。",
+      "who": "チリ政府（科学技術知識イノベーション省・大統領府事務総局）",
+      "when_impact": "2026年12月4日に提出され、今後上院本会議での審議・採決が進められる見込み。"
+    },
+    "detail": "チリ政府は、上院「未来の課題委員会」と設定した期限日である2026年12月4日に、AI規制法案の代替修正案（indicación sustitutiva）を提出した。本修正案は23条および経過措置3条で構成され、従来のEU型リスク分類ベースの規制手法を破棄し、イノベーションの自由を優先する方針を打ち出している。具体的には、単にAIを利用することに対する事前評価・許可・登録などの義務付けを行わず、監督・罰則は個別分野の既存法規に委ねる内容となっている。また、行政文書の作成支援へのAI利用や、現行法に従った政府データによるモデル学習の有効化も盛り込まれた。上院事務局での正式受理を経て、今後本会議等で審議が行われる見込みである。",
+    "so_what": "チリのAI規制がEU型事前規制からイノベーション尊重型へ転換される可能性があり、同国でのAI展開方針に影響する見込みです。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Chile government reviews AI bill proposals and misses submission deadline",
+    "publication_date": "2026-12-07",
+    "discovered_at": "2026-12-08",
+    "effective_date": null,
+    "deadline_date": "2026-12-04",
+    "sources": [
+      "https://www.latercera.com/nacional/noticia/ley-ia-gobierno-mantiene-en-revision-la-propuesta-de-ministra-lincolao-y-supera-el-plazo-impuesto-para-su-ingreso/"
+    ],
+    "country_anchor": "/country/cl/#updates"
+  },
+  {
+    "id": "2026-12-07-jp-001",
+    "date": "2026-12-07",
+    "country": "jp",
+    "axis": "general",
+    "change_type": "guideline_draft",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "内閣府人工知能戦略専門調査会、AX具体像（案）や制度WGとりまとめ（案）を議論",
+    "summary": {
+      "what": "AXの具体像（案）および制度の在り方検討WGとりまとめ（案）の審議と報告",
+      "who": "内閣府（人工知能戦略専門調査会）",
+      "when_impact": "2026年12月7日の第9回会合にて提示"
+    },
+    "detail": "内閣府は2026年12月7日に第9回人工知能戦略専門調査会を開催し、「信頼できるＡＩで社会全体を駆動するＡＸの具体像（案）」とその領域別戦略ロードマップ（案）、ならびに「制度の在り方検討ワーキンググループとりまとめ（案）」を議題として審議および報告を行いました。",
+    "so_what": "日本のAI推進施策やバーティカルAI領域別戦略、今後の制度設計の方向性を把握する上で重要な議論動向です。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Japan holds Artificial Intelligence Strategy Expert Panel meeting",
+    "publication_date": "2026-12-07",
+    "discovered_at": "2026-12-08",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www8.cao.go.jp/cstp/ai/ai_expert_panel/9kai/9kai.html"
+    ],
+    "country_anchor": "/country/jp/#updates"
+  },
+  {
+    "id": "2026-12-07-br-001",
+    "date": "2026-12-07",
+    "country": "br",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "ブラジル下院労働委員会、労働におけるAIの影響に関する公聴会を開催へ",
+    "summary": {
+      "what": "AIが雇用や労働関係に与える影響やリスク、人材育成についての討論実施",
+      "who": "ブラジル下院労働委員会",
+      "when_impact": "2026年12月8日"
+    },
+    "detail": "ブラジル下院の労働委員会は、2026年12月8日に労働環境における人工知能（AI）の影響に関する公聴会を開催する。Alfredinho議員の要請によるもので、AI導入による生産性向上や経済的機会と同時に、雇用の代替リスクや職種の変化、労働者のスキル再教育の必要性などが議論される予定である。",
+    "so_what": "下院委員会での意見交換にとどまり、現時点で企業に新たな法的義務やガバナンス体制の変更を求めるものではない。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Brazil committee debates impacts of artificial intelligence on labor",
+    "publication_date": "2026-12-07",
+    "discovered_at": "2026-12-08",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho"
+    ],
+    "country_anchor": "/country/br/#updates"
+  },
+  {
+    "id": "2026-12-07-br-002",
+    "date": "2026-12-07",
+    "country": "br",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "ブラジル下院委員会、AI規制法案に関する公聴会を開催へ",
+    "summary": {
+      "what": "ブラジル下院の人権等委員会がAI規制法案（PL 2338/23）等に関する公聴会を開催しアルゴリズム差別等を議論する。",
+      "who": "ブラジル下院人権・少数派・種族平等委員会",
+      "when_impact": "2026年12月8日に公聴会を開催"
+    },
+    "detail": "ブラジル下院の人権・少数派・種族平等委員会は、2026年12月8日にブラジルにおける人工知能（AI）規制に関する公聴会を開催する。本公聴会はアリス・ポルトガル下院議員の要請によるもので、下院特別委員会で審議中のAI規制法案（PL 2338/23）などを議題とする。透明性、監視・監督、責任追及、基本的人権の保護に加え、アルゴリズム差別、プライバシー侵害、濫用的監視などのリスクが討議される予定である。また、公共安全、医療、教育、環境、信用アクセス、労働関係などの分野における自動化システムの影響も議論対象となる。",
+    "so_what": "ブラジルにおけるAI規制法案（PL 2338/23）の下院審議が進展しており、人権保護や差別防止の観点での規制要件の議論状況を注視する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Brazil committee debates regulation of artificial intelligence and fundamental rights",
+    "publication_date": "2026-12-07",
+    "discovered_at": "2026-12-08",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil"
+    ],
+    "country_anchor": "/country/br/#updates"
+  },
+  {
+    "id": "2026-12-07-tw-001",
+    "date": "2026-12-07",
+    "country": "tw",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "台湾デジタル発展部（moda）、全国情報主管連絡会議を開催し公部門のAIガバナンス方針を協議",
+    "summary": {
+      "what": "中央・地方政府の情報主管等が集まり、算力配置やAI応用内部統制管理要点など公部門のAI活用とリスク管理を討議。",
+      "who": "デジタル発展部（moda）、中央および地方政府機関の情報主管等約180名",
+      "when_impact": "2026年12月4日〜5日に会議開催、同12月7日に公表。公部門および政府向けAI事業者に影響。"
+    },
+    "detail": "台湾のデジタル発展部（moda）は2026年12月4日から5日にかけて「2026年全国情報主管連絡会議」を開催し、中央および地方政府の関連担当者約180名が出席した。会議では「公部門のAI運用：デジタル基盤からスマート政府の実践へ」をテーマに、次世代算力配置、AIサービス耐性診断、および「AI応用内部統制管理要点（範本）」などの議論が行われ、政府におけるAI活用のリスク管理と資安（サイバーセキュリティ）耐性の強化が確認された。また、台北市や高雄市による公務・都市管理でのAI適用例の共有や、民間企業11社によるAI技術・資安検証サービスの展示・交流が実施された。",
+    "so_what": "台湾の行政機関におけるAI運用の内部統制モデルの整備が進むため、政府案件を手掛けるAIベンダーは指針への適合が求められる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "legal_stageがannouncement（会議開催・発表）であるため、diff_changedはfalse。"
+    },
+    "canonical_event": "Taiwan Ministry of Digital Affairs promotes smart government and AI governance",
+    "publication_date": "2026-12-07",
+    "discovered_at": "2026-12-08",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://moda.gov.tw/press/press-releases/21750"
+    ],
+    "country_anchor": "/country/tw/#updates"
   }
 ]

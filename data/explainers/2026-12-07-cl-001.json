@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-07-cl-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-08T07:18:24Z",
+  "record_id": "2026-12-07-cl-001",
+  "source_kind": "media",
+  "published_at": "2026-12-08T07:18:24Z",
+  "headline": "チリ政府、AI規制法案の代替修正案を上院に提出",
+  "lead": "チリ政府は2026年12月4日、AI規制法案の代替修正案を上院に提出しました。修正案はリスク分類を使わず、イノベーションの自由を優先する内容です。上院事務局はまだ正式な受理を済ませておらず、来週の受理が見込まれています。",
+  "facts": [
+    {
+      "text": "政府は上院の未来の課題委員会が示した期限の2026年12月4日に、代替修正案を提出しました。",
+      "source_url": "https://www.latercera.com/nacional/noticia/ley-ia-gobierno-mantiene-en-revision-la-propuesta-de-ministra-lincolao-y-supera-el-plazo-impuesto-para-su-ingreso/"
+    },
+    {
+      "text": "修正案は23条と経過措置3条で成り立ち、下院が可決した法案を全面的に置き換えます。",
+      "source_url": "https://www.latercera.com/nacional/noticia/ley-ia-gobierno-mantiene-en-revision-la-propuesta-de-ministra-lincolao-y-supera-el-plazo-impuesto-para-su-ingreso/"
+    },
+    {
+      "text": "修正案はAIのリスク分類を設けず、AIを使うだけでは認可・登録・事前評価・認証を求めません。",
+      "source_url": "https://www.latercera.com/nacional/noticia/ley-ia-gobierno-mantiene-en-revision-la-propuesta-de-ministra-lincolao-y-supera-el-plazo-impuesto-para-su-ingreso/"
+    },
+    {
+      "text": "監督と制裁は分野別の法律に委ねられ、法の原則に反しても、それだけでは違反になりません。",
+      "source_url": "https://www.latercera.com/nacional/noticia/ley-ia-gobierno-mantiene-en-revision-la-propuesta-de-ministra-lincolao-y-supera-el-plazo-impuesto-para-su-ingreso/"
+    },
+    {
+      "text": "修正案は、行政行為の作成支援へのAI利用と、現行法に沿った国の保有データによるモデル学習を認めます。",
+      "source_url": "https://www.latercera.com/nacional/noticia/ley-ia-gobierno-mantiene-en-revision-la-propuesta-de-ministra-lincolao-y-supera-el-plazo-impuesto-para-su-ingreso/"
+    },
+    {
+      "text": "修正案はサイバーセキュリティ対策を求め、顧客データでモデルを学習させる際は顧客の明示的な同意を求めます。",
+      "source_url": "https://www.latercera.com/nacional/noticia/ley-ia-gobierno-mantiene-en-revision-la-propuesta-de-ministra-lincolao-y-supera-el-plazo-impuesto-para-su-ingreso/"
+    }
+  ],
+  "who_is_affected": "チリでAIを開発・提供・利用する企業が対象になる場合があります。顧客データでモデルを学習させる事業者は、同意の扱いに影響を受ける場合があります。国防・安全保障向けのシステムは特別な規則の対象とされています。",
+  "japan_impact": "日本からチリにAIサービスを提供する企業は、事前の認可や登録が不要になる可能性があります。ただし法案は成立前で、内容が変わる場合があります。顧客データの学習利用では、明示的な同意の取得方法を確認するとよいでしょう。分野別の法律が監督を担うため、自社の業種の規制も確認するとよいでしょう。",
+  "next_steps": "資料によると、上院事務局が提出を正式に受理するのは、来週に議会活動が再開されるときの見込みです。セリス上院議員は、本会議で法案を一般討論にかけ、修正案の提出期間を決める考えを示しています。この期間は「クリスマス少し前まで」延びるとの見方も示しました。成立の時期は資料にありません。",
+  "unknowns": [
+    "法律の施行日",
+    "上院本会議での審議と採決の日程",
+    "提出された修正案の全文が公開されるか",
+    "監督する機関がどこになるか",
+    "分野別の法律による罰則が具体的にどう適用されるか",
+    "外国企業への適用範囲"
+  ],
+  "glossary": [
+    {
+      "term": "代替修正案(indicación sustitutiva)",
+      "explanation": "既存の法案を丸ごと置き換える修正案です。今回は下院が可決した法案の全文が差し替えられます。"
+    },
+    {
+      "term": "リスク分類",
+      "explanation": "AIシステムをリスクの高さで分け、高いものほど重い義務を課すEU型の方法です。"
+    },
+    {
+      "term": "未来の課題委員会",
+      "explanation": "チリ上院の委員会(Comisión Desafíos del Futuro)で、AI規制法案を審議しています。"
+    }
+  ]
+}

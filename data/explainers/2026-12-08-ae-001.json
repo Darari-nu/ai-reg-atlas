@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-08-ae-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-09T06:01:02Z",
+  "record_id": "2026-12-08-ae-001",
+  "source_kind": "media",
+  "published_at": "2026-12-09T06:01:02Z",
+  "headline": "UAE、政府機関のAI利用を規律する連邦法を制定",
+  "lead": "UAEは2026年12月8日、政府機関のAI利用を規律する連邦法を出しました。連邦の権限は人間が持ち、AIは道具として使うことを定めています。各機関にはリスク評価と人間によるレビューが必要です。報道に基づく整理であり、条文は確認していません。",
+  "facts": [
+    {
+      "text": "UAEは2026年12月8日（火）に、政府機関でのAI利用を規律する法律を出したと報じられています。",
+      "source_url": "https://www.khaleejtimes.com/uae/uae-issues-law-regulating-use-of-ai-systems-in-government-entities"
+    },
+    {
+      "text": "この法律は、公的な職務の遂行、政府の業務や手続、行政サービスの提供でAIシステムを使う際の枠組みを定めます。",
+      "source_url": "https://www.khaleejtimes.com/uae/uae-issues-law-regulating-use-of-ai-systems-in-government-entities"
+    },
+    {
+      "text": "連邦機関や関係当局は、AIの利用前と利用中に、リスクを評価し、その機能に適しているかを確認する必要があります。",
+      "source_url": "https://www.khaleejtimes.com/uae/uae-issues-law-regulating-use-of-ai-systems-in-government-entities"
+    },
+    {
+      "text": "AIが出した決定、勧告、手続、出力は、人間がレビューする必要があります。監督の水準は異なり、自動処理を法律が明示的に禁じる決定もあります。",
+      "source_url": "https://www.khaleejtimes.com/uae/uae-issues-law-regulating-use-of-ai-systems-in-government-entities"
+    },
+    {
+      "text": "AIが特定の人に法的な影響を与える決定の準備で重要な役割を果たした場合、その旨を本人に開示する必要があります。ただし機密保持や安全確保などの要件が前提です。",
+      "source_url": "https://www.khaleejtimes.com/uae/uae-issues-law-regulating-use-of-ai-systems-in-government-entities"
+    },
+    {
+      "text": "内閣は、AI利用に関する一般規則と、特定の機関・分野・活動向けの個別規則を出すことができます。",
+      "source_url": "https://www.khaleejtimes.com/uae/uae-issues-law-regulating-use-of-ai-systems-in-government-entities"
+    }
+  ],
+  "who_is_affected": "直接の対象は、UAEの連邦政府機関と関係当局です。UAE政府にAIを提供する事業者は、契約や仕様を通じて影響を受ける場合があります。個人向けや民間向けのサービスが対象かどうかは、資料からは分かりません。",
+  "japan_impact": "日本企業がUAE政府機関にAIを提供する場合、機関側の要請が増える場合があります。たとえば、リスク評価の資料、人間が確認できる仕組み、本人への開示に使える記録です。該当する取引があるなら、契約条件や仕様の見直しが必要か確認するとよいでしょう。現地の法律専門家にも相談するとよいでしょう。政府向けの取引がない企業は、直ちに対応する必要はないと考えられます。",
+  "next_steps": "資料によると、内閣が一般規則や個別規則を出すことができます。出す時期や内容は資料に書かれていません。推測ですが、詳細は今後の規則で決まるため、公表を継続して確認するとよいでしょう。",
+  "unknowns": [
+    "施行日や、各機関への適用の猶予期間",
+    "違反した場合の罰則や制裁の有無",
+    "民間事業者に直接の義務があるかどうか",
+    "内閣が出す規則の内容と時期",
+    "「重要な役割」や「リスク水準」の具体的な基準"
+  ],
+  "glossary": [
+    {
+      "term": "Agentic AI（エージェント型AI）",
+      "explanation": "自ら状況を分析し、判断して実行まで進めるAIを指します。報道では、UAE政府が2年で政府業務の50%をこれで動かす計画を発表したとされます。"
+    },
+    {
+      "term": "内閣（Cabinet）",
+      "explanation": "UAE連邦政府の閣僚会議です。この法律のもとで、AI利用に関する詳細な規則を出すことができます。"
+    },
+    {
+      "term": "人間の監督",
+      "explanation": "AIが出した決定や勧告、出力を、人間がレビューすることです。水準は用途やリスクで異なります。"
+    }
+  ]
+}

@@ -238,5 +238,35 @@
       "https://moda.gov.tw/press/press-releases/21750"
     ],
     "country_anchor": "/country/tw/#updates"
+  },
+  {
+    "id": "2026-12-08-ae-001",
+    "date": "2026-12-08",
+    "country": "ae",
+    "axis": "general",
+    "change_type": "new_regulation",
+    "legal_stage": "enacted",
+    "source_kind": "media",
+    "title": "UAE、政府機関におけるAI利用を規制する連邦法を制定",
+    "summary": {
+      "what": "政府機関の権限行使や業務・サービスでのAI利用を規律する連邦法を制定。",
+      "who": "UAE連邦政府機関、関連当局、および政府向けAI提供事業者",
+      "when_impact": "2026年12月8日に制定（内閣が詳細な規則を発行する見込み）。"
+    },
+    "detail": "UAEは2026年12月8日、政府機関におけるAIシステムの利用を規制する法律を公布した。本法は、連邦の公権力が人間の手に留まり、AIが代替ではなくツールとして使用されることを確保しつつ、政府業務やサービス提供におけるAI利用の枠組みを定める。各連邦機関はAI利用の前および利用中においてリスク評価を行い、人間による決定・勧告・出力結果のレビュー（人間の監督）が義務付けられる。また、AIシステムが特定の個人に法的影響を及ぼす決定に重大な役割を果たした場合、その旨を本人に開示することが義務付けられた。内閣は今後、AI利用に関する一般規則や特定部門・活動向けの個別規則を策定できるとされる。",
+    "so_what": "UAE政府機関にAIソリューションを提供する企業は、リスク評価への対応や人間による監督・決定過程の開示に対応するガバナンス設計が求められる。",
+    "impact": {
+      "diff_changed": true,
+      "diff_note": "政府業務のエージェントAI化推進方針を法的に規律・担保するため、政府機関におけるAI利用のリスク評価や人間の監督、開示義務を定める連邦法が公布された。"
+    },
+    "canonical_event": "UAE issues federal law regulating use of AI systems in government entities",
+    "publication_date": "2026-12-08",
+    "discovered_at": "2026-12-09",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.khaleejtimes.com/uae/uae-issues-law-regulating-use-of-ai-systems-in-government-entities"
+    ],
+    "country_anchor": "/country/ae/#updates"
   }
 ]

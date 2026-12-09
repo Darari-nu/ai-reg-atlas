@@ -1,52 +1,4 @@
 {
-  "https://e.vnexpress.net/news/tech/tech-news/asia-s-second-largest-economy-launches-emergency-cybersecurity-package-after-wave-of-attacks-5141821.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://mainichi.jp/articles/20261105/k00/00m/040/042000c": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/parliamentary-secretary-noormohamed-highlights-budget-2026s-plan-to-end-homelessness-within-10-years.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://www.nstc.gov.tw/folksonomy/detail/4a921621-fc64-43df-8cd7-4d093f01011b?l=CH": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://www.ey.gov.tw/Page/9277F759E41CCD91//e1dc1a32-20ed-4956-821b-2964eec44250": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://www.ey.gov.tw/Page/9277F759E41CCD91//a7b879bd-bf74-4fde-9c8a-5a98c6889dcc": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://www.gov.kz/memleket/entities/maidd/press/news/details/1325594?lang=en": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://www.gov.kz/org/maidd/press/news/details/1325594?lang=en": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://www.sanews.gov.za/south-africa/iec-probes-objections-election-results": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://www.sanews.gov.za/south-africa/new-municipal-councils-face-governance-and-service-delivery-priorities": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://www.sanews.gov.za/south-africa/government-backs-youth-led-spa-addo-national-park": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-08"
-  },
-  "https://www.clarin.com/sociedad/ciudad-aprobo-ley-regular-uso-inteligencia-artificial-escuelas_0_h4ShYxK9D2.html": {
-    "verdict": "gemini-unusable",
-    "date": "2026-11-08"
-  },
   "https://www.soumu.go.jp/main_sosiki/singi/chihou_seido/singi/02gyosei01_04000511_00013.html": {
     "verdict": "triage-irrelevant",
     "date": "2026-11-09"
@@ -5646,5 +5598,233 @@
   "https://naltf.gov.ng/author/iigwe/": {
     "verdict": "triage-irrelevant",
     "date": "2026-12-08"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/housou_seisaku/02ryutsu07_04000606.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.soumu.go.jp/main_sosiki/hunso/case/iinkai/02shingi02_04000289.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denki_tsusin/02tsushin04_04000272.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.dataprivacybr.org/blog/data-privacy-global-conference-chega-a-5a-edicao-e-marca-nova-fase-da-data-privacy-brasil/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/chinese-physicist-huang-yanping-named-among-nature-s-10-people-who-shaped-science-in-2026-5154123.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/world-leading-chemist-chen-jingguang-leaves-us-after-over-40-years-to-lead-newly-established-engineering-school-in-china-5154024.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/mathematician-song-sun-who-left-uc-berkeley-for-china-wins-tengchong-young-scientist-award-5153628.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnamese-scientist-develops-smart-fabric-that-can-monitor-health-5153799.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://e.vnexpress.net/news/tech/vietnam-innovation/elon-musk-s-starlink-cuts-upfront-prices-in-vietnam-by-half-5153298.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.hindustantimes.com/world-news/us-news/microsoft-president-warns-ai-is-slipping-beyond-our-control-calls-for-urgent-us-regulation-101796741717045.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://mainichi.jp/articles/20261209/dde/007/030/022000c": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-leva-debates-sobre-eca-digital-e-participacao-social-na-regulacao-a-conferencia-anual-da-data-privacy-brasil": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.business-standard.com/technology/tech-news/india-s-sovereign-ai-ambitions-in-2026-what-changed-and-what-comes-next-126120800823_1.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.politico.com/newsletters/decoded-by-politico/2026/12/08/australias-pm-channels-pope-leo-on-ai-01197327": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.afr.com/technology/enormous-peril-microsoft-says-frontier-ai-too-risky-for-public-use-20261209-p61kvo": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.malaymail.com/news/malaysia/2026/12/09/malaysia-moves-to-lock-down-official-secrets-with-mandatory-encryption-policy/246512": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01kiban03_02001033.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01gyosei05_02000258.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01tsushin07_02000009.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188069": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188068": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188067": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188070": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.mddi.gov.sg/newsroom/opening-address-by-sms-tan-kiat-how-at-the-asia-tv-forum---market-/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261208/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/ma_2601208/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.camara.leg.br/noticias/1327123-terceiro-setor-pede-apoio-na-camara-para-participar-da-elaboracao-de-politicas-publicas": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.camara.leg.br/noticias/1327159-comissao-mista-debate-uso-de-tecnologias-no-combate-a-violencia-contra-a-mulher-participe": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-mumbai-city-maharashtra-patil-foundation-pune-0": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-belagavi-karnataka-reliance-jio-infocomm-ltd": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-bidar-karnataka-reliance-jio-infocomm-ltd": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "http://www.trai.gov.in/notifications/press-release/trai-hosted-itu-workshop-telecommunication-service-quality-and-itu": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.nstc.gov.tw/folksonomy/detail/a8e8e1de-40c4-4a8e-9ffc-cdd06f25051f?l=CH": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//f5c113d6-5ac4-401a-887a-35b6ababba70": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://mst.gov.vn/phu-tho-thuc-hien-dong-bo-trien-khai-nghi-quyet-so-57-nq-tw-197261208101229174.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://mst.gov.vn/thuc-day-chuyen-doi-so-trong-bao-ve-va-phat-trien-tre-em-tai-bac-ninh-197261207162106353.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://mst.gov.vn/tang-cuong-kiem-soat-quyet-liet-xu-ly-vi-pham-so-huu-tri-tue-197261208095143683.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://mst.gov.vn/smart-eco-bin-he-thong-thung-rac-thong-minh-ung-dung-cong-nghe-edge-ai-197261207164507587.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.gov.kz/memleket/entities/maidd/press/news/details/1345424?lang=en": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.gov.kz/org/maidd/press/news/details/1345424?lang=en": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.senado.gob.ar/prensa/24706/noticias": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.senado.gob.ar/prensa/24705/noticias": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.senado.gob.ar/prensa/eventos?page=2": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.sanews.gov.za/south-africa/chikunga-calls-public-private-partnerships-tackle-gbvf": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.sanews.gov.za/south-africa/r514m-drug-bust-sars-intercepts-cocaine-and-mandrax-hauls-or-tambo": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.sanews.gov.za/south-africa/gauteng-education-open-2027-late-admissions-applications-grades-1-and-8": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.sanews.gov.za/south-africa/saps-arrests-over-15-000-suspects-various-offences": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.sanews.gov.za/south-africa/rodgers-pushes-accountability-and-innovation-municipal-procurement": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.sanews.gov.za/south-africa/matric-completed-charting-way-forward-young-south-africans": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.sanews.gov.za/south-africa/majodina-champion-water-investment-un-conference": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.sanews.gov.za/south-africa/transnet-port-terminals-resumes-container-operations": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.sanews.gov.za/south-africa/ministry-calls-urgent-action-prevent-femicide": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://www.sanews.gov.za/south-africa/nhls-takes-pilot-modernised-electronic-lab-testing-gauteng": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://naltf.gov.ng/president-tinubu-signs-state-police-bill-into-law-ushering-in-dual-policing-system/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "https://naltf.gov.ng/speaker-abbas-tajudeen-champions-legislative-independence-through-collaboration-and-people-centered-governance/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
+  },
+  "http://en.kremlin.ru/acts/news/81482": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-09"
   }
 }

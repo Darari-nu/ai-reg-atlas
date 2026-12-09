@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-07-br-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-09T06:01:02Z",
+  "record_id": "2026-12-07-br-001",
+  "source_kind": "official",
+  "published_at": "2026-12-09T06:01:02Z",
+  "headline": "ブラジル下院労働委員会、AIと労働の公聴会を開催",
+  "lead": "ブラジル下院の労働委員会が、2026年12月8日にAIの労働への影響を議論する公聴会を開きます。議員Alfredinho氏の要請によるものです。生産性の向上と、雇用の代替や職業の変化などが論点です。現時点で企業に新たな義務を課す内容ではありません。",
+  "facts": [
+    {
+      "text": "ブラジル下院の労働委員会は、2026年12月8日（火）16時30分から、AIが労働に与える影響を討論する公聴会を第10本会議場で開きます。",
+      "source_url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho"
+    },
+    {
+      "text": "この公聴会は、Alfredinho議員（PT-SP）の要請に基づくものです。",
+      "source_url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho"
+    },
+    {
+      "text": "同議員は、AIが様々な産業に急速に取り入れられ、雇用、労働関係、生産の組織に影響しうると述べています。",
+      "source_url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho"
+    },
+    {
+      "text": "公聴会では、生産性向上や経済的機会の可能性、職の代替リスク、職業の変化が取り上げられます。",
+      "source_url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho"
+    },
+    {
+      "text": "労働者が市場の変化に備える必要性も議題に含まれています。",
+      "source_url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho"
+    },
+    {
+      "text": "専門家、産業界の代表、労働者、研究者、政策立案者が参加する見込みです。",
+      "source_url": "https://www.camara.leg.br/noticias/1326542-comissao-debate-impactos-da-inteligencia-artificial-no-trabalho"
+    }
+  ],
+  "who_is_affected": "当面、直接の対象となる企業はありません。ただし、ブラジルで従業員を雇う会社や、AIを人事や業務に使う会社は、議論の行方に関心を持つとよいでしょう。",
+  "japan_impact": "今回の公聴会は意見交換の場です。日本企業に新たな対応は必要ありません。ブラジルに拠点や取引先がある場合は、AI導入が雇用に与える影響をめぐる議論を把握しておくとよいでしょう。将来の立法につながるかは、この資料からは分かりません。",
+  "next_steps": "資料にある予定は、2026年12月8日の公聴会の開催のみです。法案化や規制化の予定は書かれていません。公聴会の結果や、その後の動きを確認していくとよいでしょう。",
+  "unknowns": [
+    "公聴会での具体的な発言者や発言内容",
+    "公聴会の結果が法案や規制につながるかどうか",
+    "ブラジルでAIと労働に関する新たな義務が設けられる時期",
+    "企業への罰則や対象範囲の有無"
+  ],
+  "glossary": [
+    {
+      "term": "公聴会",
+      "explanation": "委員会が専門家や関係者から意見を聞くために開く会合です。それ自体は法的な義務を生じさせません。"
+    },
+    {
+      "term": "下院労働委員会",
+      "explanation": "ブラジル下院にある委員会の一つで、労働に関する事項を扱います。資料では「Comissão de Trabalho」と書かれています。"
+    }
+  ]
+}

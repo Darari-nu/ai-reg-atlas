@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-07-br-002",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-09T06:01:02Z",
+  "record_id": "2026-12-07-br-002",
+  "source_kind": "official",
+  "published_at": "2026-12-09T06:01:02Z",
+  "headline": "ブラジル下院の人権委員会、AI規制の公聴会を開催",
+  "lead": "ブラジル下院の人権・少数派・種族平等委員会は、2026年12月8日にAI規制の公聴会を開きます。AI規制法案（PL 2338/23）などを取り上げ、差別や監視のリスクを議論します。法律が成立したわけではなく、審議の一場面を伝える情報です。",
+  "facts": [
+    {
+      "text": "ブラジル下院の人権・少数派・種族平等委員会は、2026年12月8日（火）の16時にAI規制に関する公聴会を開きます。",
+      "source_url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil"
+    },
+    {
+      "text": "公聴会は、委員会の委員長であるアリス・ポルトガル下院議員（PCdoB-BA）の要請で開かれます。",
+      "source_url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil"
+    },
+    {
+      "text": "議論には、AIの利用ルールを定める法案PL 2338/23が含まれる見込みで、同法案は下院の特別委員会が審議しています。",
+      "source_url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil"
+    },
+    {
+      "text": "議題には、透明性、監督、責任追及、基本的人権の保護が挙げられています。",
+      "source_url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil"
+    },
+    {
+      "text": "委員会は、アルゴリズムによる差別、プライバシーの侵害、濫用的な監視、不平等の再生産といったリスクも議論します。",
+      "source_url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil"
+    },
+    {
+      "text": "議員は、自動化システムが公共安全、医療、教育、環境、信用へのアクセス、労働関係に与える影響も取り上げる考えです。",
+      "source_url": "https://www.camara.leg.br/noticias/1326530-comissao-debate-regulacao-da-inteligencia-artificial-no-brasil"
+    }
+  ],
+  "who_is_affected": "公聴会自体が企業に義務を課すわけではありません。ただし、法案が成立した場合は、AIを提供する事業者や使う事業者が対象になる場合があります。議題には信用審査や労務管理などの分野が含まれるため、これらでAIを使う会社は関係が深いでしょう。",
+  "japan_impact": "ブラジルでAIサービスを提供する日本企業や、現地拠点を持つ企業は、動向を把握しておくとよいでしょう。差別防止や透明性は議題の中心です。自社のAIが判断に関わる場面を整理しておくと、後の対応が楽になります。現時点で新たな義務は資料から確認できず、法的助言ではなく情報整理です。",
+  "next_steps": "資料に書かれている予定は、2026年12月8日の公聴会の開催のみです。法案の採決日や施行日は資料に書かれていません。推測ですが、公聴会の議論が特別委員会の審議に反映される場合があります。今後は下院の公式発表を定期的に確認するとよいでしょう。",
+  "unknowns": [
+    "公聴会に招かれた参加者の顔ぶれ（本文では別リンクで案内されています）",
+    "法案PL 2338/23の現在の条文内容と対象範囲",
+    "法案に罰則が設けられるかどうか",
+    "法案の採決や成立、施行の時期",
+    "公聴会の議論が法案にどう反映されるか"
+  ],
+  "glossary": [
+    {
+      "term": "PL 2338/23",
+      "explanation": "ブラジルでAIの利用ルールを定めることを目指す法案の番号です。下院の特別委員会が審議しています。"
+    },
+    {
+      "term": "公聴会",
+      "explanation": "議会の委員会が関係者や専門家から意見を聞く場です。法律の決定そのものではありません。"
+    },
+    {
+      "term": "アルゴリズム差別",
+      "explanation": "自動化された判断の仕組みが、特定の人々を不利に扱ってしまうことを指します。"
+    }
+  ]
+}

@@ -268,5 +268,65 @@
       "https://www.khaleejtimes.com/uae/uae-issues-law-regulating-use-of-ai-systems-in-government-entities"
     ],
     "country_anchor": "/country/ae/#updates"
+  },
+  {
+    "id": "2026-12-09-us-001",
+    "date": "2026-12-09",
+    "country": "us",
+    "axis": "risk_classification",
+    "change_type": "guideline_draft",
+    "legal_stage": "draft_or_consultation",
+    "source_kind": "official",
+    "title": "米国国立標準技術研究所（NIST）、超知能リスク管理フレームワーク2.0の草案を公開",
+    "summary": {
+      "what": "超知能リスク管理フレームワーク2.0（SI RMF 2.0）の草案を公表し意見募集を開始",
+      "who": "米国国立標準技術研究所（NIST）",
+      "when_impact": "2027年2月8日までパブリックコメントを受付中"
+    },
+    "detail": "米国商務省の国立標準技術研究所（NIST）は、スーパーインテリジェンス（SI）技術のリスク管理に関する自主的ガイドラインの更新版となる「Super Intelligence Risk Management Framework 2.0（SI RMF 2.0）」の草案を公表した。2025年のホワイトハウスAI行動計画に対応したものであり、2023年版から構造を変えずに可読性と利便性を向上させている。エージェンティックAIや生成AIなどの進展を反映し、組織の役割や活動の明確化を図っている。NISTは2027年2月8日まで60日間のパブリックコメントを受け付けている。",
+    "so_what": "米国内でAI関連システムを開発・利用する企業は、NISTの最新フレームワーク草案の方向性を把握し、自主的なリスク管理体制の見直しや意見提出を検討する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "NIST drafts updated Super Intelligence Risk Management Framework",
+    "publication_date": "2026-12-09",
+    "discovered_at": "2026-12-10",
+    "effective_date": null,
+    "deadline_date": "2027-02-08",
+    "sources": [
+      "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    ],
+    "country_anchor": "/country/us/#axis-risk_classification"
+  },
+  {
+    "id": "2026-12-09-kz-001",
+    "date": "2026-12-09",
+    "country": "kz",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "media",
+    "title": "カザフスタン裁判事務局、80万件超の民事裁判でAI判決草案支援を活用と発表",
+    "summary": {
+      "what": "民事訴訟80万件超でAIが判決草案作成を支援した実績と運用方針を発表",
+      "who": "カザフスタン裁判事務局",
+      "when_impact": "2026年12月時点で運用中"
+    },
+    "detail": "カザフスタン裁判事務局のナイル・アフメツザキロフ局長は議会において、国家データベースのデータを活用する自動化システムが80万件以上の民事訴訟で判決草案の作成を支援したと報告した。システムは過去600万件超の判例分析や判決予測も行うが、最終的な判決は人間である裁判官のみが行い、AIはあくまで分析補助ツールとして位置付けられている。",
+    "so_what": "司法や公的機関におけるAI活用では最終決定権を人間に残す補助ツールとしてのガバナンス体制構築が求められる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Kazakhstan deploys robotic system for drafting civil case decisions",
+    "publication_date": "2026-12-09",
+    "discovered_at": "2026-12-10",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://en.tengrinews.kz/kazakhstan_news/ai-helped-draft-rulings-in-800000-court-cases-in-kazakhstan-275355/"
+    ],
+    "country_anchor": "/country/kz/#updates"
   }
 ]

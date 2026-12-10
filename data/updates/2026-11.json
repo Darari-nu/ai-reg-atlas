@@ -1288,5 +1288,35 @@
       "https://mcit.gov.eg/en/Media_Center/Latest_News/News/121666"
     ],
     "country_anchor": "/country/eg/#updates"
+  },
+  {
+    "id": "2026-11-19-cn-001",
+    "date": "2026-11-19",
+    "country": "cn",
+    "axis": "general",
+    "change_type": "guideline_draft",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "住房和城乡建設部等9部門、「人工知能＋都市ガバナンス」行動に関する意見を公表",
+    "summary": {
+      "what": "「人工知能＋都市ガバナンス」行動の実施に関する意見の公表",
+      "who": "住房和城乡建設部、国家発展改革委、国家インターネット情報弁公室など9部門",
+      "when_impact": "2030年までに智慧都市の管理モデルやインフラの構築を推進"
+    },
+    "detail": "住房和城乡建設部、国家発展改革委、中央網信弁など9部門は、AIと都市ガバナンスの融合を加速させるため「人工知能＋都市ガバナンス行動の実施に関する意見」を共同で発表した。2030年までに「人工知能＋都市ガバナンス」の標識的革新プロジェクトや都市ガバナンススマートエージェントの構築を目指す。都市のインフラやCIM（都市情報モデル）プラットフォームのデジタル化、高品質なデータセットの構築、安全・レジリエンス水準の向上、および「人工知能＋」の発展エコシステムの育成が掲げられており、専門大模型の安全評価実施やアルゴリズム届出管理メカニズムの健全化、データセキュリティの徹底が求められている。",
+    "so_what": "中国国内で都市インフラや不動産・建設分野におけるAI活用（都市ガバナンス）を検討する企業は、大模型の安全評価やアルゴリズム届出、データセキュリティ要件に注意する必要があります。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "都市ガバナンスやインフラ分野におけるAI適用の推進方針であり、AI法制全体の差分を更新するものではないため、diff_itemsは空とする。"
+    },
+    "canonical_event": "China issues opinions on implementing artificial intelligence plus city governance action",
+    "publication_date": "2026-11-19",
+    "discovered_at": "2026-12-10",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.cac.gov.cn/2026-12/04/c_1798143423712626.htm"
+    ],
+    "country_anchor": "/country/cn/#updates"
   }
 ]

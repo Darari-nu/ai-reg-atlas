@@ -1,80 +1,4 @@
 {
-  "https://www.soumu.go.jp/main_sosiki/singi/chihou_seido/singi/02gyosei01_04000511_00013.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.federalregister.gov/documents/2026/11/09/2026-22799/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.pm.gov.au/media/press-conference-national-situation-room": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.pm.gov.au/media/preparing-high-risk-weather-season": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.pm.gov.au/media/press-conference-victoria-barracks-sydney": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.pm.gov.au/media/first-update-defence-estate-audit": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.youm7.com/story/2026/11/8/%D8%A3%D8%AD%D9%85%D8%AF-%D8%AF%D8%B1%D9%88%D9%8A%D8%B4-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AD%D8%AA%D8%A7%D8%AC-%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8B%D8%A7-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A5%D9%81%D8%B5%D8%A7%D8%AD-%D8%B9%D9%86-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D9%87%D8%A7/7610827": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.youm7.com/story/2026/11/8/%D8%A7%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%89-%D9%88%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-4-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE/7608999": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://mst.gov.vn/nang-cao-chat-luong-cong-tac-bao-ve-giu-vung-an-ninh-an-toan-tai-cac-co-quan-don-vi-thuoc-bo-khcn-197261107175738336.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.sanews.gov.za/south-africa/technology-streamlines-2026-voting-process": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.sanews.gov.za/south-africa/iec-orders-revote-following-douglas-incident": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.sanews.gov.za/south-africa/president-urges-parties-put-service-delivery-ahead-political-interests": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.sanews.gov.za/south-africa/iec-declares-lge-2026-free-and-fair": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.sanews.gov.za/south-africa/focus-shifts-constituting-municipal-councils": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.sanews.gov.za/south-africa/president-ramaphosa-wishes-hindu-community-blessed-diwali-0": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.sanews.gov.za/south-africa/president-ramaphosa-attend-election-results-announcement-ceremony": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.sanews.gov.za/south-africa/parties-await-final-election-results": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-09"
-  },
-  "https://www.arabnews.com/saudi-arabia/saudi-arabia-sets-out-ai-principles-for-media-calls-for-disclosure-of-synthetic-content-3010195": {
-    "verdict": "body-too-short",
-    "date": "2026-11-09"
-  },
   "https://www.soumu.go.jp/main_sosiki/kenkyu/miraishakaiomisueta/08_kaisai_00001.html": {
     "verdict": "triage-irrelevant",
     "date": "2026-11-10"
@@ -5826,5 +5750,385 @@
   "http://en.kremlin.ru/acts/news/81482": {
     "verdict": "triage-irrelevant",
     "date": "2026-12-09"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/idou/kokyogyomuyomusen/02kiban13_04000108.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02ryutsu18_04000001_00019.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000532.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02ryutsu07_04000607.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban09_04000753.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/denpa_kanri/kaisai/02kiban01_04000336.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/main_sosiki/kenkyu/kotekiyoseinikotaeruyubindatatakatsuyo/02ryutsu14_04000232.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00989.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000689.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.pm.gov.au/media/press-conference-whyalla-0": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.pm.gov.au/media/building-stronger-future-whyalla": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.pm.gov.au/media/radio-interview-abc-sydney-26": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.pm.gov.au/media/our-reform-having-real-impact": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/elon-musk-gives-up-best-breakfast-food-over-weight-gain-5154334.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/chinese-mathematician-wei-dongyi-wins-two-science-awards-worth-150-000-this-year-5153841.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/tech-billionaire-jeff-bezos-makes-first-sports-team-investment-with-liverpool-stake-5153577.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/princeton-trained-mathematician-levent-alpoge-claims-to-have-solved-eight-long-standing-math-problems-with-ai-5154260.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/10/2003869191": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.bloomberg.com/jp/news/articles/2026-12-09/TPSRRIKJH6V500": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.afr.com/policy/economy/australia-is-on-the-front-line-of-global-ai-cyber-threats-20261209-p61kxj": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://astanatimes.com/2026/12/gitex-global-2026-opens-in-dubai-bringing-together-global-tech-leaders/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://sabq.org/article/if4ti40": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001322.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000429.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.tc260.org.cn/tc260/xwdt1/202612/33686e464be0424b8e82e710707dadc6.shtml": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188074": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188082": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188076": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188080": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188077": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188075": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188081": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12706": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12702": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12700": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261209/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/ma_2601209/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.camara.leg.br/noticias/1327892-camara-aprova-prorrogacao-de-prazo-para-estados-aplicarem-recursos-em-conectividade-das-escolas": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://www.trai.gov.in/node/19069": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-pali-city-surrounding-areas": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-kasganj-uttar-pradesh-upbhokta-sanrakchhan-kalyan-samiti": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-mehsana-gujarat-bhavnagar-grahak-suraksha-mandal-0": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-banaskantha-gujarat-consumer-protection-association": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-bhadohi-uttar-pradesh-consumer-guild": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-gurdaspur-punjab-vodafone-idea-limited": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-balotra-rajasthan-reliance-jio-infocomm-ltd": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-gir-somnath-gujarat-vodafone-idea-limited": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-diu-dadra-and-nagar-haveli-and-daman-and-diu-vodafone": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://moda.gov.tw/press/press-releases/21776": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//edf71138-8084-44b0-b4f0-d78183a64505": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//eb34cf43-a280-4400-86fc-20934571703d": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//ad55ad0a-2aa9-42c3-9caa-c093c746faa8": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//3ce0ffa7-c18b-4c97-990d-b6d988c458ba": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//2270e4ab-bb1e-47e1-8cc5-9b1054bb8e3f": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://mst.gov.vn/viet-nam-hoa-ky-thuc-day-hop-tac-cong-nghe-va-phat-trien-ha-tang-so-197261209153030106.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://mst.gov.vn/dong-hanh-tao-dieu-kien-de-kieu-bao-dong-gop-cho-su-phat-trien-dat-nuoc-197261208201335555.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://mst.gov.vn/kinh-te-so-dong-gop-gan-22-muc-tang-truong-grdp-cua-ha-noi-197261206130637389.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://mst.gov.vn/tu-mot-cu-cham-den-nen-hanh-chinh-so-phuc-vu-nguoi-dan-197261206092824948.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://mst.gov.vn/doi-moi-sang-tao-va-chuyen-doi-so-mo-rong-hop-tac-xuyen-bien-gioi-197261208153106872.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.digital.gov.my/en-GB/siaran/MyFaSA:Permudah-Tempahan-Fasiliti-Awam-Untuk-Rakyat,Optimumkan-Aset-Kerajaan": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.digital.gov.my/en-GB/siaran/Malaysia-Lancar-Dasar-Blockchain-Negara-Dan-Pelan-Tindakan-Blockchain-Negara-2026-2030": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.digital.gov.my/en-GB/penafian": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.digital.gov.my/en-GB/dasar-privasi": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.tbmm.gov.tr/Gundem/GelenKagitDetay/5d01a321-ebbe-4e33-9f07-01a24fa1db1b": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.gov.kz/memleket/entities/maidd/press/news/details/1346672?lang=en": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.gov.kz/memleket/entities/maidd/press/news/details/1346057?lang=en": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.gov.kz/org/maidd/activities/5": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.gov.kz/org/maidd/press/news/details/1346672?lang=en": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.gov.kz/org/maidd/press/news/details/1346057?lang=en": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://sedeelectronica.sic.gov.co/comunicado/sic-abre-investigacion-por-presuntas-irregularidades-en-la-contratacion-del-mantenimiento-de-radares-que-apoyan-el-control-del-trafico": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://sedeelectronica.sic.gov.co/taxonomy/term/393": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://sedeelectronica.sic.gov.co/noticias/la-sic-trazo-la-hoja-de-ruta-para-los-proximos-cuatro-anos-durante-su-audiencia-publica-de-rendicion-de-cuentas-2026": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://sedeelectronica.sic.gov.co/taxonomy/term/392": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://sedeelectronica.sic.gov.co/taxonomy/term/621": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.sanews.gov.za/features-south-africa/womens-courage-must-inspire-fight-against-gbvf-morolong": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.sanews.gov.za/south-africa/motorists-urged-drive-safely-n3-soccer-fans-and-holidaymakers-head-durban": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.sanews.gov.za/south-africa/north-west-premier-mec-lead-anti-gbvf-march": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.sanews.gov.za/south-africa/government-publishes-amendments-west-coast-rock-lobster-recreational-fishing-season": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.sanews.gov.za/south-africa/ndb-us-1-billion-loan-support-sas-passenger-rail-infrastructure": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.sanews.gov.za/south-africa/transnet-port-terminals-fully-resumes-operations-after-cyber-threat": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.sanews.gov.za/south-africa/saps-shines-spotlight-gbvf-coordinator-anel-barnard": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.sanews.gov.za/south-africa/president-outlines-steps-strengthen-accountability-combat-crime": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.sanews.gov.za/south-africa/government-continues-engage-us-agoa": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.sanews.gov.za/south-africa/president-ramaphosa-defends-gnu-record": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://naltf.gov.ng/i-cannot-recall-the-last-time-our-nation-achieved-such-absolute-unanimity-president-tinubu/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://naltf.gov.ng/president-tinubu-assents-bill-raising-fct-high-court-judge-limit-to-100/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://naltf.gov.ng/speaker-abbas-tajudeen-urges-preservation-of-national-history-at-launch-of-empire-of-scars/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "http://en.kremlin.ru/acts/news/81491": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-10"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//2e19fc66-0a34-4bae-833f-2cd3962e6c95": {
+    "verdict": "blocked-or-js-only-page",
+    "date": "2026-12-10"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//111e2e3a-7b59-467f-add9-a1803e6dbb58": {
+    "verdict": "blocked-or-js-only-page",
+    "date": "2026-12-10"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//cf464322-25e2-4372-89ca-e039008efacd": {
+    "verdict": "blocked-or-js-only-page",
+    "date": "2026-12-10"
   }
 }

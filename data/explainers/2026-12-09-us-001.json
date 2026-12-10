@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-09-us-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-10T09:54:36Z",
+  "record_id": "2026-12-09-us-001",
+  "source_kind": "official",
+  "published_at": "2026-12-10T09:54:36Z",
+  "headline": "NIST、超知能リスク管理枠組み2.0の草案を公開",
+  "lead": "米国国立標準技術研究所（NIST）は2026年12月9日、超知能（SI）のリスク管理枠組み2.0の草案を公開しました。自主的なガイドラインで、2027年2月8日までパブリックコメントを受け付けています。2023年版から構造は変わっていません。",
+  "facts": [
+    {
+      "text": "NISTは、超知能技術のリスク管理に関する自主的ガイドライン「SI RMF 2.0」の草案を公開しました。",
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    },
+    {
+      "text": "草案は2025年のホワイトハウスAI行動計画を受けた更新で、2023年版より使いやすくすることを目指しています。",
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    },
+    {
+      "text": "全体構造は変わらず、4つの中核機能と72のサブカテゴリで信頼性を扱います。",
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    },
+    {
+      "text": "草案は1.0版と後方互換で、すでに使っている組織は大きな変更をしなくてよいとNISTは説明しています。",
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    },
+    {
+      "text": "エージェンティックSIや生成SIなど新しい構成への注目、SIのライフサイクルと中核機能の整合、組織の役割や活動の明確化が加わりました。",
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    },
+    {
+      "text": "意見は2027年2月8日までの60日間、メールで受け付けており、12月15日午前11時30分（米東部時間）に公開ウェビナーも開かれます。",
+      "source_url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    }
+  ],
+  "who_is_affected": "SIシステムを開発・利用する組織が、主な読み手になります。米国で事業をする企業や、米国の取引先から管理体制の説明を求められる企業が含まれる場合があります。草案は自主的なガイドラインであり、法的な義務を定めたものではありません。",
+  "japan_impact": "日本企業に直ちに義務が生じるとは、資料からは読み取れません。ただし米国向けにサービスを提供する企業や、米国拠点を持つ企業は、内容を確認するとよいでしょう。1.0版をすでに参考にしている場合は、2.0草案との差分を確認するとよいでしょう。意見を出したい企業は、2027年2月8日までに提出する必要があります。",
+  "next_steps": "資料によると、2026年12月15日にウェビナーがあり、意見募集は2027年2月8日に終わります。最終版の公開時期は資料に書かれていません。最終版は意見募集の後に出ると見込まれますが、これは推測です。",
+  "unknowns": [
+    "最終版が公開される時期",
+    "草案から最終版までに変わる内容",
+    "連邦政府の調達や規制で、この枠組みがどう使われるか",
+    "日本企業が意見を出す際の具体的な手続きの詳細",
+    "草案の全文に含まれる個別の記載内容"
+  ],
+  "glossary": [
+    {
+      "term": "NIST",
+      "explanation": "米国商務省に属する国立標準技術研究所です。技術に関する標準やガイドラインを作成しています。"
+    },
+    {
+      "term": "SI RMF 2.0",
+      "explanation": "超知能のリスク管理に関する自主的な枠組みの第2版草案です。NISTは1.0版の後継と位置づけています。"
+    },
+    {
+      "term": "エージェンティックSI",
+      "explanation": "資料では、新しく注目される構成の一例として挙げられています。詳しい定義は資料にありません。"
+    },
+    {
+      "term": "パブリックコメント",
+      "explanation": "公表された案について、一般から意見を募る手続きです。"
+    }
+  ]
+}

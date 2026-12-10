@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-09-kz-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-10T09:54:36Z",
+  "record_id": "2026-12-09-kz-001",
+  "source_kind": "media",
+  "published_at": "2026-12-10T09:54:36Z",
+  "headline": "カザフスタン裁判事務局、AIの判決草案支援を議会で報告",
+  "lead": "カザフスタン裁判事務局のアフメツザキロフ局長が、議会で報告しました。民事訴訟80万件超で、自動化システムが判決草案の作成を支援したとのことです。最終判断は裁判官が行い、AIは分析の補助にとどめる方針です。",
+  "facts": [
+    {
+      "text": "裁判事務局のナイル・アフメツザキロフ局長は、国会に当たるクルルタイで、自動化システムが80万件超の民事訴訟で判決草案の作成を支援したと述べました。",
+      "source_url": "https://en.tengrinews.kz/kazakhstan_news/ai-helped-draft-rulings-in-800000-court-cases-in-kazakhstan-275355/"
+    },
+    {
+      "text": "局長は、民事訴訟200万件のうち80万件超でこのシステムが使われたと説明しました。",
+      "source_url": "https://en.tengrinews.kz/kazakhstan_news/ai-helped-draft-rulings-in-800000-court-cases-in-kazakhstan-275355/"
+    },
+    {
+      "text": "対象は、国の데이터ベースの情報から判決を用意できる定型的な紛争です。",
+      "source_url": "https://en.tengrinews.kz/kazakhstan_news/ai-helped-draft-rulings-in-800000-court-cases-in-kazakhstan-275355/"
+    },
+    {
+      "text": "システムは600万件超の民事判例から関連性の高い判決を示し、結果の予測も行い、当事者は本審理の前に予測を見られます。",
+      "source_url": "https://en.tengrinews.kz/kazakhstan_news/ai-helped-draft-rulings-in-800000-court-cases-in-kazakhstan-275355/"
+    },
+    {
+      "text": "局長は、最終判断は裁判官が行い、判決は人間の裁判官だけが下すべきだと強調しました。",
+      "source_url": "https://en.tengrinews.kz/kazakhstan_news/ai-helped-draft-rulings-in-800000-court-cases-in-kazakhstan-275355/"
+    },
+    {
+      "text": "2026年11月に、サルセンバエフ司法相は、誤りの責任の問題が解決するまで、司法手続きへのAI参加は時期尚早だと述べました。",
+      "source_url": "https://en.tengrinews.kz/kazakhstan_news/ai-helped-draft-rulings-in-800000-court-cases-in-kazakhstan-275355/"
+    }
+  ],
+  "who_is_affected": "直接の対象は、カザフスタンの民事訴訟の当事者と裁判官です。同国の裁判所向けにシステムを提供する事業者や、同国で民事紛争に関わる企業にも関係する場合があります。新たな法的義務が示されたわけではありません。",
+  "japan_impact": "日本企業がすぐに対応を求められる内容は、資料にはありません。カザフスタンで取引や訴訟がある企業は、判決予測が示される運用を知っておくとよいでしょう。公的分野向けにAIを提供する企業は、人間が最終判断をする設計を確認するとよいでしょう。",
+  "next_steps": "資料には、今後の法整備や運用変更の予定は書かれていません。司法相が責任問題の解決を前提に挙げているため、責任の整理が議論になる可能性があります。これは推測です。",
+  "unknowns": [
+    "AI利用に関する法律上の根拠や規則の有無",
+    "誤りがあった場合の責任の所在",
+    "当事者がAI利用を拒否できるかどうか",
+    "判決予測の精度や検証方法",
+    "使われているシステムの提供元や技術の詳細"
+  ],
+  "glossary": [
+    {
+      "term": "クルルタイ",
+      "explanation": "カザフスタンの議会です。局長はここで報告しました。"
+    },
+    {
+      "term": "裁判事務局",
+      "explanation": "資料で Judicial Administration と書かれている機関です。裁判所の運営を担う組織とみられます。"
+    },
+    {
+      "term": "判決草案",
+      "explanation": "裁判官が判断する前の、判決文の下書きです。"
+    }
+  ]
+}

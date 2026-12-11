@@ -1,204 +1,4 @@
 {
-  "https://www.soumu.go.jp/main_sosiki/kenkyu/miraishakaiomisueta/08_kaisai_00001.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/inside-nvidia-billionaire-jensen-huang-s-41-year-marriage-to-wife-lori-5142548.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://e.vnexpress.net/news/tech/tech-news/chinese-electric-supercar-breaks-500-kph-barrier-sets-guinness-world-records-5142308.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/nvidia-ceo-jensen-huang-s-daughter-cancels-south-korea-trip-amid-father-s-affair-revelations-5142338.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/from-ai-to-semiconductors-six-executives-join-forbes-asia-s-power-businesswomen-list-5140574.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.channelnewsasia.com/brand-studio/making-ai-work-singapore-enterprises-6518716": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://businessday.ng/technology/article/wall-street-quietly-freezes-data-center-loans-ahead-of-13-4bn-ai-debt-wall/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.youm7.com/story/2026/11/9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A3%D8%B5%D8%A8%D8%AD%D8%AA-%D9%85%D8%B7%D9%88%D8%B1%D9%8B%D8%A7-%D9%84%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D9%84%D9%8A%D8%B3-%D9%85%D8%AC%D8%B1%D8%AF/7611840": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01toukei07_01000296.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00310.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001294.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187942": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187944": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187937": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187936": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187934": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187938": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187941": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187935": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12644": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12628": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.mddi.gov.sg/newsroom/keynote-address-by-sms-tan-kiat-how-at-the-launch-of-equinix-s-data-centre-sg6-/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "http://www.trai.gov.in/telecommunication-interconnection-port-charges-third-amendment-regulations-2026": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-port-charges-third": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.oaic.gov.au/news/blog/privacy-impact-assessments": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.oaic.gov.au/news/blog/smart-glasses-under-the-microscope": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.oaic.gov.au/news/speeches/law-council-of-australia": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.ey.gov.tw/Page/9277F759E41CCD91//2e50c1f3-7a72-49d1-8795-0868b814a667": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.gov.kz/memleket/entities/maidd/press/news/details/1325776?lang=en": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.gov.kz/org/maidd/press/news/details/1325776?lang=en": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.minciencia.gob.cl/noticias/ministerio-de-ciencia-tecnologia-conocimiento-e-innovacion-financia-con-1000-millones-tres-expediciones-antarticas-del-rompehielos-almirante-viel/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://minciencias.gov.co/sala_de_prensa/minciencias-invita-empresas-todo-el-pais-postular-sus-innovaciones-al-milagro-del": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://sedeelectronica.sic.gov.co/noticias/la-sic-implemento-una-nueva-funcionalidad-en-la-plataforma-servicios-en-linea": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://sedeelectronica.sic.gov.co/noticias/la-sic-impulsa-la-transformacion-de-la-red-cati-para-conectar-conocimiento-propiedad-industrial-y-aprovechamiento": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.senado.gob.ar/prensa/24610/noticias": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.senado.gob.ar/prensa/24609/noticias": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.privacy.org.nz/tuhono-connect/statements-media-releases/final-report-into-manage-my-health-inquiry-a-wake-up-call-for-agencies/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.sanews.gov.za/south-africa/sas-export-credit-insurance-corporation-mark-25-year-anniversary": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.sanews.gov.za/south-africa/incoming-councillors-urged-serve-communities": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.sanews.gov.za/south-africa/strengthening-state-capability-key-africas-inclusive-growth": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.sanews.gov.za/south-africa/hot-conditions-parts-sa": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.sanews.gov.za/south-africa/nsg-hosts-economic-governance-school-programme-public-sector-leaders": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.sanews.gov.za/south-africa/access-justice-conference-get-underway": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.sanews.gov.za/south-africa/new-councillors-urged-prioritise-service-delivery": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.sanews.gov.za/south-africa/eskom-turns-sustaining-gains": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.sanews.gov.za/south-africa/police-arrest-more-400-suspects-tshwane": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.sanews.gov.za/south-africa/festive-season-eastern-cape-steps-crime-prevention-efforts": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://naltf.gov.ng/deputy-speaker-benjamin-kalu-hails-flamingos-fifa-u17-world-cup-triumph/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "http://en.kremlin.ru/acts/news/81193": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-10"
-  },
-  "https://www.itnews.com.au/news/gov-proposes-ai-safety-regulator-630244": {
-    "verdict": "blocked-or-js-only-page",
-    "date": "2026-11-10"
-  },
   "https://www.soumu.go.jp/main_sosiki/singi/toukei/kijun/kaigi/02shingi05_02000843.html": {
     "verdict": "triage-irrelevant",
     "date": "2026-11-11"
@@ -6130,5 +5930,97 @@
   "https://www.ey.gov.tw/Page/9277F759E41CCD91//cf464322-25e2-4372-89ca-e039008efacd": {
     "verdict": "blocked-or-js-only-page",
     "date": "2026-12-10"
+  },
+  "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.soumu.go.jp/main_sosiki/kenkyu/hougakuken/R08_tsuushin_01_shiryou.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi03_02000018.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban14_04001387.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban16_04000978.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban16_04000976.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001600.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000852.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_yukoriyo/ninshousagyo/02kiban16_04000977.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.pm.gov.au/media/press-conference-sydney-41": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/hong-kong-billionaire-li-ka-shing-backed-hutchmed-eyes-1b-china-market-for-newly-approved-blood-disorder-drug-5154504.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/tech-billionaire-dubbed-indonesia-s-bill-gates-loses-6-6b-in-a-year-5154950.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/billionaire-lucy-guo-grants-strangers-wishes-daily-until-christmas-from-fast-food-meal-to-designer-shoes-5155093.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://e.vnexpress.net/news/tech/enterprises/billionaire-forrest-li-s-sea-limited-commits-929m-to-build-singapore-data-center-5154891.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/ex-foxconn-engineer-luo-chao-becomes-billionaire-as-shares-of-his-tech-firm-suzhou-lieqi-soar-nearly-400-on-debut-5154906.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/leading-physicist-who-left-us-after-four-decades-to-join-chinese-university-wins-buckley-prize-5154742.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://e.vnexpress.net/news/tech/vietnam-innovation/claude-overtakes-chatgpt-in-google-s-trending-searches-in-vietnam-5154699.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://arabic.arabianbusiness.com/allnews/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%B9%D9%8A%D8%AF-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%86": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-11"
+  },
+  "https://www.arabianbusiness.com/business/technology/uae-issues-new-telecom-law-introducing-data-centre-licensing-and-regulation": {
+    "verdict": "body-too-short",
+    "date": "2026-12-11"
+  },
+  "https://www.ynetnews.com/tech-and-digital/article/syw0axuxqx": {
+    "verdict": "missing-publication-date",
+    "date": "2026-12-11"
+  },
+  "https://mataram.antaranews.com/berita/558617/kemkomdigi-menjelaskan-isi-konsultasi-dengan-as-soal-rancangan-perpres-ai": {
+    "verdict": "stale-publication-date",
+    "date": "2026-12-11"
   }
 }

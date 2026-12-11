@@ -1,1 +1,9 @@
-{}
+{
+  "2026-12-11-cn-001": {
+    "tries": 1,
+    "last": "2026-12-11",
+    "reasons": [
+      "rejected: copied-from-source(lead),copied-from-source(fact[0])"
+    ]
+  }
+}

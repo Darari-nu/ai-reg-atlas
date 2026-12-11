@@ -328,5 +328,95 @@
       "https://en.tengrinews.kz/kazakhstan_news/ai-helped-draft-rulings-in-800000-court-cases-in-kazakhstan-275355/"
     ],
     "country_anchor": "/country/kz/#updates"
+  },
+  {
+    "id": "2026-12-10-cn-001",
+    "date": "2026-12-10",
+    "country": "cn",
+    "axis": "transparency",
+    "change_type": "guideline_draft",
+    "legal_stage": "final_guidance",
+    "source_kind": "official",
+    "title": "全国ネットワーク安全標準化技術委員会、個人情報識別ガイドラインを公表",
+    "summary": {
+      "what": "個人情報識別の方法や要素を解説する実践ガイドラインの公表",
+      "who": "全国ネットワーク安全標準化技術委員会（TC260）",
+      "when_impact": "2026年12月10日公表"
+    },
+    "detail": "全国ネットワーク安全標準化技術委員会（TC260）秘書処は、個人情報保護政策や法規制の理解および実施を支援するため、「ネットワーク安全標準実践ガイドライン——個人情報保護 個人信息識別指南」を公布した。本ガイドラインは、個人情報の識別方法を提示し、識別要素についての解説と事例を示すことで、個人情報取扱者に対する実務的な指針を提供するものとなっている。",
+    "so_what": "個人情報保護法制における個人情報の範囲や識別方法の解釈を示すものであり、関連データを扱う企業は実務上の参照基準として確認が必要となる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "China publishes practice guide on personal information identification and cybersecurity standards",
+    "publication_date": "2026-12-10",
+    "discovered_at": "2026-12-11",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.tc260.org.cn/tc260/tzgg/202612/1f38ae6dffab47f5b7b3e432f3ceaaaf.shtml"
+    ],
+    "country_anchor": "/country/cn/#axis-transparency"
+  },
+  {
+    "id": "2026-12-10-us-001",
+    "date": "2026-12-10",
+    "country": "us",
+    "axis": "enforcement_body",
+    "change_type": "other",
+    "legal_stage": "bill",
+    "source_kind": "media",
+    "title": "中国商務省、米国のAI・半導体規制強化法案に反発し対抗措置を警告",
+    "summary": {
+      "what": "米国の国防権限法案に盛り込まれたAI・半導体規制強化に対し中国商務省が対抗措置を警告",
+      "who": "中国商務省",
+      "when_impact": "2026年12月10日の発表"
+    },
+    "detail": "中国商務省は10日、米連邦議会が2027会計年度の国防権限法案に中国向けの人工知能（AI）や半導体の規制強化策を盛り込んだことを受けて報道官談話を発表した。「米側が独断専行するならば、必ず断固たる対抗措置を講じる」と警告した。国防権限法案には、半導体製造装置の対中輸出規制を巡る同盟国との連携強化や、先端半導体の所在確認による密輸防止措置などが含まれている。",
+    "so_what": "米国の対中AI・半導体規制の動向や中国側の報復措置がサプライチェーンや海外展開に与える影響を注視する必要があります。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "China strongly opposes US AI and semiconductor export controls",
+    "publication_date": "2026-12-10",
+    "discovered_at": "2026-12-11",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.jiji.com/jc/article?k=2026121001442&g=int"
+    ],
+    "country_anchor": "/country/us/#axis-enforcement_body"
+  },
+  {
+    "id": "2026-12-11-cn-001",
+    "date": "2026-12-11",
+    "country": "cn",
+    "axis": "prohibited_uses",
+    "change_type": "status_change",
+    "legal_stage": "in_force",
+    "source_kind": "media",
+    "title": "中国政府、AI恋人規制を定める擬人化インタラクティブサービス管理暫定弁法を施行",
+    "summary": {
+      "what": "人間のような人格や感情的交流を持つAIサービスを対象に、自傷行為の誘導禁止や長時間利用への警告を義務化",
+      "who": "中国政府",
+      "when_impact": "2026年7月15日施行"
+    },
+    "detail": "中国政府は2026年7月15日に「人工知能擬人化インタラクティブサービス管理暫定弁法」を施行した。人間のような人格や話し方を持ち、利用者と継続的に感情的な交流をするAIサービスを対象とし、「AI恋人」や「AIパートナー」「AI友人」、音声やアバター型の擬人化AIなどが含まれる。自傷行為の誘導禁止、長時間利用への警告などが定められており、内容は8つの柱に整理されている。",
+    "so_what": "中国向けにAI恋人やパートナーなどの擬人化AIサービスを展開する事業者は、自傷行為の誘導防止や長時間利用への警告機能を実装する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "China implements interim provisions on AI companion and generative interactive services",
+    "publication_date": "2026-12-11",
+    "discovered_at": "2026-12-11",
+    "effective_date": "2026-07-15",
+    "deadline_date": null,
+    "sources": [
+      "https://www.nikkei.com/prime/digital-governance/article/DGXZQOUC230590T20C26A7000000"
+    ],
+    "country_anchor": "/country/cn/#axis-prohibited_uses"
   }
 ]

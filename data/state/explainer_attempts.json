@@ -1,9 +1,10 @@
 {
   "2026-12-11-cn-001": {
-    "tries": 1,
-    "last": "2026-12-11",
+    "tries": 2,
+    "last": "2026-12-12",
     "reasons": [
-      "rejected: copied-from-source(lead),copied-from-source(fact[0])"
+      "rejected: copied-from-source(lead),copied-from-source(fact[0])",
+      "rejected: copied-from-source(lead),copied-from-source(fact[0]),copied-from-source(glossary[0])"
     ]
   }
 }

@@ -418,5 +418,35 @@
       "https://www.nikkei.com/prime/digital-governance/article/DGXZQOUC230590T20C26A7000000"
     ],
     "country_anchor": "/country/cn/#axis-prohibited_uses"
+  },
+  {
+    "id": "2026-12-13-tw-001",
+    "date": "2026-12-13",
+    "country": "tw",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "国家科学技術委員会（NSTC）、「台湾スマート国家行動プラン」を公表",
+    "summary": {
+      "what": "10年で1,000億ドルの投資牽引と2GW算力基盤構築を目指す計画",
+      "who": "国家科学技術委員会（NSTC）、国家発展委員会、経済部、デジタル発展部",
+      "when_impact": "2026年12月13日公表、今後10年間で段階的に推進予定"
+    },
+    "detail": "台湾の国家科学技術委員会（NSTC）は、国家発展委員会、経済部、デジタル発展部などの関係省庁と共同で「台湾スマート国家行動方案（スマート国家行動プラン）」を策定したと発表した。頼清徳総統が掲げる「AI新十大建設」および「人工知能島」構想を具体化するもので、今後10年間で官民連携により1,000億米ドルの投資を誘致し、少なくとも2GW規模の先進的計算力インフラを整備する。主な柱として、(1) ソブリンAI基盤の構築（主権AIモデル、データガバナンス体制、開発プラットフォーム等の整備）、(2) 半導体やシリコンフォトニクスを基盤とする重要技術の強化、(3) 製造業やサービス業、公共サービスへのAI導入による産業転換・高度化の促進を掲げている。",
+    "so_what": "台湾における計算資源の拡充やソブリンAIモデル構築が国家主導で支援され、現地でのインフラ調達や事業展開の追い風となる見込み。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Taiwan government launches Smart Nation Action Plan for AI ecosystem",
+    "publication_date": "2026-12-13",
+    "discovered_at": "2026-12-14",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.nstc.gov.tw/folksonomy/detail/ee59a1b4-1289-484a-9d85-b2dab393b4a4?l=CH"
+    ],
+    "country_anchor": "/country/tw/#updates"
   }
 ]

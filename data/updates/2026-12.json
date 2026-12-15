@@ -448,5 +448,35 @@
       "https://www.nstc.gov.tw/folksonomy/detail/ee59a1b4-1289-484a-9d85-b2dab393b4a4?l=CH"
     ],
     "country_anchor": "/country/tw/#updates"
+  },
+  {
+    "id": "2026-12-15-jp-001",
+    "date": "2026-12-15",
+    "country": "jp",
+    "axis": "transparency",
+    "change_type": "guideline_draft",
+    "legal_stage": "draft_or_consultation",
+    "source_kind": "official",
+    "title": "総務省、AIの権利侵害等を抑制するための指針案に関する意見募集の結果を公表",
+    "summary": {
+      "what": "AIの権利侵害等を抑制するための指針案に関する意見募集の結果と寄せられた意見に対する考え方の公表",
+      "who": "総務省",
+      "when_impact": "令和8年（2026年）12月15日公表"
+    },
+    "detail": "総務省は、「AIの権利侵害等を抑制するための処務の適正かつ有効な実施に関する指針案」等に対する意見募集を令和8年10月24日から11月24日まで実施した。その結果、6,132件の意見が寄せられたことを受け、提出された意見及び総務省の考え方を公表した。今後は意見募集の結果を踏まえ、速やかに規定の整備等の手続を進める予定である。",
+    "so_what": "総務省によるAIの権利侵害等に関する指針の策定プロセスが進展しており、今後の正式な指針公表や関連施策に備えて動向を注視する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Japan issues guidelines on measures to mitigate negative impacts of AI on election fairness",
+    "publication_date": "2026-12-15",
+    "discovered_at": "2026-12-15",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.soumu.go.jp/menu_news/s-news/01ryutsu02_02000505.html"
+    ],
+    "country_anchor": "/country/jp/#axis-transparency"
   }
 ]

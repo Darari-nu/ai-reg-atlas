@@ -1,256 +1,4 @@
 {
-  "https://artificialintelligenceact.eu/prohibited-ai-practices-under-the-ai-act/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.federalregister.gov/documents/2026/11/13/2026-23155/request-for-information": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.dataprivacybr.org/economistas-publicam-carta-aberta-em-apoio-ao-pl-4-675-2025-sobre-concorrencia-em-mercados-digitais/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/from-near-bankruptcy-to-5t-ai-empire-jensen-huang-s-rise-and-fall-at-nvidia-5144063.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/world-s-youngest-self-made-billionaires-double-fortunes-to-4-2b-each-5144032.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/how-jensen-huang-spent-his-last-hours-as-nvidia-ceo-5144260.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://e.vnexpress.net/news/tech/tech-news/singapore-tops-southeast-asia-in-digital-and-ai-competitiveness-5144155.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.scmp.com/news/world/europe/article/3374405/eu-leaders-told-act-now-stay-ai-race-us-and-china": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://mainichi.jp/articles/20261113/pr2/00m/020/825000c": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.bloomberg.com/jp/news/articles/2026-11-13/TOFLILKJH6V700": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://biz.chosun.com/jp/jp-international/2026/11/13/EUPSV3IXOZFFZP7SJPMLX73P7I/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aposta-no-dialogo-e-na-inovacao-para-construir-o-futuro-da-regulacao-dos-transportes": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/meity-flags-physical-ai-data-use-us-data-centre-woes-may-benefit-india/articleshow/135786144.cms": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.milenio.com/estados/proyecto-altamira-gana-oro-concurso-ciencia-colombia": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.perfil.com/canal-e/base-de-datos-sesgadas-cuales-son-los-nuevos-desafios-juridicos-que-trae-el-avance-de-la-inteligencia-artificial-aAyVo2k4GUIm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.youm7.com/story/2026/11/13/%D9%83%D9%8A%D9%81-%D9%8A%D8%AA%D8%B9%D9%82%D8%A8-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%B4-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1/7617238": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000362.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000361.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000424.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000366.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01gyosei08_02000336.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01kiban17_02000078.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187963": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187960": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3187961": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/secretary-of-state-belanger-highlights-government-of-canadas-investments-for-indigenous-communities-from-budget-2026-masters-of-our-destiny.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/secretary-of-state-belanger-highlights-government-of-canadas-investments-from-budget-2026-masters-of-our-destiny.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/parliamentary-secretary-rochefort-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/canada-invests-313-million-in-honda-north-america-to-advance-next-generation-vehicle-manufacturing-in-ontario.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/minister-joly-highlights-government-of-canada-investments-from-budget-2026-masters-of-our-destiny-to-support-industries.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/parliamentary-secretary-bardeesy-highlights-government-of-canada-investments-from-budget2026-masters-of-our-destiny-to-support-industries.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-jamui-bihar-vodafone-idea-limited": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-cooch-behar-west-bengal-hemnagar-sundarban-dream": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "http://www.trai.gov.in/notifications/press-release/trai-releases-quarterly-highlights-action-against-unsolicited-0": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-mumbai-city-maharashtra-patil-foundation-pune": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-jaunpur-uttar-pradesh-citizen-development-institute": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-karauli-rajasthan-bharat-sanchar-nigam-ltd": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "http://www.trai.gov.in/consumer/events/consumer-outreach-program-palwal-haryana-ro-jaipur": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-samba-jammu-and-kashmir-bharti-airtel-limited": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "http://www.trai.gov.in/consumer/events/consumer-outreach-program-hooghly-west-bengal-ro-kolkata": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-mumbai-suburban-maharashtra-patil-foundation-pune": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.tbmm.gov.tr/Gundem/GelenKagitDetay/55257f7e-ace5-4e19-ae54-01a1ce73b8ef": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://minciencias.gov.co/sala_de_prensa/ampliacion-la-hora-cierre-convocatorias-54-y-55": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://minciencias.gov.co/sala_de_prensa/minciencias-propone-una-agenda-nacional-investigacion-e-innovacion-para-que-colombia": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://sedeelectronica.sic.gov.co/noticias/recomendaciones-de-la-sic-la-crc-para-actualizar-las-normas-de-tv-paga": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.argentina.gob.ar/noticias/la-xviii-asamblea-general-del-consejo-federal-para-la-transparencia-se-realizo-en-la-ciudad": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.sanews.gov.za/south-africa/sa-reaffirms-its-stance-championing-dialogue-world": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.sanews.gov.za/south-africa/tourism-hackathon-seek-solutions-industry-challenges": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.sanews.gov.za/south-africa/cachalia-condemns-killing-station-commander-kzn": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.sanews.gov.za/south-africa/chikunga-welcomes-r51bn-boost-strengthen-governments-gbvf-response": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.sanews.gov.za/south-africa/iec-gazettes-names-councillors-elected-2026-local-government-polls": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.sanews.gov.za/south-africa/government-acknowledges-gaps-justice-systems-gbvf-response": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.sanews.gov.za/south-africa/hlabisa-pushes-operational-sadc-disaster-centre": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.sanews.gov.za/south-africa/sadc-countries-urged-strengthen-disaster-readiness": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.sanews.gov.za/south-africa/two-arrested-unlawfully-issuing-drivers-licence": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.sanews.gov.za/south-africa/ethekwini-focuses-infrastructure-sustain-employment-growth": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://naltf.gov.ng/senate-leader-confident-in-state-support-for-74-new-federal-and-subnational-womens-seats/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://naltf.gov.ng/author/onyekachi-ogba/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://naltf.gov.ng/national-assembly-library-research-review-examines-womens-land-tenure-and-food-security-in-nigeria/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://naltf.gov.ng/national-assembly-library-donates-modern-computer-system-to-office-of-the-clerk-of-clerks/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-14"
-  },
-  "https://www.tc260.org.cn/tc260/tzgg/202611/94a30961349844b686e443607dcc7932.shtml": {
-    "verdict": "no-ai-reg-keyword",
-    "date": "2026-11-14"
-  },
-  "https://www.tc260.org.cn/tc260/tzgg/202611/67ff3c40ec9c4be5a794adb8b5319eb1.shtml": {
-    "verdict": "no-ai-reg-keyword",
-    "date": "2026-11-14"
-  },
-  "https://sedeelectronica.sic.gov.co/noticias/iii-congreso-de-autoridades-con-funciones-jurisdiccionales-la-ia-la-innovacion-y-los-nuevos-retos-de-la-propiedad-industrial-y-el-consumo": {
-    "verdict": "gemini-unusable",
-    "date": "2026-11-14"
-  },
   "https://e.vnexpress.net/news/tech/personalities/who-is-kang-wei-husband-of-jensen-huang-s-alleged-mistress-alice-huang-5144388.html": {
     "verdict": "triage-irrelevant",
     "date": "2026-11-15"
@@ -5986,5 +5734,225 @@
   "https://www.gov.kz/org/maidd/press/news/details/1348390?lang=en": {
     "verdict": "gemini-unusable",
     "date": "2026-12-14"
+  },
+  "https://www.federalregister.gov/documents/2026/12/15/2026-25418/self-regulatory-organizations-investors-exchange-llc-notice-of-filing-and-immediate-effectiveness-of": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.dataprivacybr.org/blog/por-que-unificamos-a-data-privacy-brasil/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/china-connects-sixth-reactor-to-grid-this-year-in-world-s-largest-nuclear-power-expansion-5156276.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/samsung-galaxy-a-beats-apple-s-best-selling-iphone-lineup-for-second-straight-quarter-5156219.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.aa.com.tr/en/americas/microsoft-s-president-urges-us-congress-to-accelerate-ai-regulation/4157788": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/ai-for-all-chatbot-launched-in-seoul": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.youm7.com/story/2026/12/15/%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%81%D9%82%D8%A9-%D8%B9%D9%84%D9%89-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85/7656147": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01kiban07_02000136.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000367.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01kiban03_02001035.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01kiban03_02001034.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00314.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000351.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188101": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188098": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-announces-more-than-142-million-to-grow-canadas-food-processing-sector.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.camara.leg.br/noticias/1328722-comissao-aprova-projeto-de-incentivo-a-empreendedores-cientificos": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-dungarpur-rajasthan-mount-abu-international-ham-radio": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-rajkot-gujarat-shree-jagruti-grahak-suraksha-mahila": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-sahebganj-jharkhand-bharti-airtel-limited": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-west-kameng-arunachal-pradesh-bharti-airtel-limited": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-ukhrul-manipur-bharti-airtel-limited": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-keyi-panyor-arunachal-pradesh-bharti-airtel-limited": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "http://www.trai.gov.in/notifications/press-release/press-release-countrys-first-digital-connectivity-rating-certificates": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "http://www.trai.gov.in/node/19099": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "http://www.trai.gov.in/notifications/press-release/trai-assesses-mobile-network-quality-across-farrukhabad-city-and": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-chhindwara-madhya-pradesh-reliance-jio-infocomm-ltd": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//69027dcb-451a-4814-8b80-646b580db92e": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://mst.gov.vn/bac-ninh-phat-hien-hon-200-vu-vi-pham-thuc-thi-quyen-so-huu-tri-tue-trong-nam-2026-197261215150138544.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://mst.gov.vn/hung-yen-dua-ket-qua-nghien-cuu-khoa-hoc-vao-phat-trien-nong-nghiep-ben-vung-1972612151033039.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://mst.gov.vn/bo-khoa-hoc-va-cong-nghe-trao-quyet-dinh-ve-cong-tac-can-bo-197261215145909622.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://mst.gov.vn/bo-khcn-dong-hanh-cung-hai-phong-thao-go-vuong-mac-thuc-day-phat-trien-197261214190840738.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://mst.gov.vn/viet-nam-thuc-day-hop-tac-voi-cac-doi-tac-hoa-ky-trong-cac-linh-vuc-cong-nghe-chien-luoc-197261214200638028.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://mst.gov.vn/thong-bao-ke-hoach-dat-hang-nhiem-vu-nghien-cuu-va-phat-trien-cong-nghe-chien-luoc-thuoc-chuong-trinh-khcndmst-quoc-gia-dac-biet-ve-cong-nghe-chien-luoc-de-tuyen-chon-to-chuc-chu-tri-thuc-hien-lan-3-19726121413422746.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.kvkk.gov.tr/Icerik/9265/mobil-elektronik-haberlesme-hizmetleri-kapsaminda-kisisel-verilerin-islenmesine-iliskin-iyi-uygulamalar-rehberi-yayimlandi": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://sedeelectronica.sic.gov.co/noticias/conoce-hechos-que-puedan-estar-afectando-la-libre-competencia-en-el-sector-panelero": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://sedeelectronica.sic.gov.co/comunicado/sic-ordena-inspeccion-tigo-y-revision-del-cumplimiento-de-los-condicionamientos-de-su-integracion-con-movistar": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://sedeelectronica.sic.gov.co/comunicado/la-superintendencia-de-industria-y-comercio-realiza-visita-de-inspeccion-la-organizacion-clinica-bonnadona-prevenir-sas-en-la-ciudad-de": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://sedeelectronica.sic.gov.co/comunicado/la-superintendencia-de-industria-y-comercio-presente-en-la-inauguracion-de-expoartesanias-2026": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.argentina.gob.ar/noticias/la-aaip-promovio-el-dialogo-para-la-actualizacion-de-la-ley-de-proteccion-de-datos": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.argentina.gob.ar/noticias/la-aaip-reunio-en-argentina-autoridades-iberoamericanas-de-proteccion-de-datos-personales": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.argentina.gob.ar/aaip/noticias": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.senado.gob.ar/prensa/24721/noticias": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.senado.gob.ar/prensa/24719/noticias": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.sanews.gov.za/south-africa/experts-share-festive-season-identity-theft-scams-watch-out": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.sanews.gov.za/south-africa/over-70-motorists-arrested-drunk-driving-ethekwini": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.sanews.gov.za/south-africa/saps-arrests-18-868-suspects-nationwide-festive-season-operations": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.sanews.gov.za/south-africa/no-cause-alarm-over-new-covid-19-variant": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.sanews.gov.za/south-africa/government-unveils-measures-ease-traffic-and-boost-security-lebombo-port-entry": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.sanews.gov.za/south-africa/manamela-calls-sustainable-student-funding": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.sanews.gov.za/south-africa/over-230-000-universities-enrolment-targets-approved": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.sanews.gov.za/south-africa/npa-identifies-unresolved-gbvf-cases-potential-revival": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.sanews.gov.za/south-africa/constitution-remains-key-advancing-equality-and-transformation-president": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
+  },
+  "https://www.sanews.gov.za/south-africa/csir-gcis-host-cybercrime-awareness-session": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-15"
   }
 }

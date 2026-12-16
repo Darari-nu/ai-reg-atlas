@@ -478,5 +478,35 @@
       "https://www.soumu.go.jp/menu_news/s-news/01ryutsu02_02000505.html"
     ],
     "country_anchor": "/country/jp/#axis-transparency"
+  },
+  {
+    "id": "2026-12-15-tw-001",
+    "date": "2026-12-15",
+    "country": "tw",
+    "axis": "risk_classification",
+    "change_type": "other",
+    "legal_stage": "final_guidance",
+    "source_kind": "official",
+    "title": "デジタル発展部（moda）と労働部、AIリスク分類に基づく労働指針を発表",
+    "summary": {
+      "what": "「雇主運用人工智慧之勞動權益保障指指引」を策定・公表",
+      "who": "台湾のデジタル発展部（moda）および労働部",
+      "when_impact": "企業の採用・評価等におけるAI活用時に透明性や人間による監督等の運用指針を提供"
+    },
+    "detail": "台湾のデジタル発展部（moda）と労働部は、AIリスク分類フレームワークに基づくセクター別指針「雇主運用人工智慧之勞動權益保障指指引」を公表した。本指針は透明性、プライバシー・個資保護、人為的決定と監督、労使コミュニケーション、就業権益の維持の5原則を掲げ、採用・評価・昇進・解雇等の重要事項については最終的に人間が判断し雇用主が責任を負うことを定めている。新たな法的義務を課すものではなく、企業が法令を順守してAIを活用するためのガイドラインとして機能する。",
+    "so_what": "台湾での人事労務分野におけるAI利用に際し、透明性確保や最終的な人間による判断・監督体制の整備など、ガイドラインに沿った運用確認が推奨される。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "主たるAI基本法の法的段階変更ではなく、分散型ガバナンスに基づくセクター別ガイドラインの公表であるため、対EU差分項目に変更はない。"
+    },
+    "canonical_event": "Taiwan ministries implement AI risk classification framework",
+    "publication_date": "2026-12-15",
+    "discovered_at": "2026-12-16",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://moda.gov.tw/press/press-releases/21822"
+    ],
+    "country_anchor": "/country/tw/#axis-risk_classification"
   }
 ]

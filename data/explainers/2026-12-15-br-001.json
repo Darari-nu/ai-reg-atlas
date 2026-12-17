@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-15-br-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-17T01:53:03Z",
+  "record_id": "2026-12-15-br-001",
+  "source_kind": "official",
+  "published_at": "2026-12-17T01:53:03Z",
+  "headline": "ブラジル下院CCJ、教育者研修にAI内容を加える法案を可決",
+  "lead": "ブラジル下院の憲法司法市民権委員会（CCJ）は2026年12月15日、教育者の継続研修にAIの内容を加える法案を可決しました。法案はPL 1614/25です。本会議への採決要求がなければ、法案は上院に送られます。",
+  "facts": [
+    {
+      "text": "ブラジル下院のCCJは、2026年12月15日（火曜日）にPL 1614/25を可決しました。",
+      "source_url": "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores"
+    },
+    {
+      "text": "法案は、あらゆる教育段階の教育関係者の継続研修に、AI、ネットワーク上の安全、個人データ保護の内容を入れる内容です。",
+      "source_url": "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores"
+    },
+    {
+      "text": "法案は国家デジタル教育政策（PNED、法律14.533/23号）を改正するものです。",
+      "source_url": "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores"
+    },
+    {
+      "text": "新しい研修内容は、インターネット民法典（法律12.965/14号）の原則に合わせる必要があると、条文案は定めています。",
+      "source_url": "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores"
+    },
+    {
+      "text": "法案はアリセ・ポルトゥガル議員の報告どおりに可決され、同議員は合憲と判断しました。",
+      "source_url": "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores"
+    },
+    {
+      "text": "法案は先に教育委員会でも可決されており、本会議での採決を求める申し立てがなければ上院に進みます。",
+      "source_url": "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores"
+    }
+  ],
+  "who_is_affected": "主にブラジルの教育機関や教育行政が関わります。教員研修を提供する事業者や、教育向けのデジタルサービスを出す会社にも関係する場合があります。ただし法案は審議の途中で、対象は確定していません。",
+  "japan_impact": "日本企業への直接の義務は、資料からは読み取れません。ブラジルの学校や自治体に教育サービスや研修を提供している場合は、動向を確認するとよいでしょう。AIやデータ保護の研修需要が変わる場合があります。現時点で具体的な対応は必要ありません。",
+  "next_steps": "資料によると、採決要求がなければ法案は上院に送られます。上院の審議日程や施行日は資料にありません。推測ですが、成立までには上院での審議が必要で、時間がかかる場合があります。上院での動きを確認するとよいでしょう。",
+  "unknowns": [
+    "上院での審議の日程",
+    "大統領署名の時期と施行日",
+    "研修の具体的な内容や時間数",
+    "研修を実施する主体や費用の負担",
+    "罰則や監督の仕組みがあるか",
+    "民間の事業者に直接の義務が生じるか"
+  ],
+  "glossary": [
+    {
+      "term": "CCJ",
+      "explanation": "ブラジル下院の憲法司法市民権委員会です。法案が憲法などに合っているかを審査します。"
+    },
+    {
+      "term": "PNED",
+      "explanation": "国家デジタル教育政策です。法律14.533/23号で定められ、教育現場のデジタル活用を進める政策です。"
+    },
+    {
+      "term": "インターネット民法典",
+      "explanation": "ブラジルのインターネット利用の原則や権利を定めた法律12.965/14号です。資料では Marco Civil da Internet と表記されています。"
+    }
+  ]
+}

@@ -508,5 +508,35 @@
       "https://moda.gov.tw/press/press-releases/21822"
     ],
     "country_anchor": "/country/tw/#axis-risk_classification"
+  },
+  {
+    "id": "2026-12-15-br-001",
+    "date": "2026-12-15",
+    "country": "br",
+    "axis": "general",
+    "change_type": "new_regulation",
+    "legal_stage": "bill",
+    "source_kind": "official",
+    "title": "ブラジル下院委員会、教育者研修へのAI活用等導入法案を可決",
+    "summary": {
+      "what": "教育者の継続研修にAI・データ保護等の講習を盛り込む法案の可決",
+      "who": "ブラジル下院憲法司法市民権委員会（CCJ）",
+      "when_impact": "上院可決および大統領署名を経て施行予定"
+    },
+    "detail": "ブラジル下院の憲法司法市民権委員会（CCJ）は2026年12月15日、全教育段階の教育関係者を対象とした継続研修に人工知能（AI）、ネットワーク安全、個人情報保護に関するコンテンツを追加する法案（PL 1614/25）を可決しました。本法案は国家デジタル教育政策法（PNED・法律第14.533/23号）を改正するもので、インターネット民法典の原則に整合させることを定めています。本会議での採決要求が出されない限り、法案は上院へ送付され審議されます。",
+    "so_what": "ブラジル国内の教育機関や教育関連サービス事業者は、今後の法成立に伴うデジタル教育・AI活用講習の義務化に注視が必要です。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Brazil committee approves bill for inclusion of AI content in educator training",
+    "publication_date": "2026-12-15",
+    "discovered_at": "2026-12-17",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores"
+    ],
+    "country_anchor": "/country/br/#updates"
   }
 ]

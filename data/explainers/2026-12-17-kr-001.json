@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-17-kr-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-18T01:16:25Z",
+  "record_id": "2026-12-17-kr-001",
+  "source_kind": "official",
+  "published_at": "2026-12-18T01:16:25Z",
+  "headline": "韓国PIPC、第4期個人情報技術フォーラムの成果を発表",
+  "lead": "韓国の個人情報保護委員会（PIPC）は2026年12月17日、第4期「個人情報技術フォーラム」の総会と成果報告会を開きました。AIを使った情報流出の脅威への対応などを議論し、ガイドラインや報告書などの成果を示しました。新しい義務を定める内容は、出典には書かれていません。",
+  "facts": [
+    {
+      "text": "PIPCは2026年12月17日（木）、ソウル市瑞草区のエルタワーで第4期「個人情報技術フォーラム」の総会・成果報告会を開きました。",
+      "source_url": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12739"
+    },
+    {
+      "text": "同フォーラムは、産学研の専門家がPET（個人情報保護強化技術）の発掘と活用、技術標準化などを話し合う協力体で、2022年9月に第1期が始まりました。",
+      "source_url": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12739"
+    },
+    {
+      "text": "2026年は公開討論会を2回開き、予防・対応、PET安全活用、プライバシー標準化の3分科で研究を進めました。",
+      "source_url": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12739"
+    },
+    {
+      "text": "研究成果として、「個人情報流出予防ガイドライン」と「エージェント・フィジカルAI環境における個人情報リスク分析報告書」などが挙げられました。",
+      "source_url": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12739"
+    },
+    {
+      "text": "会場では、ディープフェイク抑制技術と、マルチモーダルAIによる個人情報の検出・追跡・非識別化技術のR&D成果が紹介されました。",
+      "source_url": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12739"
+    },
+    {
+      "text": "PIPCは2027年の個人情報保護・活用技術のR&D予算を、2026年の133億ウォンから182億ウォン（36.7%増）に増やし、新規事業も進める予定です。",
+      "source_url": "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12739"
+    }
+  ],
+  "who_is_affected": "韓国でAIエージェントやフィジカルAIを提供する企業は、関係する場合があります。個人情報を扱うAIサービスの事業者や、PET、非識別化技術の開発企業も該当する場合があります。ただし、今回の発表は義務を定めたものではありません。",
+  "japan_impact": "日本から韓国へAIサービスを出す企業は、公表された成果物を確認するとよいでしょう。ガイドラインや報告書の位置づけは、本文からは分かりません。韓国拠点や取引先がある場合は、個人情報の流出対策を点検するとよいでしょう。",
+  "next_steps": "資料には、2027年にフォーラムの議論と研究を続け、R&D予算を増やす予定が書かれています。ガイドラインなどの法的な位置づけや、今後の規制化の予定は、資料に書かれていません。規制につながるかどうかは推測できません。",
+  "unknowns": [
+    "ガイドラインや報告書の全文と、法的な拘束力の有無",
+    "企業に新しい義務や罰則が生じるかどうか",
+    "施行日や適用の期限",
+    "各分科の中間成果の具体的な中身",
+    "新規事業の内容"
+  ],
+  "glossary": [
+    {
+      "term": "PIPC（個人情報保護委員会）",
+      "explanation": "韓国で個人情報保護の政策を担う機関です。"
+    },
+    {
+      "term": "PET（個人情報保護強化技術）",
+      "explanation": "仮名化・匿名化の技術や合成データなど、個人情報を守るための技術の総称です。"
+    },
+    {
+      "term": "量子耐性暗号",
+      "explanation": "量子コンピューターが発展しても破られにくいとされる暗号技術です。"
+    },
+    {
+      "term": "R&D",
+      "explanation": "研究開発のことです。"
+    }
+  ]
+}

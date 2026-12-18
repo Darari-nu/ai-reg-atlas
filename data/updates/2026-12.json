@@ -538,5 +538,155 @@
       "https://www.camara.leg.br/noticias/1329938-ccj-aprova-inclusao-de-conteudo-sobre-inteligencia-artificial-na-formacao-de-educadores"
     ],
     "country_anchor": "/country/br/#updates"
+  },
+  {
+    "id": "2026-12-17-us-001",
+    "date": "2026-12-17",
+    "country": "us",
+    "axis": "transparency",
+    "change_type": "guideline_draft",
+    "legal_stage": "draft_or_consultation",
+    "source_kind": "official",
+    "title": "米国標準技術研究所（NIST）、ディープフェイク検知の評価枠組み構築へRFIを公表",
+    "summary": {
+      "what": "ディープフェイク検知技術の鑑識向け評価枠組み策定に向け、専門家への情報提供要請（RFI）を開始",
+      "who": "米国標準技術研究所（NIST）",
+      "when_impact": "RFIの回答期限は2027年2月16日まで。評価用キットを2027年に公開予定"
+    },
+    "detail": "米国標準技術研究所（NIST）は、法執行機関や法医学専門家が裁判等で信頼できるディープフェイク（音声・画像・動画）検知を行えるよう、「Guardians of Forensic Evidence」プロジェクトを立ち上げた。現場の検知手法や運用の課題を把握するため情報提供要請（RFI）を実施し、2027年2月16日まで意見を募集する。収集した知見をもとに評価フレームワークを策定するほか、2027年には検知ツールの精度や限界を独自に検証・評価できる実践用訓練ツール「チャレンジキット」を公開する計画である。",
+    "so_what": "ディープフェイクの検出・識別技術を提供する企業は、司法・法執行分野におけるNISTの技術評価基準や標準化の動向に留意する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "NIST initiates effort to help distinguish deepfakes from real evidence",
+    "publication_date": "2026-12-17",
+    "discovered_at": "2026-12-18",
+    "effective_date": null,
+    "deadline_date": "2027-02-16",
+    "sources": [
+      "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
+    ],
+    "country_anchor": "/country/us/#axis-transparency"
+  },
+  {
+    "id": "2026-12-17-br-001",
+    "date": "2026-12-17",
+    "country": "br",
+    "axis": "timeline",
+    "change_type": "deadline_change",
+    "legal_stage": "bill",
+    "source_kind": "official",
+    "title": "ブラジル下院、AI包括法案PL 2338の本会議採決を21日へ延期",
+    "summary": {
+      "what": "AI法案PL 2338/23の採決日程が議事の重複に伴い翌週月曜日へ延期された。",
+      "who": "ブラジル連邦議会、下院、上院、ブラジル国内のAI事業者",
+      "when_impact": "2026年12月21日に下院および上院で採決が行われる見込み。"
+    },
+    "detail": "ブラジル連邦議会において、人工知能の法的枠組み法案（PL 2338/2023）の下院での採決が2026年12月21日（月）へ延期される見通しとなった。当初は12月17日の下院本会議で予定されていたが、予算案審議の長期化に伴い日程の調整が発生。金曜日に予定されていた各州での議員当選認証式と重なることへの反発や野党の反発を受け、上下両院で合意が図られ、争点のない法案を先行処理した上で、AI法案の採決は下院・上院ともに21日に持ち越されることとなった。",
+    "so_what": "年内の法案成立に向けた審議が大詰めを迎えており、修正条文の動向と21日の採決結果を注視する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Brazil chamber schedules vote on artificial intelligence regulation bill",
+    "publication_date": "2026-12-17",
+    "discovered_at": "2026-12-18",
+    "effective_date": null,
+    "deadline_date": "2026-12-21",
+    "sources": [
+      "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+    ],
+    "country_anchor": "/country/br/#updates"
+  },
+  {
+    "id": "2026-12-17-br-002",
+    "date": "2026-12-17",
+    "country": "br",
+    "axis": "enforcement_body",
+    "change_type": "other",
+    "legal_stage": "bill",
+    "source_kind": "media",
+    "title": "ブラジル下院のAI法案報告者、統治評議会の新設と全世界売上2％の罰金案を提出",
+    "summary": {
+      "what": "AI法案の修正案が提出され、ブラジルAI評議会（CBIA）の新設、全世界売上高2%の罰金、著作権保護規定等が盛り込まれた。",
+      "who": "ブラジル下院報告者（アギナルド・リベイロ下院議員）",
+      "when_impact": "2026年12月17日に修正報告書が提出され、議会での採決に向けた審議が進行中。"
+    },
+    "detail": "ブラジル下院のAI包括法案（PL 2338/2023）の報告者であるアギナルド・リベイロ下院議員は、上院可決後の法案に対する修正報告書を提出した。主な変更点として、AI政策の策定権限を国家データ保護庁（ANPD）から大統領府が議長を務める省庁間組織「ブラジル人工知能評議会（CBIA）」へ移管し、ANPDは「国家データ保護・デジタル権利庁」へと改称して事務局機能を担う形に変更した。また、違反時の罰金について上院案にあった5,000万レアルの上限を撤廃し、企業グループの全世界総売上高の最大2%を課せるよう引き上げた。AI学習における著作権コンテンツ利用への拒否権・報酬請求権・透明性義務の規定や、AI開発を支援する信用状（LCIA）の創設も盛り込まれている。",
+    "so_what": "ブラジル展開企業は、将来的に全世界売上高に基づく高額罰金や学習データの著作権報酬義務が課される可能性に備え、法案の成立動向を注視する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Brazil AI Legal Framework bill rapporteur proposes changes to ANPD and creates AI council",
+    "publication_date": "2026-12-17",
+    "discovered_at": "2026-12-18",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://convergenciadigital.com.br/governo/pl-de-ia-relator-rebaixa-anpd-e-cria-conselho-brasileiro-de-inteligencia-artificial/"
+    ],
+    "country_anchor": "/country/br/#axis-enforcement_body"
+  },
+  {
+    "id": "2026-12-18-kr-001",
+    "date": "2026-12-18",
+    "country": "kr",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "個人情報保護委員会（PIPC）等、AI時代に対応したセキュリティ・個人情報保護総合対策を発表",
+    "summary": {
+      "what": "AIを用いた攻撃へのAI防衛や常時リスク管理の導入を柱とするサイバーセキュリティ・個人情報保護総合対策を発表",
+      "who": "個人情報保護委員会（PIPC）および科学技術情報通信部（MSIT）等",
+      "when_impact": "2027年第1四半期までの死角集中点検や2028年までの常時リスク管理体系の定着を推進"
+    },
+    "detail": "韓国の個人情報保護委員会（PIPC）や科学技術情報通信部（MSIT）などの関係府省は合同で「先制的・回復力中心のサイバーセキュリティ・個人情報保護総合対策」を発表した。AIを用いた攻撃に対してAIで防衛する能動的体制への転換、2027年第1四半期までの不必要なアカウントや未処理個人情報の集中点検、2028年までの全社的常時リスク管理体系の定着を目指す。代表者の責任明確化やCPO・CISO・CIOの連携を求めるとともに、予防投資や迅速な事故対応を行った企業には過徴金を最大40%減免するインセンティブ措置も盛り込まれている。",
+    "so_what": "韓国で事業を展開する企業は、AIを活用したセキュリティ防御体系の構築や、CPO・CISO・CIOの連携による全社的リスク管理体制の整備が必要となる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "South Korea shifts cybersecurity and personal information protection framework to proactive AI defense",
+    "publication_date": "2026-12-18",
+    "discovered_at": "2026-12-18",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12740"
+    ],
+    "country_anchor": "/country/kr/#updates"
+  },
+  {
+    "id": "2026-12-17-kr-001",
+    "date": "2026-12-17",
+    "country": "kr",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "韓国個人情報保護委員会（PIPC）、AI・量子時代に向けた個人情報技術フォーラム総会を開催",
+    "summary": {
+      "what": "AI活用に伴う個人情報流出脅威への対応策や個人情報リスク分析報告書等の研究成果を発表",
+      "who": "韓国個人情報保護委員会（PIPC）",
+      "when_impact": "2026年12月17日発表。2027年に向けてPET技術やR&D支援を拡大予定"
+    },
+    "detail": "韓国の個人情報保護委員会（PIPC）は2026年12月17日、第4期「個人情報技術フォーラム」の総会・成果報告会を開催した。本フォーラムでは、AIを悪用したサイバー攻撃や個人情報流出脅威への対応、量子耐性暗号の導入などが議論され、「個人情報流出予防ガイドライン」や「エージェント・フィジカルAI環境における個人情報リスク分析報告書」といった成果が発表された。また、ディープフェイク抑制技術やマルチモーダルAIによる個人情報検出・非識別化技術などのR&D成果も紹介された。",
+    "so_what": "韓国でAIエージェントやフィジカルAIを展開する企業は、PIPCが策定したガイドラインやリスク分析報告書に基づく適切なプライバシー保護対策の確認が求められる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "South Korea addresses AI and quantum computing privacy issues with technical experts",
+    "publication_date": "2026-12-17",
+    "discovered_at": "2026-12-18",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12739"
+    ],
+    "country_anchor": "/country/kr/#updates"
   }
 ]

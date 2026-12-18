@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "url": "https://www.sanews.gov.za/south-africa/gauteng-deploys-smart-technology-curb-road-infrastructure-vandalism-and-theft",
+    "title": "Gauteng deploys smart technology to curb road infrastructure vandalism and theft",
+    "snippet": "Gauteng deploys smart technology to curb road infrastructure vandalism and theft\n\n            \nThe Gauteng Department of Roads and Transport is piloting smart technology at several intersections across the province to combat the vandalism and theft of road infrastructure. \nThe technology includes re",
+    "country_hint": "za",
+    "source_type": "rss",
+    "source_group": "official_sources",
+    "countries": [
+      "za"
+    ],
+    "priority": "low",
+    "canonical_event": "Gauteng deploys smart technology for road infrastructure",
+    "queued_at": "2026-12-18",
+    "attempts": 0
+  },
+  {
+    "url": "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress",
+    "title": "US House Democrats unveil AI Bill of Rights for 120th Congress",
+    "snippet": "House Democrats offered a first look at their AI policy agenda when they assume power in the next Congress in January with the release of their 10-point AI Bill of Rights that aims to ensure \"AI ...",
+    "country_hint": "us",
+    "source_type": "rss",
+    "source_group": "news_queries",
+    "countries": [
+      "us"
+    ],
+    "priority": "low",
+    "canonical_event": "US House Democrats unveil AI Bill of Rights agenda",
+    "queued_at": "2026-12-18",
+    "attempts": 0
+  }
+]

@@ -1,17 +1,62 @@
 [
   {
-    "url": "https://www.sanews.gov.za/south-africa/gauteng-deploys-smart-technology-curb-road-infrastructure-vandalism-and-theft",
-    "title": "Gauteng deploys smart technology to curb road infrastructure vandalism and theft",
-    "snippet": "Gauteng deploys smart technology to curb road infrastructure vandalism and theft\n\n            \nThe Gauteng Department of Roads and Transport is piloting smart technology at several intersections across the province to combat the vandalism and theft of road infrastructure. \nThe technology includes re",
-    "country_hint": "za",
+    "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188119",
+    "title": "[관계부처 합동] 특허검색의 새로운 시대, 이제 인공지능에게 물어보세요",
+    "snippet": "",
+    "country_hint": "kr",
     "source_type": "rss",
     "source_group": "official_sources",
     "countries": [
-      "za"
+      "kr"
     ],
     "priority": "low",
-    "canonical_event": "Gauteng deploys smart technology for road infrastructure",
-    "queued_at": "2026-12-18",
+    "canonical_event": "South Korea joint ministries introduce AI-powered patent search system",
+    "queued_at": "2026-12-19",
+    "attempts": 0
+  },
+  {
+    "url": "https://www.gov.kz/org/maidd/press/news/details/1351197?lang=en",
+    "title": "Kazakhstan and Cleveland Clinic establish a framework for potential cooperation in healthcare, artificial intelligence and digital innovation",
+    "snippet": "Kazakhstan and Cleveland Clinic establish a framework for potential cooperation in healthcare, artificial intelligence and digital innovation",
+    "country_hint": "kz",
+    "source_type": "scrape_hash",
+    "source_group": "official_sources",
+    "countries": [
+      "kz"
+    ],
+    "priority": "low",
+    "canonical_event": "Kazakhstan and Cleveland Clinic establish healthcare and artificial intelligence cooperation framework",
+    "queued_at": "2026-12-19",
+    "attempts": 0
+  },
+  {
+    "url": "https://www.gov.br/anatel/pt-br/assuntos/noticias/anatel-reune-iniciativas-de-inteligencia-artificial-em-novo-espaco-dedicado-a-inovacao-transparencia-e-valor-publico",
+    "title": "Anatel reúne iniciativas de inteligência artificial em novo espaço dedicado à inovação, transparência e valor público",
+    "snippet": "Alinhada ao Plano Brasileiro de Inteligência Artificial, página apresenta projetos, governança, pesquisas e ações de cooperação voltadas à transformação digital do Estado ...",
+    "country_hint": "br",
+    "source_type": "rss",
+    "source_group": "news_queries",
+    "countries": [
+      "br"
+    ],
+    "priority": "low",
+    "canonical_event": "Brazil Anatel launches initiative and platform for AI regulation and digital transformation",
+    "queued_at": "2026-12-19",
+    "attempts": 0
+  },
+  {
+    "url": "https://www.livemint.com/ai/artificial-intelligence-ai-regulation-ai-law-consumer-protection-ai-harms-meity-consumer-forum-deepfakes-11797506750705.html",
+    "title": "India’s early AI law draft eyes US-like consumer safety model",
+    "snippet": "India’s proposed AI law could go beyond regulating technology to create a dedicated forum for consumers seeking redress over AI-related harm.",
+    "country_hint": "in",
+    "source_type": "rss",
+    "source_group": "news_queries",
+    "countries": [
+      "in"
+    ],
+    "priority": "low",
+    "canonical_event": "India early AI law draft eyes consumer safety and redress model",
+    "queued_at": "2026-12-19",
     "attempts": 0
   },
   {

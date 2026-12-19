@@ -688,5 +688,65 @@
       "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12739"
     ],
     "country_anchor": "/country/kr/#updates"
+  },
+  {
+    "id": "2026-12-19-kr-001",
+    "date": "2026-12-19",
+    "country": "kr",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "韓国科学技術情報通信部（MSIT）、AI基本法制度改善方案の公聴会開催を発表",
+    "summary": {
+      "what": "AI基本法の制度改善方案に関する公聴会の開催を公表",
+      "who": "科学技術情報通信部（MSIT）",
+      "when_impact": "2026年12月19日公表"
+    },
+    "detail": "韓国の科学技術情報通信部（MSIT）は、「人工知能基本法（人工知能発展と信頼基盤造成等に関する基本法）」の制度改善方案に関する公聴会を開催することを発表し、報道資料を案内した。",
+    "so_what": "韓国におけるAI基本法の運用・制度改善に向けた公聴会の動向や今後の具体的な検討案を注視する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "South Korea holds public hearing on AI basic act and system improvement",
+    "publication_date": "2026-12-19",
+    "discovered_at": "2026-12-19",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188116"
+    ],
+    "country_anchor": "/country/kr/#updates"
+  },
+  {
+    "id": "2026-12-18-kr-002",
+    "date": "2026-12-18",
+    "country": "kr",
+    "axis": "transparency",
+    "change_type": "guideline_draft",
+    "legal_stage": "final_guidance",
+    "source_kind": "official",
+    "title": "個人情報保護委員会（PIPC）、「スマートグラス個人情報保護ガイドライン」を公開",
+    "summary": {
+      "what": "AIやカメラを搭載したスマートグラスの開発・利用全過程における個人情報保護基準および推奨事項を定めたガイドラインの公表",
+      "who": "個人情報保護委員会（PIPC）",
+      "when_impact": "2026年12月18日公表"
+    },
+    "detail": "韓国の個人情報保護委員会（PIPC）は、AIやカメラ・マイクが結合したスマートグラスの普及に伴うプライバシー侵害懸念に対応するため、「スマートグラス個人情報保護ガイドライン」を公開した。本ガイドラインは、開発・製造事業者、サービス提供者、業務導入者、一般利用者の主体ごとに、収集、利用・AI分析・学習、送信・提供、保存・破棄の各段階で確認すべき法的義務事項と勧告事項を明確に分類・整理している。",
+    "so_what": "韓国市場向けにAI搭載スマートグラス等の機器やサービスを提供する企業は、撮影・AI学習・データ保管等の各段階における適正処理と透明性確保の対応が求められる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "South Korea publishes smart glasses privacy guidance",
+    "publication_date": "2026-12-18",
+    "discovered_at": "2026-12-19",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12742"
+    ],
+    "country_anchor": "/country/kr/#axis-transparency"
   }
 ]

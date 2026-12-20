@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-17-us-002",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-20T10:19:48Z",
+  "record_id": "2026-12-17-us-002",
+  "source_kind": "media",
+  "published_at": "2026-12-20T10:19:48Z",
+  "headline": "米下院民主党、AI権利章典案を発表　上院でも3法案",
+  "lead": "米下院民主党は、第120回議会に向けた10項目のAI権利章典案を発表しました。フロンティアモデルの展開前審査などを柱とします。上院ではマーク・ケリー議員が、AI安全性に関する3本の法案を提出しました。いずれも提案や提出の段階で、成立した規則ではありません。",
+  "facts": [
+    {
+      "text": "下院民主党のAI・イノベーション経済委員会は、安全性・透明性・人間の制御を掲げる10項目のAI権利章典案を、ジェフリーズ次期下院議長を通じて発表しました。",
+      "source_url": "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+    },
+    {
+      "text": "案は、フロンティアモデルの展開前に、期限を区切った義務的な審査を連邦政府が行うべきだと述べています。",
+      "source_url": "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+    },
+    {
+      "text": "案は、独立した試験、監査、継続的な監視、重大なセキュリティ事案の即時開示も求めています。",
+      "source_url": "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+    },
+    {
+      "text": "案には、ディープフェイクや詐欺からの保護、雇用・住宅・信用・教育・医療に関わる自動意思決定の通知、子供の保護も含まれます。",
+      "source_url": "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+    },
+    {
+      "text": "ジェフリーズ氏は、この章典案を含む決議案を会期の初めに早期に採決すると述べ、案は今後の個別のAI法案の起草にも使うと説明しました。",
+      "source_url": "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+    },
+    {
+      "text": "ケリー上院議員は、AI Risk Assessment and Safety Act、Independent AI Examiner Act、Defense AI Accountability Actの3法案を提出し、うち1本は発見から24時間以内の事案報告と「緊急ブレーキ」要件を盛り込んでいます。",
+      "source_url": "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+    }
+  ],
+  "who_is_affected": "将来法制化された場合、最先端のAIモデルを開発・提供する事業者が主な対象になる場合があります。自動意思決定を雇用や与信などに使う事業者や、子供が使うサービスの提供者にも影響する場合があります。現時点では、対象の範囲を決める法律は成立していません。",
+  "japan_impact": "現時点で、日本企業に直接の法的義務は生じていません。ただし、米国向けにAIを提供する企業は、今後の法案の動きを把握しておくとよいでしょう。米国の取引先から、安全性評価や監査、事案報告の体制を問われる場合があります。自社のAIの用途が、章典案の分野に当たるかを整理しておくとよいでしょう。",
+  "next_steps": "資料によると、下院では会期の初めに章典案を含む決議案を採決する予定です。エネルギー・商務委員会のパローン次期委員長は、フロンティアAI企業の経営者を呼ぶ公聴会を開く意向ですが、日程は示されていません。法案の審議や成立の時期は、資料からは分かりません。推測ですが、個別法案の提出と審議が2027年以降に続くとみられます。",
+  "unknowns": [
+    "章典案を法制化する法案の条文と、対象となる事業者の範囲",
+    "「フロンティアモデル」の定義と、審査を行う機関や手続き",
+    "違反した場合の罰則の有無",
+    "決議案の採決日と、法案の成立見通し",
+    "公聴会の日程",
+    "ケリー議員の3法案が審議される時期"
+  ],
+  "glossary": [
+    {
+      "term": "AI権利章典案",
+      "explanation": "米下院民主党が示したAI政策の10項目の方針案です。決議案として採決される予定で、それ自体が法律になるとは資料に書かれていません。"
+    },
+    {
+      "term": "フロンティアモデル",
+      "explanation": "最先端で高性能なAIモデルを指します。資料には、法的な定義は書かれていません。"
+    },
+    {
+      "term": "第120回議会",
+      "explanation": "2027年から始まる米国の連邦議会の会期です。"
+    },
+    {
+      "term": "サーベイランス・プライシング",
+      "explanation": "個人の情報を監視して価格を変える手法です。章典案は、食料品などでの利用を政府が防ぐべきだとしています。"
+    }
+  ]
+}

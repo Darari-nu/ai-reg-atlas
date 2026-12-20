@@ -748,5 +748,95 @@
       "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12742"
     ],
     "country_anchor": "/country/kr/#axis-transparency"
+  },
+  {
+    "id": "2026-12-17-kz-001",
+    "date": "2026-12-17",
+    "country": "kz",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "other",
+    "source_kind": "official",
+    "title": "カザフスタンAI・デジタル発展部等、米病院グループと医療AI協力のMOU締結",
+    "summary": {
+      "what": "医療・AI・デジタルイノベーション分野における協力枠組みを定めた4者間覚書（MOU）を締結",
+      "who": "カザフスタン人工知能・デジタル発展部、同保健省、UMC、米クリーブランド・クリニック",
+      "when_impact": "2026年12月17日より共同作業部会を通じて具体的取り組みの検討を開始"
+    },
+    "detail": "2026年12月17日、カザフスタン共和国の人工知能・デジタル発展部および保健省は、同国の大学医療センター（UMC）ならびに米国のクリーブランド・クリニックとの間で、医療、テクノロジー・AI、関連ビジネス協力に関する覚書（MOU）を締結した。本協定に基づき、臨床意思決定支援や運用効率化に向けた「責任あるAI」およびデジタルソリューションの探求を含む作業部会を設置し、具体的なプロジェクトの検討を進める。",
+    "so_what": "カザフスタン国内での医療分野における責任あるAI活用・実証に向けた取り組みが進む見込みである。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Kazakhstan and Cleveland Clinic establish healthcare and artificial intelligence cooperation framework",
+    "publication_date": "2026-12-17",
+    "discovered_at": "2026-12-20",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.gov.kz/org/maidd/press/news/details/1351197?lang=en"
+    ],
+    "country_anchor": "/country/kz/#updates"
+  },
+  {
+    "id": "2026-12-17-us-002",
+    "date": "2026-12-17",
+    "country": "us",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "media",
+    "title": "米下院民主党、第120回議会に向けAI権利章典案を発表",
+    "summary": {
+      "what": "米下院民主党がフロンティアモデル審査等を盛り込んだAI権利章典案を発表し、上院でも関連3法案が提出されたこと",
+      "who": "米下院民主党、マーク・ケリー上院議員",
+      "when_impact": "第120回議会（2027年〜）以降"
+    },
+    "detail": "米国下院民主党の「AIおよびイノベーション経済に関する委員会」は、第120回議会におけるAI政策アジェンダとして10項目からなる「AI権利章典（AI Bill of Rights）」の提案を発表した。同提案は、フロンティアモデルの展開前の事前審査・評価の義務化、透明性確保、人間の制御、データプライバシー保護、ディープフェイク・詐欺からの保護、自動意思決定システム導入時の通知、子供のオンライン保護などを柱としている。ヒキーム・ジェフリーズ次期下院議長（民主党）は新議会開始時に決議案として採決を行う意向を示した。また、上院ではマーク・ケリー議員（民主党・アリゾナ州）が、NIST等によるAI安全性協議会の設置や監査官の配置、緊急停止要件などを盛り込んだ3本のAI安全性法案を提出した。",
+    "so_what": "米連邦議会における民主党のAI規制方針（フロンティアモデルの事前評価や監査要件など）の具体化に向け、今後の法案審議動向を継続監視する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "US House Democrats unveil AI Bill of Rights agenda",
+    "publication_date": "2026-12-17",
+    "discovered_at": "2026-12-20",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+    ],
+    "country_anchor": "/country/us/#updates"
+  },
+  {
+    "id": "2026-12-18-in-001",
+    "date": "2026-12-18",
+    "country": "in",
+    "axis": "general",
+    "change_type": "guideline_draft",
+    "legal_stage": "draft_or_consultation",
+    "source_kind": "media",
+    "title": "インド電子情報技術省（MeitY）、消費者救済等を盛り込んだAI法案草案を作成",
+    "summary": {
+      "what": "AI被害救済のための専門消費者フォーラム設置や事故報告、リスク分類等を盛り込んだ包括的AI法規の協議文書草案を作成。",
+      "who": "インド電子情報技術省（MeitY）およびインド市場向けAI開発・提供事業者",
+      "when_impact": "今後のパブリックコンサルテーション提出および法制化プロセスを経て適用される見込み。"
+    },
+    "detail": "インドの電子情報技術省（MeitY）が、将来のAI法に関する協議文書草案『Regulatory framework for artificial intelligence in India: Towards a safe, trusted, innovative, inclusive and future-ready AI ecosystem』を準備中であることが判明した。本草案では「人間の尊厳、権利および監督」を最優先原則とし、リスク分類とアクター分類に基づく比例的な規制、被害特有の規定、責任追及メカニズム、AI事故報告などを提案している。また、米国型の消費者安全モデルを参考に、AIによる不利益や損害を被った利用者が迅速かつ強制力のある判断を得られる専門の消費者フォーラム（規制機関）の創設が検討されている。",
+    "so_what": "インドでAI事業を展開する企業は、将来的にAI事故報告義務や消費者被害に対する法的賠償メカニズムへの対応が必要となる見込み。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "legal_stageが草案・協議段階（draft_or_consultation）であるため、diff_changedはfalse。"
+    },
+    "canonical_event": "India early AI law draft eyes consumer safety and redress model",
+    "publication_date": "2026-12-18",
+    "discovered_at": "2026-12-20",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.livemint.com/ai/artificial-intelligence-ai-regulation-ai-law-consumer-protection-ai-harms-meity-consumer-forum-deepfakes-11797506750705.html"
+    ],
+    "country_anchor": "/country/in/#updates"
   }
 ]

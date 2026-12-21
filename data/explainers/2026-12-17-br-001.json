@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-17-br-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-21T00:44:58Z",
+  "record_id": "2026-12-17-br-001",
+  "source_kind": "official",
+  "published_at": "2026-12-21T00:44:58Z",
+  "headline": "ブラジル下院、AI法案PL 2338/23の採決を21日に延期へ",
+  "lead": "ブラジル下院で、AIの法的枠組みを定める法案PL 2338/23の採決が12月21日（月）にずれ込む見通しです。当初は12月17日に下院の議題に入っていましたが、議会合同会議が長引いたため日程が動きました。上院のAI採決も同じ21日に移す考えが示されています。",
+  "facts": [
+    {
+      "text": "AIの法的枠組みを定める法案PL 2338/23の下院採決は、2026年12月21日（月）になる見通しです。",
+      "source_url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+    },
+    {
+      "text": "この法案は12月17日（木）の下院の議題に入っていました。",
+      "source_url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+    },
+    {
+      "text": "議会合同会議の議長を務めるダヴィ・アルコルンブレ上院議員は、拒否権と予算案を審議した合同会議が長引いたため、下院と上院の採決を18日に延ばすよう提案しました。",
+      "source_url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+    },
+    {
+      "text": "議員の多くが18日に各州で当選認証式に出る予定だったため、議員からは18日開催への批判が出ました。",
+      "source_url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+    },
+    {
+      "text": "アルコルンブレ議員は、下院が18日に争点のない法案を処理してAI法案を月曜に移し、上院のAI法案も月曜に移すと述べました。",
+      "source_url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+    },
+    {
+      "text": "野党のビア・キジス議員は、合意のない議題であるAIを出席者の少ない本会議で採決することに反対を表明しました。",
+      "source_url": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial"
+    }
+  ],
+  "who_is_affected": "法案が成立した場合、ブラジルでAIを開発・提供する事業者が対象になる場合があります。ただし、本文には対象範囲や義務の記載がありません。現時点で直接の義務が生じる企業はありません。",
+  "japan_impact": "ブラジル向けにAIサービスを出す日本企業は、法案の動きを把握しておくとよいでしょう。現地拠点や取引先がある場合は、法案の内容に関する情報収集を担当者に割り当てるとよいでしょう。本文に条文の内容がないため、対応の準備は別の資料で条文を確認してからになります。",
+  "next_steps": "資料によると、下院の採決は12月21日（月）に行われる見通しです。上院のAI採決も同じ21日に移す考えが示されています。成立の時期や施行日は資料にありません。採決がさらに延びる可能性もありますが、これは推測です。",
+  "unknowns": [
+    "下院で可決されるかどうか",
+    "修正された条文の内容",
+    "上院での採決の正式な日程",
+    "成立した場合の施行日",
+    "対象事業者の範囲や罰則の有無"
+  ],
+  "glossary": [
+    {
+      "term": "PL 2338/23",
+      "explanation": "ブラジルでAIの法的枠組みを定める法案の番号です。PLはProjeto de Lei（法案）の略です。"
+    },
+    {
+      "term": "議会合同会議",
+      "explanation": "上院と下院の議員が合同で開く会議です。本文では、拒否権と予算関連法案の審議に使われました。"
+    },
+    {
+      "term": "当選認証式",
+      "explanation": "選挙で当選した人が正式に認められ、就任資格を得る選挙手続きの最終段階です。"
+    }
+  ]
+}

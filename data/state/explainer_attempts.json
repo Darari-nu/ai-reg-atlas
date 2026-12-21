@@ -1,15 +1,17 @@
 {
   "2026-12-17-br-002": {
-    "tries": 1,
-    "last": "2026-12-19",
+    "tries": 2,
+    "last": "2026-12-21",
     "reasons": [
+      "rejected: copied-from-source(glossary[2])",
       "rejected: copied-from-source(glossary[2])"
     ]
   },
   "2026-12-18-in-001": {
-    "tries": 1,
-    "last": "2026-12-20",
+    "tries": 2,
+    "last": "2026-12-21",
     "reasons": [
+      "rejected: copied-from-source(fact[1])",
       "rejected: copied-from-source(fact[1])"
     ]
   }

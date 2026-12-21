@@ -1,6 +1,6 @@
 {
   "https://www8.cao.go.jp/cstp/ai/index.html": "56fbbb3fa69fd0805763f63e0260d845f81c7a19cc7a324f943b9dbe743c94e1",
-  "https://www.soumu.go.jp/menu_news/s-news/index.html": "ffacf0f72b64209175d0255134ec2135d782395c8a1375102a8d8f15bc8145bc",
+  "https://www.soumu.go.jp/menu_news/s-news/index.html": "beb076b8def401216fbfa5c7b54fc60c44c04df9d3ad4030f6533e30dcce5404",
   "https://www.msit.go.kr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "https://www.gov.br/anpd/pt-br": "93b3b3c717cad93f3a764f49731f9eceac2b6cd6d0e7fb4afa712e6e7224ecf7",
   "https://www.nstc.gov.tw/": "bd54f205ef2caa4d390bed35074913e7215ba65d8fe733a2334f4d98d7722973",
@@ -11,14 +11,14 @@
   "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm": "36ac9c91cc69b2fd72253fefd48435beee36196019b361ca5d616bad17e395a7",
   "https://www.cac.gov.cn/wxzw/zcfg/gfxwj/A09370305index_1.htm": "28bde028e6b1ed9a8691bc153effd9b3d91d79e32b05bf5530464e4f929e3b6b",
   "https://www.tc260.org.cn/": "795da0bac2ee107d05c5791eb6b86bc1097a8c1f5ccd3e722f9d38ef70a7c87f",
-  "https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS074&mCode=C020010000": "f7e1212ae77b6081a9113db3c24b6cb45d38f7425e2159cb644e23c589904320",
+  "https://www.pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS074&mCode=C020010000": "f383597964c6fa379dded4f68590b95efd84b020ead3a5a2897c4635edd2a707",
   "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches": "9711627e61313734dcaca203b3ff11e9fb7c67624a93d5a287999913df0d87b8",
   "https://www.mddi.gov.sg/newsroom/": "e7f127bdcee180b442b6ba1483e09ae4b8f96ee77d92fe3ba8f82de6f8bd19a6",
   "https://aiverifyfoundation.sg/news/": "bcb76cead63399a481e7c29219456f47394de12d332dd20cd49f6f216a310bf9",
-  "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233": "e9b66656ffc813d6dbe5d8cee3a9e19048c18750a343f310816c6da110c25ba2",
+  "https://www25.senado.leg.br/web/atividade/materias/-/materia/157233": "045f8979a5b08de89b79993fbf8cfa3ae70e8e7bdf6f262daccf54bbf0f4b4c5",
   "https://www.oaic.gov.au/news": "c95c7bcd2d661fa4fd8c332dfc58bc48e09036ef21bfc6d4a6a2b2e52cc905ad",
   "https://moda.gov.tw/press/press-releases/372": "5413279944547d65a8cce291e3eccc59b2d0c4e41a554b9d5c988e84f35f5509",
-  "https://mst.gov.vn/tin-tuc-su-kien/chuyen-doi-so.htm": "837f9b3d78f2ab3395c3fdcd8d7f6c1c117ab2ed889257643b2e8ac1022a7104",
+  "https://mst.gov.vn/tin-tuc-su-kien/chuyen-doi-so.htm": "b8559ae707ff93eaa62eb69fd83d4c33296afb5e5b9f0df385db910ac3a2b0d3",
   "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/bo-khoa-hoc-va-cong-nghe-c13.htm": "ce133e280fed99e777a208a95c1a200af92564615da111e93a412583ad2dcab9",
   "https://jdih.komdigi.go.id/berita/beranda": "f63d10d230cd01014060e7545bc22bb40876159798715e94d4adf88ecbd7bb73",
   "https://ojk.go.id/id/publikasi/roadmap-dan-pedoman/itsk/default.aspx": "f39b44d67981aaf80513f9690d2fa06ea6192bad16f098cab1ca826d29f0aaf3",
@@ -30,7 +30,7 @@
   "https://www.tbmm.gov.tr/Gundem/GelenKagitlarListe": "3c4a58b3ca3067b523c7b575f3a5f54ff1822f484902e4e64910f21596c0aa2c",
   "https://www.kvkk.gov.tr/Icerik/2015/Duyurular": "ad68e1a0cbf3216427904a2578a5cfcac3bdac3bb1ab333229aa7ae1c053532c",
   "https://www.gob.pe/iaperu": "23ec1b92befbf6698f559b44a730f3e368efe48d8a42d6d389e93c62986abd75",
-  "https://www.gov.kz/org/maidd/press/news/1?lang=en": "29bdc38708eafcb1e5e9ff15c18e98f2c913da29815344ff72ce5d1895129d0c",
+  "https://www.gov.kz/org/maidd/press/news/1?lang=en": "05ce9448daa70b2c081a60b5a4bc84534eeffb145f8171aa8e19e52e69cc36fd",
   "https://www.bakom.admin.ch/fr/intelligence-artificielle": "8abf3aced15ec1eb2bf7175e9980499ca9ec0590621d7acedc721b5fed2f071b",
   "https://www.bj.admin.ch/de/kuenstliche-intelligenz": "6dcb7a3b4a32cee390602bc8aafdafb141f00020a73508726dae6968ae932f30",
   "https://www.edoeb.admin.ch/en/ai-and-data-protection": "be30d6dab0d020f3b904dd7b69fe8a3ea2db17e3b6d32c47cb8f3c77c20d55e2",
@@ -42,6 +42,6 @@
   "https://www.privacy.org.nz/tuhono-connect/statements-media-releases/": "aa3f2f5ac8714743b51bac67cd88e608b8a221faff9b02c0f6ed617ca0ba412d",
   "https://naltf.gov.ng/category/the-senate/": "29ff359b75328fa5f783a07b03bee875e1d66f2ccfc5f2befb28075f70a18f53",
   "https://mcit.gov.eg/en/Artificial_Intelligence": "83f8bde5bd5f690347d67bf713c37a08ef6b22b1054333101313b7df3c3174d8",
-  "http://en.kremlin.ru/acts/news": "e5f0fe6826045e426dfe03844d1fc6616c2683f424456e6df5dc91ea29218af1",
-  "https://www.edpb.europa.eu/news/news_en": "ea7d4ad31a7dc3c2facc89745f1e3ad5d9a8897073da4d95dce9137e625f904e"
+  "http://en.kremlin.ru/acts/news": "78c47307217fae5c691846d0a9b3b95d711cbb9a59aa95f466847407dbd90529",
+  "https://www.edpb.europa.eu/news/news_en": "597b0e0e6809c9be06e033db0d31d66f4adb0d443191221967ac51fd64b3aa67"
 }

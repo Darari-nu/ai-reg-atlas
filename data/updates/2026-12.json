@@ -838,5 +838,65 @@
       "https://www.livemint.com/ai/artificial-intelligence-ai-regulation-ai-law-consumer-protection-ai-harms-meity-consumer-forum-deepfakes-11797506750705.html"
     ],
     "country_anchor": "/country/in/#updates"
+  },
+  {
+    "id": "2026-12-18-jp-001",
+    "date": "2026-12-18",
+    "country": "jp",
+    "axis": "general",
+    "change_type": "guideline_draft",
+    "legal_stage": "draft_or_consultation",
+    "source_kind": "official",
+    "title": "内閣府、AI制度の在り方検討WGとりまとめ案の意見公募を開始",
+    "summary": {
+      "what": "AI制度見直しに向けた検討WGとりまとめ案のパブリックコメントを実施。",
+      "who": "内閣府科学技術・イノベーション推進事務局、AI事業者等",
+      "when_impact": "2026年12月18日から2027年1月17日まで意見を募集。"
+    },
+    "detail": "内閣府は、人工知能戦略本部の人工知能戦略専門調査会に設置された「制度の在り方検討ワーキンググループ」のとりまとめ（案）を公表し、意見募集を開始した。2025年9月に全面施行されたAI法および2026年7月14日閣議決定の「第2期人工知能基本計画」を踏まえ、深刻化するAIリスクに対応するための制度見直しの具体策を検討したもの。意見募集期間は2026年12月18日から2027年1月17日まで。",
+    "so_what": "AI法を含めた国内制度の見直しの方向性が示されており、将来の規制強化や義務化の動きを把握するために内容の精査が必要です。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Japan Artificial Intelligence Strategy Expert Panel holds working group on institutional design and solicits public comments on draft report",
+    "publication_date": "2026-12-18",
+    "discovered_at": "2026-12-22",
+    "effective_date": null,
+    "deadline_date": "2027-01-17",
+    "sources": [
+      "https://www8.cao.go.jp/cstp/stmain/20261218ai.html"
+    ],
+    "country_anchor": "/country/jp/#updates"
+  },
+  {
+    "id": "2026-12-22-cn-001",
+    "date": "2026-12-22",
+    "country": "cn",
+    "axis": "general",
+    "change_type": "new_regulation",
+    "legal_stage": "bill",
+    "source_kind": "media",
+    "title": "米議会、対中AI半導体・関連技術の輸出規制を強化する法案パッケージを可決",
+    "summary": {
+      "what": "対中AI半導体・関連技術へのアクセス遮断を目指す輸出規制強化法案を可決",
+      "who": "米議会（上院および下院）",
+      "when_impact": "大統領署名を経て発効する見込み"
+    },
+    "detail": "米下院は2026年12月21日、対中AI半導体および関連技術へのアクセスを遮断するための輸出規制強化法案パッケージを全会一致で可決した。前日の上院可決に続くもので、議会の監督を強化する「AI監視法」、先端半導体の追跡・密輸検知を義務付ける「チップ安全保障法」、同盟国の輸出規制を米国と同水準に引き上げる「マッチ法」の3法案が含まれる。法案の発効には大統領の署名が必要となる。",
+    "so_what": "米国の対中AI半導体および技術の輸出規制が強化されるため、サプライチェーン管理や国際取引実務に影響を及ぼす可能性がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "US Congress passes legislation tightening AI semiconductor export controls",
+    "publication_date": "2026-12-22",
+    "discovered_at": "2026-12-22",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://biz.chosun.com/jp/jp-international/2026/12/22/BN6L2CFQ7VEP5FPCKT5IOOC3TM/"
+    ],
+    "country_anchor": "/country/cn/#updates"
   }
 ]

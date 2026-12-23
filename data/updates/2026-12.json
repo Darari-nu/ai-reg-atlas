@@ -898,5 +898,95 @@
       "https://biz.chosun.com/jp/jp-international/2026/12/22/BN6L2CFQ7VEP5FPCKT5IOOC3TM/"
     ],
     "country_anchor": "/country/cn/#updates"
+  },
+  {
+    "id": "2026-12-22-cn-002",
+    "date": "2026-12-22",
+    "country": "cn",
+    "axis": "general",
+    "change_type": "new_regulation",
+    "legal_stage": "bill",
+    "source_kind": "media",
+    "title": "米商務省（BIS）、中国企業による米国内AIデータセンター接続制限の規則案を提出",
+    "summary": {
+      "what": "中国企業が米国内データセンター経由でAI計算資源へアクセスすることを制限する規則案の提出",
+      "who": "米商務省（BIS）、米ホワイトハウス行政管理予算局（OMB）、米クラウド事業者、中国AI企業",
+      "when_impact": "今後2週間程度のうちに発表される見込み"
+    },
+    "detail": "米商務省のハワード・ラトニック長官は上院銀行委員会の公聴会にて、中国のAI開発企業が米国のカンザス州やウィスコンシン州などのデータセンターを通じて先端AI計算資源を利用する迂回ルートを遮断するため、既存規制を補完する規則を今後2週間程度で発表すると明かした。ホワイトハウス行政管理予算局（OMB）の記録によると、商務省は12月16日に「懸念対象国による米国データセンターへのアクセス制限（Restricting Foreign Country of Concern Access to U.S. Data Centers）」と題する規制案を提出し、現在審査が進められている。",
+    "so_what": "米国内のAIデータセンターやハイパースケールクラウドを活用・提供する事業者は、対象国企業への計算資源貸与に関する実務上の制限や顧客審査等の対応方針を確認する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "US BIS restricts remote access to advanced AI semiconductors through third-country data centers",
+    "publication_date": "2026-12-22",
+    "discovered_at": "2026-12-23",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://biz.chosun.com/jp/jp-international/2026/12/22/7FZHQMIA5BFG7HCM3OAA2J572M/"
+    ],
+    "country_anchor": "/country/cn/#updates"
+  },
+  {
+    "id": "2026-12-23-ae-001",
+    "date": "2026-12-23",
+    "country": "ae",
+    "axis": "general",
+    "change_type": "new_regulation",
+    "legal_stage": "enacted",
+    "source_kind": "media",
+    "title": "ドバイ国際金融センター（DIFC）、AI・データ保護の改定規則を制定",
+    "summary": {
+      "what": "個人データを処理するAI等の高度システム開発者や運用者の責任明確化および認証要件等を定めた改定データ保護規則を制定",
+      "who": "DIFC管轄内でAIシステムの設計・提供・運用・利用を行う事業者",
+      "when_impact": "推論処理を行うシステムの認証要件等は2028年1月1日より適用開始"
+    },
+    "detail": "ドバイ国際金融センター（DIFC）は、個人データを処理するAI等の高度なシステムの利用を規律する更新版データ保護規則（Data Protection Regulations）の制定を発表した。本改定により、プロバイダー（開発者）、デプロイヤー（導入者）、オペレーター（運用者）の3区分の責任分担が明確化され、ライフサイクル全体の安全管理義務や自律システム担当者（ASO）の役割が整理された。また、個人に関する情報を予測・推計する推論処理（inferential processing）システムに対するガバナンス・監査・認証要件が強化され、対象事業者は2028年1月1日までの遵守が求められる。",
+    "so_what": "DIFC内でAIシステムを提供する企業や利用する企業は、役割に応じた責任分担の整理および2028年1月までの認証取得準備が必要となります。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "本件はDIFC（フリーゾーン）内のデータ保護規則改定であり、既存の差分項目（フリーゾーンの独自規律）の枠組みに含まれるため diff_vs_eu の更新・変更には該当しない。"
+    },
+    "canonical_event": "Dubai DIFC introduces updated AI and data protection regulations",
+    "publication_date": "2026-12-23",
+    "discovered_at": "2026-12-23",
+    "effective_date": null,
+    "deadline_date": "2028-01-01",
+    "sources": [
+      "https://www.arabianbusiness.com/finance/dubai-difc-introduces-new-ai-and-data-protection-regulations"
+    ],
+    "country_anchor": "/country/ae/#updates"
+  },
+  {
+    "id": "2026-12-22-br-001",
+    "date": "2026-12-22",
+    "country": "br",
+    "axis": "general",
+    "change_type": "guideline_draft",
+    "legal_stage": "bill",
+    "source_kind": "media",
+    "title": "ブラジル下院、AI法案（PL 2338/2023）の最終修正草案が急遽提出",
+    "summary": {
+      "what": "AI法案（PL 2338/2023）の最終修正テキストが十分な議論なく下院に急遽提出され懸念が拡大",
+      "who": "ブラジル下院（Câmara）",
+      "when_impact": "2026年12月16日に修正案提出、今後の下院審議に影響"
+    },
+    "detail": "2026年12月16日、ブラジル下院においてAI法案（PL 2338/2023）の最終修正テキストが急遽提出された。公開討論が十分に行われないまま進行していることに対し批判が上がっている。修正案には、医療や自動運転等での手動確認や書類義務付けによる運用負荷の増大、および連邦の例外規定がない状態でのリアルタイム顔認識禁止に伴う防犯システム（サンパウロのSmart Sampa等）停止リスクなど、イノベーション抑制への懸念が示されている。",
+    "so_what": "ブラジルAI法案（PL 2338/2023）の下院審議で手動確認義務やリアルタイム顔認識禁止等の規制強化案が出されており、今後の法案修正の動きを注視する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Brazil AI regulation bill discussion on real-time facial recognition",
+    "publication_date": "2026-12-22",
+    "discovered_at": "2026-12-23",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.estadao.com.br/tecmundo/francisco-forbes/o-freio-de-mao-do-brasil-na-corrida-da-inteligencia-artificial/"
+    ],
+    "country_anchor": "/country/br/#updates"
   }
 ]

@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-22-br-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-23T01:33:16Z",
+  "record_id": "2026-12-22-br-001",
+  "source_kind": "media",
+  "published_at": "2026-12-23T01:33:16Z",
+  "headline": "ブラジル下院にAI法案の最終修正案、批判が拡大",
+  "lead": "ブラジル下院に、AI法案（PL 2338/2023）の最終修正テキストが2026年12月16日に提出されました。出典はEstadãoの署名入りコラム（意見記事）で、筆者は議論が不十分なまま進んでいると批判しています。法案は成立しておらず、内容は筆者の見方を通した記述です。",
+  "facts": [
+    {
+      "text": "AI法案（PL 2338/2023）の最終テキストは、数か月の沈黙の後、2026年12月16日（水）の19時12分に下院で急に出てきたと筆者は書いています。",
+      "source_url": "https://www.estadao.com.br/tecmundo/francisco-forbes/o-freio-de-mao-do-brasil-na-corrida-da-inteligencia-artificial/"
+    },
+    {
+      "text": "筆者は、公開の議論がないまま重要な規則が進められていると批判しています。",
+      "source_url": "https://www.estadao.com.br/tecmundo/francisco-forbes/o-freio-de-mao-do-brasil-na-corrida-da-inteligencia-artificial/"
+    },
+    {
+      "text": "筆者によると、書類作成と人による確認を求める内容のため、医療や教育、自動運転などで事業の拡大が難しくなり、費用も増えるとされています。",
+      "source_url": "https://www.estadao.com.br/tecmundo/francisco-forbes/o-freio-de-mao-do-brasil-na-corrida-da-inteligencia-artificial/"
+    },
+    {
+      "text": "筆者によると、テキストはリアルタイムの顔認識を禁止し、例外には連邦レベルの規則が要るものの、議会はまだその規則を作っていません。",
+      "source_url": "https://www.estadao.com.br/tecmundo/francisco-forbes/o-freio-de-mao-do-brasil-na-corrida-da-inteligencia-artificial/"
+    },
+    {
+      "text": "筆者は、サンパウロの監視カメラ網Smart Sampaが問題視されて、停止に至る可能性があると述べています。",
+      "source_url": "https://www.estadao.com.br/tecmundo/francisco-forbes/o-freio-de-mao-do-brasil-na-corrida-da-inteligencia-artificial/"
+    },
+    {
+      "text": "筆者は、リスクへの懸念は正当であり、問題は規制そのものではなく規制の方法だと主張しています。",
+      "source_url": "https://www.estadao.com.br/tecmundo/francisco-forbes/o-freio-de-mao-do-brasil-na-corrida-da-inteligencia-artificial/"
+    }
+  ],
+  "who_is_affected": "ブラジルでAIを開発・提供する企業が対象になる場合があります。医療、教育、自動運転、公共の安全に関わるサービスは、特に影響を受ける可能性があります。顔認識を扱う事業者や、自治体と取引する事業者も同様です。ただし、対象範囲の詳細は本文から分かりません。",
+  "japan_impact": "ブラジルに向けてAIサービスを出す日本企業は、法案の動きを確認しておくとよいでしょう。現地拠点や取引先が医療、交通、顔認識を扱う場合は、影響の有無を早めに整理するとよいでしょう。内容は筆者の評価を含むため、法案の原文や公的な情報での確認が必要です。",
+  "next_steps": "今後の審議日程や採決時期は、資料に書かれていません。推測ですが、下院での議論や修正が続く可能性があります。日本企業は、法案の原文と公式の審議状況を定期的に確認するとよいでしょう。",
+  "unknowns": [
+    "最終修正テキストの正確な条文と対象範囲",
+    "手動確認や書類の義務が、どのAIに課されるのか",
+    "違反時の罰則の有無と内容",
+    "下院での採決時期と施行日",
+    "リアルタイム顔認識禁止の例外が、実際にどう設計されるのか",
+    "筆者の指摘が、条文の内容と一致しているかどうか"
+  ],
+  "glossary": [
+    {
+      "term": "PL 2338/2023",
+      "explanation": "ブラジルでAIを規制する法案の番号です。下院で審議されています。"
+    },
+    {
+      "term": "リアルタイム顔認識",
+      "explanation": "カメラの映像から、その場で人の顔を照合する技術です。"
+    },
+    {
+      "term": "Smart Sampa",
+      "explanation": "サンパウロ市のカメラ網で、記事では犯罪者の逮捕に役立つ仕組みとされています。"
+    },
+    {
+      "term": "Câmara（下院）",
+      "explanation": "ブラジル議会の下院です。法案はここで審議されています。"
+    }
+  ]
+}

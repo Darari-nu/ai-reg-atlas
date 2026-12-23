@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-23-ae-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-23T01:33:16Z",
+  "record_id": "2026-12-23-ae-001",
+  "source_kind": "media",
+  "published_at": "2026-12-23T01:33:16Z",
+  "headline": "DIFC、AI利用を対象に個人データ保護規則を改定",
+  "lead": "ドバイ国際金融センター（DIFC）は、個人データを扱うAIなどの高度なシステムに関する改定データ保護規則を制定しました。開発者、導入者、運用者の責任を分け、推論処理を行うシステムには認証などの要件が加わります。認証要件の遵守は2028年1月1日からです。",
+  "facts": [
+    {
+      "text": "DIFCは、個人データを処理するAIなどの高度なシステムの利用を対象に、改定したData Protection Regulationsを制定したと発表しました。",
+      "source_url": "https://www.arabianbusiness.com/finance/dubai-difc-introduces-new-ai-and-data-protection-regulations"
+    },
+    {
+      "text": "改定では、システムの開発・導入・運用に関わる者をプロバイダー、デプロイヤー、オペレーターの3区分に分け、それぞれの責任を明確にしました。",
+      "source_url": "https://www.arabianbusiness.com/finance/dubai-difc-introduces-new-ai-and-data-protection-regulations"
+    },
+    {
+      "text": "設計から廃止までのライフサイクル全体で、安全管理と監督を強化するとしています。",
+      "source_url": "https://www.arabianbusiness.com/finance/dubai-difc-introduces-new-ai-and-data-protection-regulations"
+    },
+    {
+      "text": "個人に関する情報を導き出したり予測したり評価したりする推論処理（inferential processing）のシステムは、ガバナンス、監査、認証の要件が強化されます。",
+      "source_url": "https://www.arabianbusiness.com/finance/dubai-difc-introduces-new-ai-and-data-protection-regulations"
+    },
+    {
+      "text": "推論処理を行うシステムの新しい認証要件の対象となる組織は、2028年1月1日から遵守が必要です。",
+      "source_url": "https://www.arabianbusiness.com/finance/dubai-difc-introduces-new-ai-and-data-protection-regulations"
+    },
+    {
+      "text": "新設のRegulation 11により、DIFCのデータ保護コミッショナーは認定の枠組み、認証の枠組み、認証機関、認証そのものを承認できます。",
+      "source_url": "https://www.arabianbusiness.com/finance/dubai-difc-introduces-new-ai-and-data-protection-regulations"
+    }
+  ],
+  "who_is_affected": "DIFCの管轄内で、個人データを使うAIシステムを開発・提供・導入・運用する事業者が対象になる場合があります。特に、個人についての予測や評価を行うシステムを持つ事業者は、認証要件の対象になる場合があります。",
+  "japan_impact": "日本の会社がDIFC内の拠点や顧客にAIサービスを提供するなら、自社の役割がどの区分にあたるかを確認するとよいでしょう。個人の予測や評価を行う機能があるかも棚卸しするとよいでしょう。DIFC内の取引先がある場合は、責任分担を契約でどう定めるかも確認するとよいでしょう。ただし、日本からの提供が対象になるかは資料から分かりません。",
+  "next_steps": "資料に書かれた予定は、推論処理システムの認証要件を2028年1月1日から遵守する、という点です。それ以外の施行日や追加の指針は資料にありません。推測ですが、認証機関の承認が今後進む可能性があります。",
+  "unknowns": [
+    "規則全体の施行日や、2028年1月1日以外の適用時期",
+    "規則の適用範囲の細部（DIFC外の事業者への適用など）",
+    "違反した場合の罰則や制裁の内容",
+    "認証の具体的な基準と、認証機関の承認時期",
+    "自律システム担当者（ASO）を置く義務の範囲"
+  ],
+  "glossary": [
+    {
+      "term": "DIFC",
+      "explanation": "ドバイ国際金融センターの略称です。独自の法令と規制機関を持つ金融センターです。"
+    },
+    {
+      "term": "推論処理（inferential processing）",
+      "explanation": "個人データを使って、その人に関する情報を導き出したり、予測したり、評価したりする処理です。"
+    },
+    {
+      "term": "自律システム担当者（ASO）",
+      "explanation": "Autonomous Systems Officerの略称です。システムのリスクやガバナンス、法令遵守を監督する役割です。"
+    }
+  ]
+}

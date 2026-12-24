@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-23-br-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-24T01:39:20Z",
+  "record_id": "2026-12-23-br-001",
+  "source_kind": "official",
+  "published_at": "2026-12-24T01:39:20Z",
+  "headline": "ブラジル下院、顔認識規制法案を可決し上院へ送付",
+  "lead": "ブラジル下院は、顔認識と生体識別システムの使用を規制する法案（PL 1828/23）を可決し、上院へ送りました。公共の場での利用を認める一方、大量監視や差別的な利用を禁じる内容です。法案はまだ成立しておらず、今後は上院で審議される見込みです。",
+  "facts": [
+    {
+      "text": "ブラジル下院は2026年に、顔認識と生体識別システムの使用を規制するPL 1828/23を可決し、上院へ送りました。",
+      "source_url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital"
+    },
+    {
+      "text": "PL 1828/23の提出者はRodrigo Gambale議員（Pode-SP）で、上院へ送られたのはIsnaldo Bulhões Jr.議員（MDB-AL）の代替案（substitutivo）です。",
+      "source_url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital"
+    },
+    {
+      "text": "代替案は、鉄道・地下鉄・バスの駅、車両内、ホーム、公道、官公庁の施設で、顔認識カメラの使用を認めています。",
+      "source_url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital"
+    },
+    {
+      "text": "使用にあたっては、透明性の確保、データの安全、基本的権利の尊重が求められます。",
+      "source_url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital"
+    },
+    {
+      "text": "大量監視と、差別的・政治的・思想的・宗教的な目的での利用、人や集団の迫害につながる利用は禁じられます。",
+      "source_url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital"
+    },
+    {
+      "text": "下院の記事は、この法案が人間の介入を含む限度を定めると説明しています。",
+      "source_url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital"
+    }
+  ],
+  "who_is_affected": "ブラジルの公共交通機関や官公庁向けに、顔認識システムを提供する企業が対象になる場合があります。生体識別を使う事業者にも影響する場合があります。ただし、民間施設での利用が対象かは、本文からは分かりません。",
+  "japan_impact": "日本からブラジルに顔認識製品を提供する会社は、法案の動きを把握しておくとよいでしょう。ブラジルの公共機関と取引がある場合は、透明性やデータ保護の説明資料を整えておくとよいでしょう。現地拠点がある会社は、大量監視や差別的利用に当たる使い方がないか、確認するとよいでしょう。",
+  "next_steps": "資料によると、法案は上院へ送られました。上院での審議の日程や、施行日は資料に書かれていません。推測ですが、上院で修正されれば、内容が変わる場合があります。審議の進み方を継続して確認するとよいでしょう。",
+  "unknowns": [
+    "上院での審議日程と可決の見通し",
+    "施行日と経過措置の有無",
+    "違反した場合の罰則や監督機関",
+    "民間施設や民間事業者の利用に対する規律",
+    "「人間の介入」の具体的な義務内容",
+    "ブラジルのAI法案PL 2338/2023との関係"
+  ],
+  "glossary": [
+    {
+      "term": "PL 1828/23",
+      "explanation": "ブラジルの顔認識・生体識別システムを規制する法案の番号です。下院が可決し、上院へ送られました。"
+    },
+    {
+      "term": "代替案（substitutivo）",
+      "explanation": "原案に代わるものとして、報告者が示す修正版の法案です。今回はこの版が上院へ送られました。"
+    },
+    {
+      "term": "生体識別",
+      "explanation": "顔や指紋など、身体の特徴で個人を特定する技術です。"
+    }
+  ]
+}

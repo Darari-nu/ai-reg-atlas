@@ -988,5 +988,35 @@
       "https://www.estadao.com.br/tecmundo/francisco-forbes/o-freio-de-mao-do-brasil-na-corrida-da-inteligencia-artificial/"
     ],
     "country_anchor": "/country/br/#updates"
+  },
+  {
+    "id": "2026-12-23-br-001",
+    "date": "2026-12-23",
+    "country": "br",
+    "axis": "prohibited_uses",
+    "change_type": "new_regulation",
+    "legal_stage": "bill",
+    "source_kind": "official",
+    "title": "ブラジル下院、顔認識・生体識別規制法案（PL 1828/23）を可決し上院へ送付",
+    "summary": {
+      "what": "大量監視や差別的利用を制限する顔認識・生体識別システム規制法案等の可決",
+      "who": "ブラジル下院（Câmara dos Deputados）",
+      "when_impact": "下院可決を受け、今後上院での審議が進められる見込み"
+    },
+    "detail": "ブラジル下院は2026年のデジタル法制の振り返りとして、Big Techへの5%課税（Cide-Digital、法律第15.588/26号）やデジタル市場の競合法案（PL 4675/25）とともに、顔認識および生体識別システムの使用を規制する法案（PL 1828/23）を可決し、上院へ送付したと発表した。PL 1828/23は公共交通機関や公道、公共施設での顔認識システムの使用を許容する一方、大量監視や差別的・政治的・宗教的な追跡目的での利用を禁止し、人間の介入や透明性確保、データ保護の遵守を義務付けている。",
+    "so_what": "ブラジルで生体認証やAI技術を活用する企業は、PL 2338/2023に加え、下院を通過した顔認識規制法案（PL 1828/23）の上院審議動向にも注意が必要である。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "本記事は法案（bill）の下院可決を扱うものであり、確定判決・成立・施行には至っていないため差分情報の更新はない。"
+    },
+    "canonical_event": "Brazil legal retrospective on facial recognition and digital competition limits",
+    "publication_date": "2026-12-23",
+    "discovered_at": "2026-12-24",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital"
+    ],
+    "country_anchor": "/country/br/#axis-prohibited_uses"
   }
 ]

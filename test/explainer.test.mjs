@@ -300,6 +300,13 @@ describe('explain run', () => {
     await run(h.deps);
     assert.equal(h.calls(), 0);
   });
+  it('出典本文が文字化けしていたら API を呼ばず、公開もしない', async () => {
+    const h = harness({ records: recs(1), parse: async () => okMsg(), fetchArticle: async () => 'AI \uFFFDI\uFFFD\uFFFD'.repeat(300) });
+    await run(h.deps);
+    assert.equal(h.calls(), 0);
+    assert.deepEqual(h.saved, {});
+    assert.ok(h.logs.some((l) => l.includes('garbled text')));
+  });
   it('入力が上限を超えたら切ってログに残す', async () => {
     const rs = recs(1);
     let sent = '';

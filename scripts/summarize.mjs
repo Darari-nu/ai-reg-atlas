@@ -193,6 +193,7 @@ async function prepareItems(ordered, seenUrls, limit) {
     const gate = mechanicalGate(item, articleText);
     if (!gate.ok) {
       appendDrop({ ...item, reason: gate.reason });
+      if (gate.reason === 'garbled-text') retry.push(item); // 既読にせず、次の回に取り直す（attempts の上限まで）
       if (GATE_SEEN_REASONS.includes(gate.reason)) markSeen(seenUrls, item.url, gate.reason, today); // ゲート落ちは queue に入れない
       continue;
     }

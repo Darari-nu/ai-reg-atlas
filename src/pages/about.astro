@@ -1,6 +1,8 @@
 ---
 import LightLayout from '../layouts/LightLayout.astro';
-import { withBase } from '../lib/data';
+import { getCountries, withBase } from '../lib/data';
+
+const countries = getCountries();
 ---
 
 <LightLayout title="About | AI Reg Atlas">
@@ -16,7 +18,7 @@ import { withBase } from '../lib/data';
       <ul class="list-disc space-y-1 pl-5">
         <li><strong>一次ソース主義</strong> — すべての要約に原文リンクを添える。3クリック以内に原文へ。新しい動きを早く拾うため、許可リストに載せた信頼できる報道機関・専門機関の記事も出典にしている。その場合は更新カードに『報道』と表示し、公式発表とは区別する。</li>
         <li><strong>差分主義</strong> — 全文ではなく「EUと何が違うか」を4分類（厳しい・緩い・規定なし・独自）で示す。</li>
-        <li><strong>完全自動</strong> — 日次の巡回・要約・更新は GitHub Actions と Gemini API による自動運用。人間は週次レビューのみ。</li>
+        <li><strong>完全自動</strong> — 日次の巡回・要約・更新は GitHub Actions と Gemini API による自動運用。更新・解説記事・週報は自動で公開し、公開前の人の確認は行っていない。</li>
       </ul>
     </section>
 
@@ -31,7 +33,8 @@ import { withBase } from '../lib/data';
     <section class="mt-10 space-y-3">
       <h2 class="font-display text-lg font-semibold">AI利用の透明性</h2>
       <p>
-        更新フィードの要約は Gemini API により自動生成され、JSON Schemaによる構造検証と人間の週次レビューを経て公開される。
+        更新フィードの要約は Gemini API により自動生成され、解説記事と週報は Claude API により自動生成される。
+        いずれもプログラムによる形式などの検査を通ったものを自動で公開し、公開前の人の確認は行っていない。誤りが含まれることがある。
         出典のない要約はデータに反映しない。巡回は robots.txt を尊重し、日次1回のみ。
       </p>
     </section>
@@ -42,7 +45,7 @@ import { withBase } from '../lib/data';
         全データはオープンに公開しています（コード: MIT / データ: CC BY 4.0）。
       </p>
       <p class="font-mono text-xs text-ink/60">
-        対象: EU・日本・米国・英国・中国・韓国・シンガポール・カナダ・ブラジル・インド・豪州・台湾・カンボジア・ベトナム（国の追加は countries.yaml に1ブロック）
+        対象（{countries.length}の国・地域）: {countries.map((c) => c.name_ja).join('・')}（国の追加は countries.yaml に1ブロック）
       </p>
     </section>
 

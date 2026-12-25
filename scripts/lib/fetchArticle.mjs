@@ -1,4 +1,5 @@
-// 出典ページの本文取得（summarize と explain で共有）。挙動は summarize.mjs に置いていた頃から変えていない
+// 出典ページの本文取得（summarize と explain で共有）
+import { decodeHtmlResponse } from './decodeHtml.mjs';
 import { JINA_READER_PREFIX, readerBody } from './pipeline.mjs';
 import { fetchWithUa } from './userAgent.mjs';
 
@@ -12,7 +13,7 @@ export async function fetchText(url, timeoutMs = TIMEOUT_MS) {
   try {
     const res = await fetchWithUa(url, { signal: ctrl.signal });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return await res.text();
+    return await decodeHtmlResponse(res); // Shift_JIS 等を UTF-8 と決めつけて読むと文字化けする
   } finally {
     clearTimeout(t);
   }

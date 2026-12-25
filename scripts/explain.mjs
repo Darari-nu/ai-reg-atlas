@@ -17,6 +17,7 @@ import {
   recordAttempt,
   selectTargets,
 } from './lib/explainer.mjs';
+import { looksGarbled } from './lib/decodeHtml.mjs';
 import { fetchArticleText } from './lib/fetchArticle.mjs';
 import { readState, writeState } from './lib/state.mjs';
 import { siteUrl } from './lib/siteUrl.mjs';
@@ -60,6 +61,10 @@ async function fetchSources(record, { fetchArticle, maxInput, log }) {
     try {
       // 切り詰めの検知のため 1 字多く取る
       const text = await fetchArticle(url, { maxChars: maxInput + 1, logPrefix: 'explain' });
+      if (looksGarbled(text)) {
+        log.warn(`[explain] garbled text, not used: ${url}`);
+        continue;
+      }
       if (text) parts.push({ url, text });
     } catch (e) {
       log.warn(`[explain] fetch failed ${url} (${e.message})`);

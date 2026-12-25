@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
+import { looksGarbled } from './decodeHtml.mjs';
 
 export const ROOT = process.cwd();
 export const DRY_ROOT = '/tmp/dry';
@@ -254,6 +255,7 @@ export function mechanicalGate(item, articleText, options = {}) {
   if (String(articleText || '').trim().length < (options.minBodyChars ?? MIN_BODY_CHARS)) {
     return { ok: false, reason: 'body-too-short' };
   }
+  if (looksGarbled(articleText)) return { ok: false, reason: 'garbled-text' }; // 化けた本文から見出しを推測させない
   if (!hasAiRegKeyword(articleText, options.keywords ?? AI_REG_KEYWORDS)) {
     return { ok: false, reason: 'no-ai-reg-keyword' };
   }

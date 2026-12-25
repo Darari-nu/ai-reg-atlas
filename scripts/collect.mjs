@@ -23,6 +23,7 @@ import {
   writeJSON,
 } from './lib/pipeline.mjs';
 import { DEFAULT_CONTEXT_WINDOW, extractDatedLinks, extractDatedLinksMarkdown, isEmptyBody, normalizeUrl, stripHtml } from './lib/scrape.mjs';
+import { decodeHtmlResponse } from './lib/decodeHtml.mjs';
 import { LAST_SEEN_MAX_LOOKBACK_DAYS, clampLookback, readState, writeState } from './lib/state.mjs';
 import { BOT_USER_AGENT, fetchWithUa, userAgentFor } from './lib/userAgent.mjs';
 import { SOURCE_DOWN_DAYS, pruneHealth, recordOutcome } from './lib/sourceHealth.mjs';
@@ -51,26 +52,6 @@ async function fetchWithTimeout(url, extraHeaders = {}) {
     return await fetchWithUa(url, { signal: ctrl.signal, headers: extraHeaders });
   } finally {
     clearTimeout(t);
-  }
-}
-
-// 日本の官公庁サイトはShift_JIS配信が残っているため、HTTPヘッダ→<meta charset>の順で検出しデコードする（§8-2: 生HTMLは保存せず即テキスト化）
-function detectCharset(contentTypeHeader, headBytes) {
-  const headerMatch = /charset=([\w-]+)/i.exec(contentTypeHeader || '');
-  if (headerMatch) return headerMatch[1].toLowerCase();
-  const headSample = Buffer.from(headBytes).toString('latin1');
-  const metaMatch = /<meta[^>]+charset=["']?([\w-]+)/i.exec(headSample);
-  if (metaMatch) return metaMatch[1].toLowerCase();
-  return 'utf-8';
-}
-
-async function decodeHtmlResponse(res) {
-  const buf = Buffer.from(await res.arrayBuffer());
-  const charset = detectCharset(res.headers.get('content-type'), buf.subarray(0, 2000));
-  try {
-    return new TextDecoder(charset).decode(buf);
-  } catch {
-    return new TextDecoder('utf-8').decode(buf); // 未知のcharset値はUTF-8にフォールバック
   }
 }
 

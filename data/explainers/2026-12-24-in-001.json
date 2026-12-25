@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-24-in-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-25T01:36:00Z",
+  "record_id": "2026-12-24-in-001",
+  "source_kind": "media",
+  "published_at": "2026-12-25T01:36:00Z",
+  "headline": "インドMeitY、AI規制の意見募集文書を公表",
+  "lead": "インドの電子情報技術省（MeitY）は、AI規制の枠組みに関する意見募集の文書を公表しました。EUのような法律による規制を行う意向は示されていません。回答は2027年1月末まで受け付けられます。",
+  "facts": [
+    {
+      "text": "インドの電子情報技術省（MeitY）が、AI規制の枠組みについて意見を求めるコンサルテーションペーパーを公表しました。",
+      "source_url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+    },
+    {
+      "text": "報道によると、インド政府はEUのような法律でAIを規制する意向をこれまで示していませんが、極端なリスクへのセーフガード（保護措置）を促す姿勢を見せています。",
+      "source_url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+    },
+    {
+      "text": "文書は、既存の法律が基盤になるとしつつ、予防的セーフガード、高性能で自律的なAIのリスク監視、被害の救済に不足があると指摘しています。",
+      "source_url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+    },
+    {
+      "text": "AIによるなりすましや詐欺への対策と、雇用・教育・医療・金融・公共サービスに実質的な影響を与える場面でのセーフガードについて、意見を求めています。",
+      "source_url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+    },
+    {
+      "text": "MeitY、AI Safety Institute（AISI）、CERT-In、法執行機関、分野別規制当局の間の役割分担や、標準・認証・自主規範・サンドボックスの役割についても意見を募っています。",
+      "source_url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+    },
+    {
+      "text": "回答の受付は2027年1月末までです。",
+      "source_url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+    }
+  ],
+  "who_is_affected": "現時点で企業に新たな義務はありません。ただ、将来の規則の内容によっては、インドでAIを提供する企業が対象になる場合があります。雇用、教育、医療、金融、公共サービスに使うAIを扱う企業は、特に関係が深いと考えられます。なりすましや詐欺に悪用されうる生成AIの事業者も関係する場合があります。",
+  "japan_impact": "日本からインドへAIサービスを提供する企業は、この文書の論点を確認しておくとよいでしょう。インドに拠点や顧客を持つ企業は、自社のAIが重要分野に当たるかを点検するとよいでしょう。意見提出を検討する場合は、締切の2027年1月末に間に合うよう、早めに社内の方針をまとめるとよいでしょう。認証や標準が議論されているため、今後の動きも追う必要があります。",
+  "next_steps": "資料に書かれている予定は、意見の受付が2027年1月末までという点だけです。受付後の対応や、規則の制定時期は書かれていません。推測ですが、集まった意見を踏まえて政府が方針を整理する可能性があります。",
+  "unknowns": [
+    "意見募集の後に、政府がどのような手続きで方針を決めるのか",
+    "新たな法律や規則を作るのか、既存法の運用で対応するのか",
+    "セーフガードや認証が義務になるのか、任意になるのか",
+    "規制の対象になる事業者や、AIの範囲の詳細",
+    "違反した場合の罰則の有無",
+    "文書が正式に公表された日付と、提出方法の詳細"
+  ],
+  "glossary": [
+    {
+      "term": "MeitY（電子情報技術省）",
+      "explanation": "インド政府の省庁で、IT政策やデジタル分野の政策を担当しています。今回の意見募集文書を公表しました。"
+    },
+    {
+      "term": "セーフガード",
+      "explanation": "AIによる被害を防ぐための保護措置のことです。技術的な対策や制度的な対策が含まれます。"
+    },
+    {
+      "term": "AISI（AI Safety Institute）",
+      "explanation": "AIの安全性を扱う機関です。本文では、その位置づけについて意見が求められています。"
+    },
+    {
+      "term": "CERT-In",
+      "explanation": "本文では、役割分担の議論に挙がる機関として名前が出ています。本文はこの機関の詳細を説明していません。"
+    },
+    {
+      "term": "サンドボックス",
+      "explanation": "規制の一部を限定的に緩め、新しい技術や事業を試せるようにする仕組みです。"
+    }
+  ]
+}

@@ -1018,5 +1018,35 @@
       "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital"
     ],
     "country_anchor": "/country/br/#axis-prohibited_uses"
+  },
+  {
+    "id": "2026-12-24-in-001",
+    "date": "2026-12-24",
+    "country": "in",
+    "axis": "general",
+    "change_type": "guideline_draft",
+    "legal_stage": "draft_or_consultation",
+    "source_kind": "media",
+    "title": "インド電子情報技術省（MeitY）、AI規制枠組みに関するコンサルテーションペーパーを公表",
+    "summary": {
+      "what": "AIリスクや予防的セーフガードに関する規制枠組みの意見募集文書を公表",
+      "who": "電子情報技術省（MeitY）",
+      "when_impact": "パブリックコメントの提出期限は2027年1月末まで"
+    },
+    "detail": "インドの電子情報技術省（MeitY）は、AI規制枠組みに関するコンサルテーションペーパーを公表した。本ペーパーは、大規模言語モデル（LLM）のリスク、AIを用いたなりすましや詐欺への対策、雇用・教育・医療・金融・公共サービスなど重要分野で重要な影響を与えるAIのセーフガードに関して意見を求めている。EUのような包括的な法的規制の導入ではなく、現行法でカバーしきれない予防的セーフガードや自律型AIのリスク監視手法の確立を目指している。また、インドAIセーフティ研究所（AISI）や既存機関の役割分担、標準化・認証制度の活用についても提言を募っている。意見募集は2027年1月末まで受け付けられる。",
+    "so_what": "インド市場でAIビジネスを展開する企業は、将来的なセーフガード要求や認証制度の導入に向けた政府の方針を把握するため注視が必要。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "コンサルテーションペーパーの公表（draft_or_consultation）段階であるため、EUとの比較差分の更新は行わない。"
+    },
+    "canonical_event": "India Ministry of Electronics and Information Technology issues AI regulation consultation paper",
+    "publication_date": "2026-12-24",
+    "discovered_at": "2026-12-25",
+    "effective_date": null,
+    "deadline_date": "2027-01-31",
+    "sources": [
+      "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
+    ],
+    "country_anchor": "/country/in/#updates"
   }
 ]

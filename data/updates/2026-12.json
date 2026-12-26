@@ -1049,5 +1049,35 @@
       "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece"
     ],
     "country_anchor": "/country/in/#updates"
+  },
+  {
+    "id": "2026-12-25-cn-001",
+    "date": "2026-12-25",
+    "country": "cn",
+    "axis": "transparency",
+    "change_type": "guideline_draft",
+    "legal_stage": "draft_or_consultation",
+    "source_kind": "official",
+    "title": "全国サイバーセキュリティ標準化技術委員会（TC260）、AI生成表示指針案の意見募集開始",
+    "summary": {
+      "what": "AI生成・合成コンテンツの識別方法や検出評価に関する4つの標準実践指針草案の公表と意見募集",
+      "who": "全国サイバーセキュリティ標準化技術委員会（TC260）事務局",
+      "when_impact": "2026年12月25日公表、意見募集期限は2026年1月7日まで"
+    },
+    "detail": "全国サイバーセキュリティ標準化技術委員会（TC260）事務局は、『人工知能生成合成コンテンツ識別弁法』および強制性国家標準GB 45438-2025に基づき、端末スマート助手、スマート対話、オフィス補助などの応用シナリオにおける識別活動や検出技術評価を指導するため、『人工知能生成合成コンテンツ識別方法 応用シナリオ 端末スマート助手（草案）』など4項目のサイバーセキュリティ標準実践指針の草案を公表し、2026年1月7日までのパブリックコメント募集を開始した。",
+    "so_what": "中国で生成AIサービスや関連端末を提供する事業者は、端末助手や対話等におけるコンテンツ表示標準の具体化に留意が必要。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "China publishes draft practice guides on artificial intelligence generated synthetic content identification and terminal assistants",
+    "publication_date": "2026-12-25",
+    "discovered_at": "2026-12-26",
+    "effective_date": null,
+    "deadline_date": "2026-01-07",
+    "sources": [
+      "https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml"
+    ],
+    "country_anchor": "/country/cn/#axis-transparency"
   }
 ]

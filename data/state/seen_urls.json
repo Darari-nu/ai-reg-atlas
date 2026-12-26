@@ -1,248 +1,4 @@
 {
-  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/yusei/yusei_gyousei/02ryutsu01_04000527.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000688.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.soumu.go.jp/main_sosiki/kenkyu/digital_shokadai/02ryutsu02_04000613.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000847.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.pm.gov.au/media/press-conference-parliament-house-canberra-58": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.pm.gov.au/media/signing-australia-solomon-islands-treaty": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.pm.gov.au/media/international-day-elimination-violence-against-women": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/deepseek-founder-liang-wenfeng-s-fortune-surges-to-55b-5148584.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/nvidia-s-huang-said-he-violated-code-of-conduct-source-says-5148565.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://e.vnexpress.net/news/tech/challenge-hub/which-southeast-asian-country-ranks-second-globally-in-solving-problems-with-computers-5148150.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/billionaire-daniela-amodei-s-path-from-studying-literature-to-co-founding-1-5-trillion-ai-giant-anthropic-5148128.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/nvidia-employees-cheer-jensen-huang-s-return-as-ceo-5148396.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/from-bakery-worker-to-tech-tycoon-how-malaysia-s-tan-eng-kee-built-a-global-factory-automation-empire-5147175.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/novembro/webinario-internacional-debate-desafios-do-uso-responsavel-da-inteligencia-artificial-no-brasil-e-na-holanda": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188007": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12667": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.nstc.gov.tw/folksonomy/detail/5302c3c4-e418-44eb-a352-9b329d0b8019?l=CH": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://moda.gov.tw/press/press-releases/21524": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.ey.gov.tw/Page/9277F759E41CCD91//44bb27e2-b925-4707-ae9a-8a4ef83f270b": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://mst.gov.vn/da-nang-ket-noi-nghien-cuu-khoa-hoc-voi-khoi-nghiep-doi-moi-sang-tao-197261123165736668.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://mst.gov.vn/ha-tinh-phan-dau-80-cong-dan-tich-hop-tai-khoan-an-sinh-xa-hoi-tren-vneid-truoc-ngay-15-12-197261123124048703.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://mst.gov.vn/lao-cai-xay-dung-mo-hinh-diem-ung-pho-an-ninh-phi-truyen-thong-197261122200707637.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://mst.gov.vn/nghe-an-dat-muc-tieu-phu-canh-bao-som-tai-100-dia-ban-cap-xa-trong-diem-197261122194907779.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://mst.gov.vn/ninh-binh-chu-trong-ky-nang-nhan-dien-ung-pho-voi-nguy-co-an-ninh-phi-truyen-thong-197261122194127366.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://mst.gov.vn/thuong-mai-hoa-ket-qua-nghien-cuu-thu-hut-dau-tu-cong-nghe-197261123204855315.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.gov.kz/memleket/entities/maidd/press/news/details/1335852?lang=en": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.gov.kz/org/maidd/press/news/details/1335852?lang=en": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.gov.kz/org/maidd/activities/7": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.gov.kz/org/maidd/activities/8": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://minciencias.gov.co/sala_de_prensa/colombia-presento-ante-la-cepal-su-apuesta-para-incrementar-la-inversion-en-ciencia-y": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://minciencias.gov.co/sala_de_prensa/colombia-llevara-la-cepal-una-propuesta-para-que-america-latina-pase-consumir": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://sedeelectronica.sic.gov.co/la-sic-niega-la-solicitud-de-registro-de-la-marca-carlos-enrique-lehder-rivas": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.senado.gob.ar/prensa/24657/noticias": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.senado.gob.ar/prensa/24656/noticias": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.senado.gob.ar/prensa/24654/noticias": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.senado.gob.ar/prensa/24653/noticias": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.privacy.org.nz/tuhono-connect/statements-media-releases/when-it-comes-to-privacy-new-zealand-needs-to-lift-its-game/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.sanews.gov.za/south-africa/soundwaves-nation-deputy-minister-morolong-marks-over-100-years-radio": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.sanews.gov.za/south-africa/mlambo-ngcuka-leaves-indelible-mark-sas-democratic-journey-deputy-president-mashatile": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.sanews.gov.za/south-africa/president-ramaphosa-updates-ncop-operation-vulindlela-implementation": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.sanews.gov.za/south-africa/un-pays-tribute-dr-phumzile-mlambo-ngcuka-tireless-champion-womens-rights": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.sanews.gov.za/south-africa/accountability-action-strict-deadlines-set-gbvf-four-point-plan": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.sanews.gov.za/south-africa/government-backs-inclusive-reindustrialisation-boost-jobs-and-growth": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.sanews.gov.za/south-africa/kzn-adjustments-budget-prioritises-frontline-services": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.sanews.gov.za/south-africa/africa-urged-turn-water-commitments-action": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.sanews.gov.za/south-africa/sars-pays-tribute-former-deputy-president": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.sanews.gov.za/south-africa/steenhuisen-calls-closer-cooperation-ghana-boost-trade-and-investment": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://naltf.gov.ng/tinubu-forwards-21-year-review-of-nigerias-laws-to-senate/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://naltf.gov.ng/nass-approves-tinubus-20-5bn-e1-45bn-supplementary-external-borrowing-plan/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://naltf.gov.ng/senate-mourns-bayelsa-boat-accident-victims/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://naltf.gov.ng/president-tinubu-seeks-senate-approval-to-cut-2026-budget-spending-by-%e2%82%a63-14trn/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://naltf.gov.ng/senate-plenary-highlights-for-november-18-2026/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "http://en.kremlin.ru/acts/news/81333": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "http://en.kremlin.ru/acts/news/81332": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "http://en.kremlin.ru/acts/news/81284": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "http://en.kremlin.ru/acts/news/81283": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "http://en.kremlin.ru/acts/news/81281": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "http://en.kremlin.ru/acts/news/81282": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "http://en.kremlin.ru/acts/news/81279": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "http://en.kremlin.ru/events/president/news/81303": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-25"
-  },
-  "https://www.youm7.com/story/2026/11/24/%D9%85%D9%86-%D9%8A%D9%86%D8%B8%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9/7630562": {
-    "verdict": "no-ai-reg-keyword",
-    "date": "2026-11-25"
-  },
   "https://www.soumu.go.jp/main_sosiki/singi/chihou_seido/singi/02gyosei01_04000511_00014.html": {
     "verdict": "triage-irrelevant",
     "date": "2026-11-26"
@@ -6166,5 +5922,185 @@
   "https://www8.cao.go.jp/cstp/ai/ai_guideline/ai_guideline.html": {
     "verdict": "stale-publication-date",
     "date": "2026-12-25"
+  },
+  "https://www.pm.gov.au/media/radio-interview-abc-radio-1": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.pm.gov.au/media/doorstop-ashfield": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.pm.gov.au/media/christmas-2026": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/billionaire-elon-musk-settles-custody-battle-with-gen-z-influencer-over-their-2-year-old-son-5160203.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/china-s-zeekr-launches-limited-diamond-studded-200-000-ev-5159868.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://e.vnexpress.net/news/tech/enterprises/thai-hotels-pay-hackers-to-regain-access-to-guest-data-5159343.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://mainichi.jp/articles/20261225/pr2/00m/020/833000c": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.jiji.com/jc/article?k=2026122500826&g=jnb": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000432.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001335.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01cyber01_02000001_00322.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000492.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000281.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01kiban03_02001036.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01zaisei03_02000053.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01kiban04_02000294.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01zaisei05_261225.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000279.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000490.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001328.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01toukatsu01_02000282.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01kiban04_02000290.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01zeimu02_02000482.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01zaisei05_02000250.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000431.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01kanbo04_02000274.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01kanbo04_02000273.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.tc260.org.cn/tc260/xwdt1/list.shtml": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.tc260.org.cn/tc260/yfbzybzsl/yfbzybzsl.shtml": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//db348069-f5fb-471c-a132-648e0f474bdf": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://mst.gov.vn/cong-nghe-so-nang-cao-hieu-qua-truy-xuat-nguon-goc-nong-san-197261225135434717.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://mst.gov.vn/ung-dung-khoa-hoc-cong-nghe-nang-cao-hieu-qua-canh-tac-lua-phat-thai-thap-197261225131634073.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://mst.gov.vn/dia-phuong-thuc-day-truy-xuat-nguon-goc-gan-voi-quy-trinh-san-xuat-hang-hoa-197261225160701789.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://mst.gov.vn/lam-chu-cong-nghe-san-xuat-tu-nang-luc-do-luong-197261225113101534.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://mst.gov.vn/ung-dung-cong-nghe-so-nang-cao-chat-luong-chuoi-cung-ung-lanh-197261225115958126.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://mst.gov.vn/doi-moi-cong-nghe-thiet-ke-bao-bi-thuc-day-kinh-te-tuan-hoan-197261225114747383.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://mst.gov.vn/dua-ket-qua-nghien-cuu-cong-nghe-so-vao-phuc-vu-nguoi-dan-1972612251340578.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://mst.gov.vn/tcvn-139512024-kiem-soat-chat-luong-nuoc-bien-trong-nuoi-trong-thuy-san-197261225164437452.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.kvkk.gov.tr/SharedFolderServer/CMSFiles/MTZiMmU0ZjA0YWZiODk.pdf": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.gov.kz/memleket/entities/maidd/press/news/details/1356150?lang=en": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.gov.kz/org/maidd/press/news/details/1356150?lang=en": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.sanews.gov.za/south-africa/councillor-induction-programme-be-implemented-2027": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://www.sanews.gov.za/south-africa/saps-shines-spotlight-investigator-attached-fcs-unit": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "http://en.kremlin.ru/acts/news/81674": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-26"
+  },
+  "https://en.tengrinews.kz/politics_sub/tokayev-orders-new-law-on-unmanned-systems-in-kazakhstan-275677/": {
+    "verdict": "gemini-unusable",
+    "date": "2026-12-26"
   }
 }

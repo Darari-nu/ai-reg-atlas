@@ -1079,5 +1079,65 @@
       "https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml"
     ],
     "country_anchor": "/country/cn/#axis-transparency"
+  },
+  {
+    "id": "2026-12-27-us-001",
+    "date": "2026-12-27",
+    "country": "us",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "media",
+    "title": "トランプ米大統領、対中AI半導体輸出規制法案への署名拒否・成立容認を表明",
+    "summary": {
+      "what": "トランプ米大統領が対中AI半導体輸出規制強化法案に署名せず成立容認する姿勢を表明",
+      "who": "トランプ米大統領",
+      "when_impact": "2026年12月27日の表明以降"
+    },
+    "detail": "トランプ米大統領は2026年12月27日、SNSの投稿で、中国などへの先端AI半導体や半導体製造装置の輸出規制を強化する「2026年輸出規制近代化法案」について、中国との関係に深刻なダメージを与えるため自ら署名することは拒否するものの、法案の成立自体は容認する意向を明らかにした。",
+    "so_what": "米国の対中AI半導体・製造装置の輸出規制法案の成立見通しやサプライチェーンへの影響を注視する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "US Congress passes legislation tightening AI semiconductor export controls",
+    "publication_date": "2026-12-27",
+    "discovered_at": "2026-12-28",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.bloomberg.com/jp/news/articles/2026-12-27/TQQ4BLT96OSG00"
+    ],
+    "country_anchor": "/country/us/#updates"
+  },
+  {
+    "id": "2026-12-27-cl-001",
+    "date": "2026-12-27",
+    "country": "cl",
+    "axis": "general",
+    "change_type": "status_change",
+    "legal_stage": "bill",
+    "source_kind": "media",
+    "title": "チリ上院、包括的AI規制法案を概括的に可決し審議が進展",
+    "summary": {
+      "what": "チリ上院による包括的AI規制法案（Boletín 16821-19）の概括的承認",
+      "who": "チリ上院（Senado）",
+      "when_impact": "法案審議の進展に伴い、今後成立に向けた手続きが進む見込み"
+    },
+    "detail": "チリ上院においてAIシステムを規制する包括的法案（Boletín 16821-19）が概括的に承認された。下院議員の寄稿記事によると、AI活用による生産性向上や若年層雇用への影響が議論される中、イノベーションを阻害しない過度な官僚的手続きの回避と、人材育成・再教育プログラムの推進が求められている。",
+    "so_what": "チリでAI規制法案の法制化プロセスが進展しているため、現地展開を行う企業は今後の審議動向と規制要件を注視する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Chile Senate approves artificial intelligence bill in general",
+    "publication_date": "2026-12-27",
+    "discovered_at": "2026-12-28",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.biobiochile.cl/noticias/opinion/columnas-bbcl/2026/12/27/inteligencia-artificial-para-crear-empleo.shtml"
+    ],
+    "country_anchor": "/country/cl/#updates"
   }
 ]

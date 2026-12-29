@@ -1139,5 +1139,95 @@
       "https://www.biobiochile.cl/noticias/opinion/columnas-bbcl/2026/12/27/inteligencia-artificial-para-crear-empleo.shtml"
     ],
     "country_anchor": "/country/cl/#updates"
+  },
+  {
+    "id": "2026-12-30-kr-001",
+    "date": "2026-12-30",
+    "country": "kr",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "final_guidance",
+    "source_kind": "official",
+    "title": "韓国科学技術情報通信部と教育部、学校での安全な生成AI活用ガイドラインを配布",
+    "summary": {
+      "what": "学校現場における安全な生成型AIの活用を目的とした案内書（ガイドライン）の配布",
+      "who": "科学技術情報通信部（MSIT）、教育部",
+      "when_impact": "2026年12月30日公表"
+    },
+    "detail": "韓国の科学技術情報通信部（MSIT）と教育部は、学校現場で児童・生徒や教員が安全に生成型人工知能（AI）を活用できるようまとめた「学校での安全な生成型AI活用のための案内書（ガイドライン）」を共同で配布した。",
+    "so_what": "教育分野向けにAIサービスやコンテンツを提供する企業は、韓国政府が定めた学校における生成AI安全利用指針を把握し、サービス設計等に反映させることが求められる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "South Korea education ministry issues guidance on safe generative AI use in schools",
+    "publication_date": "2026-12-30",
+    "discovered_at": "2026-12-29",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188162"
+    ],
+    "country_anchor": "/country/kr/#updates"
+  },
+  {
+    "id": "2026-12-28-kr-001",
+    "date": "2026-12-28",
+    "country": "kr",
+    "axis": "transparency",
+    "change_type": "other",
+    "legal_stage": "final_guidance",
+    "source_kind": "official",
+    "title": "個人情報保護委員会（PIPC）、エージェンティックAI個人情報処理ガイドラインを発刊",
+    "summary": {
+      "what": "エージェンティックAIの個人情報処理ガイドライン公表とリスク管理モデルの改定",
+      "who": "韓国の個人情報保護委員会（PIPC）",
+      "when_impact": "2026年12月28日より公表・適用"
+    },
+    "detail": "韓国の個人情報保護委員会（PIPC）は2026年12月28日、「エージェンティックAI個人情報処理ガイドライン」を発刊し、「AIプライバシー・リスク管理モデル」の改定版を公表した。本ガイドラインは、エージェントが自律動作する場合でも事業者が個人情報保護責任を負うことを明確化し、タスクに必要な最小限のアクセス権限設定、契約履行等を根拠とする適法な処理基準、メモリに記憶された個人情報の確認・削除といった利用者の統制権確保を規定している。また、間接プロンプトインジェクション攻撃などのセキュリティリスクに対する軽減策や、AIレッドチーミングの実施要領も提示された。",
+    "so_what": "エージェンティックAIを提供する企業は、最小権限設計や実行履歴の記録、インダイレクト・プロンプト・インジェクション対策の実装が求められる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "South Korea PIPC issues guidance on agentic AI personal information processing",
+    "publication_date": "2026-12-28",
+    "discovered_at": "2026-12-29",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12762"
+    ],
+    "country_anchor": "/country/kr/#axis-transparency"
+  },
+  {
+    "id": "2026-12-27-vn-001",
+    "date": "2026-12-27",
+    "country": "vn",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "announcement",
+    "source_kind": "official",
+    "title": "科学技術省（MOST）、法整備と法執行でのAI応用巡りASEAN協力を推進",
+    "summary": {
+      "what": "ASEANでのAI政策調和や立法・司法でのAI活用推進を表明",
+      "who": "ベトナム科学技術省（MOST）、司法省",
+      "when_impact": "2026年12月27日公表、地域協力や法施行計画を推進"
+    },
+    "detail": "ベトナム科学技術省は、立法や法執行の現場におけるAI応用およびASEAN域内での政策協調を強化する方針を示した。ベトナムは2025年12月に人工知能法を制定しており、第6回ASEANデジタル大臣会合（ADGMIN-6）で採択されたハノイ宣言を踏まえ、AIガバナンス作業部会やASEAN AIセーフネットワークを通じた政策調和、規制サンドボックスの共有などを推進する。また、同省は首相決定第367/QĐ-TTg号に基づくAI法施行計画を着実に進めるとしている。",
+    "so_what": "企業への直接的な新義務は生じないが、ASEAN域内でのAIガバナンス枠組みの調和や法執行動向を把握する参考となる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Vietnam pushes ASEAN collaboration on AI application in law enforcement",
+    "publication_date": "2026-12-27",
+    "discovered_at": "2026-12-29",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://mst.gov.vn/viet-nam-day-manh-hop-tac-asean-ve-ung-dung-ai-trong-xay-dung-va-thi-hanh-phap-luat-19726122718003931.htm"
+    ],
+    "country_anchor": "/country/vn/#updates"
   }
 ]

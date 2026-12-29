@@ -1,180 +1,4 @@
 {
-  "https://e.vnexpress.net/news/tech/tech-news/fields-medalist-ngo-bao-chau-initiates-asia-pacific-mathematical-research-network-5149477.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/leading-brain-scientist-leaves-uc-berkeley-for-chinese-billionaire-zhong-shanshan-backed-university-yet-to-open-5149571.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/four-in-five-developers-in-southeast-asia-and-india-now-work-under-ai-usage-limits/136213690": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://astanatimes.com/2026/11/tokayev-outlines-ai-ambitions-digital-transport-corridor-in-kazakhstan-russia-partnership/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000277.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000488.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01zeimu02_02000481.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000606.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000467.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000466.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000465.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001315.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000463.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000462.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12674": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.mddi.gov.sg/newsroom/opening-address-by-sms-tan-kiat-how-at-the-launch-of-symbiosis/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "http://www.trai.gov.in/notifications/press-release/trai-extends-use-1601-series-service-and-transactional-voice-calls": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "http://www.trai.gov.in/direction-regarding-mandatory-adoption-1601-numbering-series-eligible-entities-sectors-other-bfsi": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "http://www.trai.gov.in/notifications/press-release/trai-releases-telecommunication-interconnection-reference-interconnect": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "http://www.trai.gov.in/telecommunication-interconnection-reference-interconnect-offer-amendment-regulation-2026": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "http://www.trai.gov.in/node/18979": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://mptc.gov.kh/en/2026/11/h-e-sam-sethserey-delivers-a-presentation-on-ai-governance-in-cambodia-at-the-10th-regional-symposium-in-the-republic-of-korea/": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://mst.gov.vn/dang-uy-bo-khoa-hoc-va-cong-nghe-to-chuc-hoi-nghi-tap-huan-nghiep-vu-cong-tac-dang-nam-2026-197261127122735538.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://mst.gov.vn/tang-cuong-nguon-luc-nghien-cuu-thuc-day-doi-moi-sang-tao-phuc-vu-phat-trien-dong-bang-song-cuu-long-197261127142922631.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://mst.gov.vn/mang-luoi-nghien-cuu-toan-hoc-chau-a-thai-binh-duong-ket-noi-12-vien-nghien-cuu-19726112720545286.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://mst.gov.vn/viet-nam-han-quoc-thuc-day-hop-tac-nghien-cuu-phat-trien-va-thuong-mai-hoa-cong-nghe-197261127190754541.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.tbmm.gov.tr/Gundem/GelenKagitDetay/f1ed3489-b77c-451b-af11-01a217fde9c6": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://sedeelectronica.sic.gov.co/noticias/la-sic-invita-la-ciudadania-participar-en-la-audiencia-publica-de-rendicion-de-cuentas-2026": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://sedeelectronica.sic.gov.co/noticias/sic-anuncia-la-finalizacion-de-las-medidas-transitorias-de-verificacion-metrologica-adoptadas-por-el-terremoto-del-10-de-agosto": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://sedeelectronica.sic.gov.co/comunicado/sic-inspecciono-la-alcaldia-de-barrancabermeja-por-presunta-corrupcion-en-contratos-por-mas-de-119000-millones": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.argentina.gob.ar/noticias/la-aaip-aprobo-las-clausulas-contractuales-modelo-del-comite-del-convenio-108-del-consejo": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.senado.gob.ar/prensa/24672/noticias": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.senado.gob.ar/prensa/24670/noticias": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.sanews.gov.za/south-africa/pule-calls-collective-action-end-gbvf": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.sanews.gov.za/south-africa/sas-priorities-au-peace-and-security-council-tenure-approved": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.sanews.gov.za/south-africa/sa-us-trade-continues-despite-withdrawal-agoa-benefits": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.sanews.gov.za/south-africa/progress-clear-vessels-durban-terminal-noted": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.sanews.gov.za/south-africa/government-recovers-r172-billion-linked-state-capture": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.sanews.gov.za/south-africa/cabinet-calls-municipalities-ensure-communities-have-access-water": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.sanews.gov.za/south-africa/apply-internship-opportunities-dsbd-limpopo-education-department": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.sanews.gov.za/south-africa/cabinet-welcomes-decline-several-crime-categories": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "https://www.sanews.gov.za/south-africa/cabinet-adopts-reviewed-ddm-one-plans-six-provinces": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "http://en.kremlin.ru/acts/news/81360": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
-  "http://en.kremlin.ru/acts/news/81365": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-28"
-  },
   "https://www.federalregister.gov/documents/2026/11/30/2026-24266/agency-information-collection-activities-submission-for-omb-review-comment-request-fraudgov-tip": {
     "verdict": "triage-irrelevant",
     "date": "2026-11-29"
@@ -5698,5 +5522,201 @@
   "https://sabq.org/article/cmntyc9": {
     "verdict": "no-ai-reg-keyword",
     "date": "2026-12-28"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/leading-automation-scientist-with-35-years-at-singapore-s-ntu-takes-up-role-at-chinese-university-5159846.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/how-countries-prepare-for-72-hour-digital-blackouts-5160978.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/china-s-first-female-fields-medalist-wang-hong-secures-fourth-major-award-in-six-months-5160858.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/bytedance-s-former-ai-chief-returns-to-us-after-leadership-reshuffle-5160903.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://sabq.org/article/b7ivbgu": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.swissinfo.ch/eng/ai-governance/artificial-intelligence-in-switzerland-four-challenges-for-2027/92566299": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.itweb.co.za/article/sa-among-worlds-least-prepared-for-ai-apocalypse/G98YdqLGexAMX2PD": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000286.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000287.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01gyosei01_02000383.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000285.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01gyosei08_02000338.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.soumu.go.jp/menu_news/s-news/01ryutsu08_02000337.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.cac.gov.cn/wxzw/A0937index_1.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.cac.gov.cn/index.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.cac.gov.cn/2026-12/18/c_1799346906566024.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188158": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188154": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188155": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188156": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188157": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12770": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "http://www.trai.gov.in/node/19160": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-mathura-uttar-pradesh-bharat-sanchar-nigam-ltd": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//f6876647-799f-4661-917a-5437f07555a7": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://mst.gov.vn/mo-rong-co-hoi-dua-san-pham-make-in-viet-nam-sang-thi-truong-asean-19726122722002266.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://mst.gov.vn/asean-thuc-day-dinh-danh-doanh-nghiep-tang-an-toan-giao-dich-xuyen-bien-gioi-197261227232639113.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://mst.gov.vn/doanh-nghiep-nho-can-gi-de-dung-chung-tu-dien-tu-197261227122957547.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://mst.gov.vn/thanh-hoa-ra-mat-bo-cam-nang-binh-dan-hoc-vu-so-197261225152247439.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://mst.gov.vn/san-pham-so-viet-tren-hanh-trinh-chinh-phuc-thi-truong-197261226234549349.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://mst.gov.vn/hop-tac-so-asean-co-hoi-phat-trien-nhan-luc-va-ha-tang-cho-viet-nam-197261226223247934.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://mst.gov.vn/17-du-an-thuc-day-chuyen-doi-so-khu-vuc-asean-197261226202927823.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://mst.gov.vn/pho-cap-ky-nang-so-de-nguoi-dan-tu-bao-ve-minh-tren-khong-gian-mang-197261226174722222.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-4756-qd-bkhcn-472162.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://congbao.chinhphu.vn/cong-bao/666-47702.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://jdih.komdigi.go.id/berita/view/121": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.tbmm.gov.tr/Gundem/GelenKagitDetay/9a501c7b-7bcd-4075-9dc9-01a2a71b1999": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.sanews.gov.za/south-africa/municipalities-submit-plans-address-women-girls-safety": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.sanews.gov.za/south-africa/northern-cape-high-density-police-crackdown-yields-results": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.sanews.gov.za/south-africa/additional-team-deployed-assist-langa-fire-victims": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.sanews.gov.za/south-africa/warning-severe-thunderstorms-parts-kzn": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.sanews.gov.za/south-africa/saps-making-progress-reducing-gbvf-dna-backlog": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.sanews.gov.za/south-africa/south-africa-condemns-us-military-strikes-against-cuba": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.sanews.gov.za/south-africa/saps-tackling-87-951-unresolved-gbvf-cases": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.sanews.gov.za/south-africa/gauteng-secures-nine-arrests-gbvf-cases": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.sanews.gov.za/south-africa/comply-fireworks-safety-rules-festive-season": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.sanews.gov.za/south-africa/weather-service-issues-fire-danger-warning": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-29"
+  },
+  "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188164": {
+    "verdict": "gemini-unusable",
+    "date": "2026-12-29"
   }
 }

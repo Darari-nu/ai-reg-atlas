@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-27-vn-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-29T03:58:40Z",
+  "record_id": "2026-12-27-vn-001",
+  "source_kind": "official",
+  "published_at": "2026-12-29T03:58:40Z",
+  "headline": "ベトナム科学技術省、AI法施行計画とASEAN協力を推進",
+  "lead": "ベトナム科学技術省（MOST）は、法の制定と執行でのAI活用について、ASEAN域内の協力を進める方針を示しました。あわせて、2025年12月に制定したAI法の施行計画を進めるとしています。企業に新たな義務を課す内容は、資料には書かれていません。",
+  "facts": [
+    {
+      "text": "ベトナムは2025年12月に人工知能法（AI法）を制定し、記事はこれを国内の法的な基盤と位置づけています。",
+      "source_url": "https://mst.gov.vn/viet-nam-day-manh-hop-tac-asean-ve-ung-dung-ai-trong-xay-dung-va-thi-hanh-phap-luat-19726122718003931.htm"
+    },
+    {
+      "text": "第6回ASEANデジタル大臣会合（ADGMIN-6）は2026年1月12〜16日にハノイで開かれ、ハノイ宣言を採択しました。",
+      "source_url": "https://mst.gov.vn/viet-nam-day-manh-hop-tac-asean-ve-ung-dung-ai-trong-xay-dung-va-thi-hanh-phap-luat-19726122718003931.htm"
+    },
+    {
+      "text": "同会合が合意した10の協力方針の一つは、AIガバナンス作業部会（WG-AI）やASEAN AI Safeネットワークを通じた政策の調和と安全対策の共同強化です。",
+      "source_url": "https://mst.gov.vn/viet-nam-day-manh-hop-tac-asean-ve-ung-dung-ai-trong-xay-dung-va-thi-hanh-phap-luat-19726122718003931.htm"
+    },
+    {
+      "text": "この方針には、AI基盤の優良事例の共有や、地域課題に対応する試験的な枠組み（サンドボックス）の設置も含まれます。",
+      "source_url": "https://mst.gov.vn/viet-nam-day-manh-hop-tac-asean-ve-ung-dung-ai-trong-xay-dung-va-thi-hanh-phap-luat-19726122718003931.htm"
+    },
+    {
+      "text": "司法省の大臣は2025年11月にマニラでの会合で、2026年のASEAN法フォーラムをベトナムで開く案を出しました。テーマは「デジタル時代の法の制定と執行でのAI応用」です。",
+      "source_url": "https://mst.gov.vn/viet-nam-day-manh-hop-tac-asean-ve-ung-dung-ai-trong-xay-dung-va-thi-hanh-phap-luat-19726122718003931.htm"
+    },
+    {
+      "text": "科学技術省は、AI法の施行に関する首相決定第367/QĐ-TTg号の実施計画を進めていると述べています。",
+      "source_url": "https://mst.gov.vn/viet-nam-day-manh-hop-tac-asean-ve-ung-dung-ai-trong-xay-dung-va-thi-hanh-phap-luat-19726122718003931.htm"
+    }
+  ],
+  "who_is_affected": "直接の対象は、ベトナムの政府機関とASEANの関係機関です。資料に企業向けの義務はありません。ベトナムでAIを提供する企業や開発する企業は、今後の施行計画の影響を受ける場合があります。",
+  "japan_impact": "今回の公表だけで、日本企業に新たな対応は必要になりません。ベトナムに拠点や顧客を持つ企業は、AI法の施行計画の動きを確認するとよいでしょう。ASEAN域内で同じ事業を行う企業は、政策調和の進み具合も追うとよいでしょう。",
+  "next_steps": "資料に、AI法の施行日や具体的な期限は書かれていません。科学技術省は、首相決定第367/QĐ-TTg号の実施計画を進めるとしています。ASEAN法フォーラムは2026年の開催案が出ていますが、日程は資料にありません。今後は施行規則が出る可能性がありますが、これは推測です。",
+  "unknowns": [
+    "AI法の施行日と、企業に課される具体的な義務の内容",
+    "違反した場合の罰則の有無",
+    "首相決定第367/QĐ-TTg号の実施計画の工程",
+    "ASEAN法フォーラムの開催日と議題の詳細",
+    "地域のサンドボックスの対象範囲と参加条件",
+    "ASEANの政策調和が各国の法律に与える影響の程度"
+  ],
+  "glossary": [
+    {
+      "term": "ADGMIN",
+      "explanation": "ASEANデジタル大臣会合の略称です。今回の第6回はハノイで開かれ、ハノイ宣言を採択しました。"
+    },
+    {
+      "term": "WG-AI",
+      "explanation": "ASEANのAIガバナンス作業部会です。AI政策の調和と安全対策の共同強化を主導する役割が資料に書かれています。"
+    },
+    {
+      "term": "ASEAN AI Safe",
+      "explanation": "ASEANのAI安全ネットワークです。AIの機会とリスクへの対応力を高める支援の仕組みの一つとして挙げられています。"
+    },
+    {
+      "term": "サンドボックス",
+      "explanation": "新しい技術やサービスを、限られた条件で試す枠組みです。資料では地域課題に対応するための試験的な仕組みとされています。"
+    }
+  ]
+}

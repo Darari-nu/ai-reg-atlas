@@ -27,10 +27,11 @@
       ]
     },
     "transparency": {
-      "summary": "AI生成コンテンツの表示義務はない。ディープフェイク対策は検討段階。",
-      "detail": "EU第50条に相当する合成コンテンツのラベリング義務はない。選挙・性的ディープフェイク等の個別領域で法改正の議論はあるが、横断的な表示義務は未制定。",
+      "summary": "分野を問わない表示義務はない。選挙の画像・動画は2027年3月1日から表示が必要。",
+      "detail": "EU第50条に相当する合成コンテンツのラベリング義務はない。選挙では、AIで作成・改変した画像や映像をネットで配る者に、その旨の表示を義務づける改正公職選挙法が2027年3月1日に施行される。横断的な表示義務は未制定。",
       "sources": [
-        "https://www8.cao.go.jp/cstp/ai/index.html"
+        "https://www8.cao.go.jp/cstp/ai/index.html",
+        "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm"
       ]
     },
     "penalties": {
@@ -102,7 +103,7 @@
       },
       {
         "topic": "合成コンテンツ表示義務",
-        "note": "EU第50条相当のラベリング義務なし",
+        "note": "EU第50条相当の、分野を問わないラベリング義務なし（選挙の画像・動画だけは2027年3月1日から表示義務）",
         "source": "https://www8.cao.go.jp/cstp/ai/index.html"
       }
     ],

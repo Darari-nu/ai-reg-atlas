@@ -84,6 +84,24 @@
     "verified": "2026-10-10"
   },
   {
+    "id": "jp-election-ai-label",
+    "country": "jp",
+    "date": "2027-03-01",
+    "kind": "obligation_applies",
+    "title": "日本: 選挙のAI画像・動画に表示義務",
+    "what_to_do": [
+      "選挙運動の画像や動画をネットで配るときは、AIで作った・変えたことが画面に出るようにする",
+      "軽い直しや、実際に撮ったものと見まちがえない絵など、対象外に当たるかを総務省の資料で確かめる",
+      "SNSや動画のサービスを運営している場合は、AIで作ったと示す機能と利用ルールを確認する"
+    ],
+    "applies_to": "選挙運動の画像・動画をネットで配る人。公示・告示の日から投票日までに、当選させないための活動で配る人も対象（公職選挙法第142条の5。2027-03-01以後に公示・告示される選挙から）",
+    "sources": [
+      "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260717058.htm",
+      "https://www.soumu.go.jp/main_content/001083455.pdf"
+    ],
+    "verified": "2026-12-30"
+  },
+  {
     "id": "vn-transition-12m",
     "country": "vn",
     "date": "2027-03-01",

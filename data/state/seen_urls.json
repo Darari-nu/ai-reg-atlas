@@ -1,84 +1,4 @@
 {
-  "https://www.federalregister.gov/documents/2026/11/30/2026-24266/agency-information-collection-activities-submission-for-omb-review-comment-request-fraudgov-tip": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://e.vnexpress.net/news/tech/personalities/first-chinese-fields-medalist-shing-tung-yau-says-ai-will-make-mathematics-better-not-threaten-it-5149914.html": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.spa.gov.sa/en/N2169228": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12671": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://mst.gov.vn/bo-khcn-tap-huan-nang-cao-nang-luc-bao-dam-an-toan-thong-tin-an-ninh-mang-197261128081958588.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://mst.gov.vn/hoan-thien-cong-nghe-quy-hoach-khong-gian-va-bao-ve-cong-trinh-ha-tang-truoc-nguy-co-sut-lun-sat-lo-19726112700432918.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://mst.gov.vn/phat-trien-vat-lieu-va-cong-nghe-xay-dung-thich-ung-voi-nen-dat-yeu-o-dong-bang-song-cuu-long-197261127001739291.htm": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.gov.kz/memleket/entities/maidd/press/news/details/1338720?lang=en": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.gov.kz/org/maidd/press/news/details/1338720?lang=en": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://minciencias.gov.co/sala_de_prensa/primera-dama-respalda-iniciativa-colombiana-cirugia-fetal-y-minciencias-propone": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.senado.gob.ar/prensa/24673/noticias": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.sanews.gov.za/south-africa/president-ramaphosa-holds-mlambo-ngcuka-standard-public-office": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.sanews.gov.za/south-africa/great-tree-has-fallen-president-ramaphosa-pays-tribute-late-former-deputy-president": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.sanews.gov.za/south-africa/former-president-mbeki-honours-mlambo-ngcukas-legacy-excellence": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.sanews.gov.za/south-africa/former-deputy-president-mlambo-ngcuka-remembered-devout-mother-and-grandmother": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.sanews.gov.za/south-africa/she-was-jewel-mlambo-and-ngcuka-families-pay-tribute-late-former-deputy-president": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.sanews.gov.za/south-africa/ec-receives-late-former-deputy-president-mlambo-ngcuka-love-dignity-and-reverence": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "https://www.sanews.gov.za/south-africa/south-africa-and-world-honour-former-deputy-president-dr-phumzile-mlambo-ngcuka": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "http://en.kremlin.ru/acts/news/81362": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
-  "http://en.kremlin.ru/acts/news/81361": {
-    "verdict": "triage-irrelevant",
-    "date": "2026-11-29"
-  },
   "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi04_01000089.html": {
     "verdict": "triage-irrelevant",
     "date": "2026-11-30"
@@ -5718,5 +5638,181 @@
   "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188164": {
     "verdict": "gemini-unusable",
     "date": "2026-12-29"
+  },
+  "https://www.pm.gov.au/media/radio-interview-abc-am-11": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/iphone-prices-drop-by-up-to-130-in-vietnam-s-year-end-sales-5161539.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-grants-first-license-for-crypto-asset-trading-platform-5161354.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.businesstimes.com.sg/opinion-features/why-singapore-should-build-ai-governance-capabilities-across-asean": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.inform.kz/ru/kazahstan-stal-chistim-eksporterom-tehnologiy-otechestvennie-tsifrovie-produkti--f6ed5e2b": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.vanguardngr.com/2026/12/policies-innovations-that-impacted-tech-ecosystem-in-2026/": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12774": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12771": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "http://www.trai.gov.in/node/19166": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "http://www.trai.gov.in/photo-gallery/itu-workshop-performance-quality-service-and-quality-experience": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-education-workshop-kalimpong-west-bengal-bharat-sanchar-nigam-ltd": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-jodhpur-rajasthan-rajasthan-information-technology": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "http://www.trai.gov.in/node/19161": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.nstc.gov.tw/folksonomy/detail/55e28d15-6674-4099-a090-19c68ade4d59?l=CH": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://moda.gov.tw/press/press-releases/21828": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//ec29accf-3284-4316-b337-99bf7bca77f5": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//7e31ba6a-218f-4f83-9cfe-3793a8ce49ce": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.ey.gov.tw/Page/9277F759E41CCD91//0b8aa93c-6099-40d4-9f8c-9b050b5a02ca": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://mst.gov.vn/bo-khcn-cong-bo-08-su-kien-thanh-tuu-tieu-bieu-ve-khcndmstcds-nam-2026-197261229101412729.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://mst.gov.vn/tai-lieu-hop-bao-thuong-ky-thang-12-2026-197261229074806504.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://mst.gov.vn/tu-nam-chu-tich-adgsom-cua-viet-nam-den-chang-duong-hop-tac-so-moi-cua-asean-19726122812284824.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://mst.gov.vn/thong-bao-lich-tiep-cong-dan-cua-bo-khoa-hoc-va-cong-nghe-nam-2027-197261228150224674.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://mst.gov.vn/thanh-pho-hue-ton-vinh-cac-thanh-tuu-khoa-hoc-cong-nghe-va-khoi-nghiep-sang-tao-nam-2026-197261226171645696.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2026-tt-bkhcn-472237.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://congbao.chinhphu.vn/cong-bao/669-47709.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.tbmm.gov.tr/Gundem/GelenKagitDetay/ea8cf5f7-3d5d-491f-8f72-01a2bc6033d1": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.tbmm.gov.tr/Gundem/GelenKagitDetay/9eb9c003-ac75-4d42-bc1f-01a2acf0967e": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.gov.kz/org/maidd/activities/9": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.gov.kz/org/maidd/activities/66796": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.senado.gob.ar/prensa/24761/noticias": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.sanews.gov.za/south-africa/higher-education-minister-assures-nsfas-has-not-been-cut": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.sanews.gov.za/south-africa/over-1-000-christmas-babies-delivered-public-health-facilities": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.sanews.gov.za/south-africa/more-8-000-motorists-arrested-beginning-festive-season": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.sanews.gov.za/south-africa/sa-agulhas-ii-departs-antarctic-relief-voyage": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.sanews.gov.za/south-africa/fatal-crashes-claim-over-900-lives": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.sanews.gov.za/south-africa/over-18-000-arrests-made-christmas-week-operations": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.sanews.gov.za/south-africa/sahpra-issues-recall-heart-failure-high-blood-pressure-medication": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.sanews.gov.za/south-africa/gauteng-harness-technology-safer-roads": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.sanews.gov.za/south-africa/safer-festive-season-jmpd-arrests-153-suspected-driving-under-influence": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.sanews.gov.za/south-africa/saps-border-operation-nabs-51-suspects": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "http://en.kremlin.ru/acts/news/81697": {
+    "verdict": "triage-irrelevant",
+    "date": "2026-12-30"
+  },
+  "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12775": {
+    "verdict": "no-ai-reg-keyword",
+    "date": "2026-12-30"
+  },
+  "https://moda.gov.tw/press/press-releases/21940": {
+    "verdict": "gemini-unusable",
+    "date": "2026-12-30"
+  },
+  "https://www.gov.kz/memleket/entities/maidd/press/news/details/1358451?lang=en": {
+    "verdict": "gemini-unusable",
+    "date": "2026-12-30"
   }
 }

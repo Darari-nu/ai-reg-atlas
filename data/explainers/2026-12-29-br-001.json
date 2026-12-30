@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-29-br-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-30T02:08:22Z",
+  "record_id": "2026-12-29-br-001",
+  "source_kind": "official",
+  "published_at": "2026-12-30T02:08:22Z",
+  "headline": "ブラジル下院CCJ、AI性的ディープフェイクの犯罪化法案を可決",
+  "lead": "ブラジル下院の憲法司法市民権委員会（CCJ）は2026年12月15日、AIで作る同意のない性的画像の犯罪化法案を可決しました。法案は刑法を改正し、2〜6年の禁錮と罰金を定めます。今後は下院本会議と上院の審議が必要で、成立はまだ決まっていません。",
+  "facts": [
+    {
+      "text": "下院CCJは2026年12月15日に、法案PL 5342/23を可決しました。",
+      "source_url": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao"
+    },
+    {
+      "text": "法案は、AIで生成した裸体や性的内容の画像・動画を、本人の許可なく作る、提供する、販売することを犯罪とします。",
+      "source_url": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao"
+    },
+    {
+      "text": "刑法を改正して独立した犯罪類型を設け、刑は2〜6年の禁錮（reclusão）と罰金です。",
+      "source_url": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao"
+    },
+    {
+      "text": "作成者のほか、そのコンテンツを購入、保管、共有、公開した人も処罰の対象で、SNSやメッセージアプリ経由も含まれます。",
+      "source_url": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao"
+    },
+    {
+      "text": "被害者が未成年者、高齢者、精神的な疾患や障害のある人の場合、刑は3分の1から2倍まで重くなります。",
+      "source_url": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao"
+    },
+    {
+      "text": "法案は下院本会議の審議に進み、法律になるには上院の承認も必要です。",
+      "source_url": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao"
+    }
+  ],
+  "who_is_affected": "主な対象は、同意のない性的画像を作る人や広める人です。生成AIサービスやSNS、メッセージアプリの運営者にも影響する場合があります。ただし、事業者自身が処罰対象になるかは、資料からは分かりません。",
+  "japan_impact": "ブラジルでAIサービスを提供する日本企業は、法案の動きを把握しておく必要があります。成立すれば、ブラジル国内の利用者による悪用が問題になる場合があります。現地拠点や取引先がある企業は、性的な画像を生成させない対策や通報の仕組みを点検するとよいでしょう。",
+  "next_steps": "資料によると、法案は下院本会議の審議に進み、その後上院の承認も必要です。本会議や上院の日程は資料にありません。成立までに文言が変わる可能性もあると推測しますので、各段階の最新状況を確認するとよいでしょう。",
+  "unknowns": [
+    "下院本会議と上院の審議日程",
+    "成立した場合の施行日",
+    "生成AIの提供者やプラットフォーム事業者に直接の責任が生じるか",
+    "ブラジル国外にいる人や事業者への適用の有無",
+    "審議の過程で内容が修正されるか"
+  ],
+  "glossary": [
+    {
+      "term": "ディープフェイク",
+      "explanation": "AIを使い、実在する人物の顔や声を本物らしく合成した画像や動画などのことです。"
+    },
+    {
+      "term": "CCJ",
+      "explanation": "ブラジル下院の憲法・司法・市民権委員会です。法案が憲法や法制度に合うかを審査します。"
+    },
+    {
+      "term": "PL 5342/23",
+      "explanation": "今回可決された法案の番号です。PLはブラジルで法案を表す略称です。"
+    }
+  ]
+}

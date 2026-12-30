@@ -1229,5 +1229,35 @@
       "https://mst.gov.vn/viet-nam-day-manh-hop-tac-asean-ve-ung-dung-ai-trong-xay-dung-va-thi-hanh-phap-luat-19726122718003931.htm"
     ],
     "country_anchor": "/country/vn/#updates"
+  },
+  {
+    "id": "2026-12-29-br-001",
+    "date": "2026-12-29",
+    "country": "br",
+    "axis": "prohibited_uses",
+    "change_type": "other",
+    "legal_stage": "bill",
+    "source_kind": "official",
+    "title": "ブラジル下院委員会、AI性的ディープフェイクを犯罪化する法案を可決",
+    "summary": {
+      "what": "同意のないAI性的ディープフェイクの作成・拡散を犯罪化する法案を可決",
+      "who": "ブラジル下院憲法司法市民権委員会（CCJ）",
+      "when_impact": "下院本会議および上院での審議・可決を経て成立する見込み"
+    },
+    "detail": "ブラジル下院の憲法・司法・市民権委員会（CCJ）は2026年12月15日、AIを用いて本人の同意なく性的シーンや裸体画像を生成・提供・販売・共有する行為を犯罪化する法案（PL 5342/23）を可決した。刑法を改正し、違反者には2〜6年の禁錮刑および罰金を科す。被害者が未成年者・高齢者・障害者の場合や、脅迫・復讐目的等の場合は刑が加重される。法案は今後、下院本会議および上院で審議される。",
+    "so_what": "ブラジルの刑事法改正により、同意のない性的コンテンツ生成AIの悪用に対する処罰が強化される動きがあり、技術提供者も法制化の推移に留意が必要。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "legal_stageがbillのためdiff_changedはfalse。"
+    },
+    "canonical_event": "Brazil committee approves bill criminalizing unauthorized AI-generated sexual content",
+    "publication_date": "2026-12-29",
+    "discovered_at": "2026-12-30",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao"
+    ],
+    "country_anchor": "/country/br/#axis-prohibited_uses"
   }
 ]

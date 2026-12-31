@@ -1259,5 +1259,65 @@
       "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao"
     ],
     "country_anchor": "/country/br/#axis-prohibited_uses"
+  },
+  {
+    "id": "2026-12-31-kr-001",
+    "date": "2026-12-31",
+    "country": "kr",
+    "axis": "risk_classification",
+    "change_type": "guideline_draft",
+    "legal_stage": "final_guidance",
+    "source_kind": "official",
+    "title": "科学技術情報通信部（MSIT）、「高影響AI信頼性検証・認証活用案内書」を発行",
+    "summary": {
+      "what": "高影響AIの自律的な信頼性確保に向けた検証・認証活用案内書の発行",
+      "who": "科学技術情報通信部（MSIT）",
+      "when_impact": "2026年12月31日の公表以降"
+    },
+    "detail": "韓国の科学技術情報通信部（MSIT）は、企業が自主的に人工知能（AI）の信頼性を確保できるよう支援するため、「高影響人工知能信頼性検証・認証活用案内書」を発行した。本案内書は、高影響AIを対象とした信頼性の検証および認証手続きの具体的な活用手順を解説し、企業における自律的なAIガバナンス構築と信頼性向上を促すものである。",
+    "so_what": "韓国で高影響AIに関する開発・提供を行う企業は、政府が提示する検証・認証活用案内書に沿った自主的なAI信頼性確保の対応が求められる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "South Korea issues guidance on security authentication for high-risk AI environments",
+    "publication_date": "2026-12-31",
+    "discovered_at": "2026-12-31",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188167"
+    ],
+    "country_anchor": "/country/kr/#axis-risk_classification"
+  },
+  {
+    "id": "2026-12-30-cn-001",
+    "date": "2026-12-30",
+    "country": "cn",
+    "axis": "general",
+    "change_type": "new_regulation",
+    "legal_stage": "enacted",
+    "source_kind": "media",
+    "title": "中国政府、「反スパイ法実施条例」を公布　AI悪用を摘発対象に明記",
+    "summary": {
+      "what": "反スパイ法実施条例を公布し、AIを用いた違法行為の摘発対象化と企業の報告義務を規定",
+      "who": "中国政府（国家安全当局、現地法人を含む企業）",
+      "when_impact": "2026年12月30日公布、2027年2月1日施行"
+    },
+    "detail": "中国政府は2026年12月30日、スパイ行為を取り締まる「反スパイ法」の実施条例（全46条）を公布した。2023年の改正反スパイ法を受け、2017年制定の実施細則に代わるもので、2027年2月1日に施行される。同条例では、AIや無人機（ドローン）を利用して国家安全を脅かす違法行為を摘発対象として明記したほか、企業に対して従業員によるスパイ行為の疑いなどを国家安全当局に報告することを義務付けた。",
+    "so_what": "中国拠点を置く企業は、AI利用に伴うスパイ疑いや不審行為に関する社内監視・報告体制の確認が必要です。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": "反スパイ法実施条例の公布であり、主要なAI横断規制におけるEUとの差分項目（diff_vs_eu）に直接的な変更を生じさせないため差分変化なし。"
+    },
+    "canonical_event": "China implements anti-espionage regulations including AI-related violations",
+    "publication_date": "2026-12-30",
+    "discovered_at": "2026-12-31",
+    "effective_date": "2027-02-01",
+    "deadline_date": null,
+    "sources": [
+      "https://www.nikkei.com/article/DGXZQOGM302X70Q6A231C2000000/"
+    ],
+    "country_anchor": "/country/cn/#updates"
   }
 ]

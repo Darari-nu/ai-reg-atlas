@@ -1319,5 +1319,65 @@
       "https://www.nikkei.com/article/DGXZQOGM302X70Q6A231C2000000/"
     ],
     "country_anchor": "/country/cn/#updates"
+  },
+  {
+    "id": "2026-12-30-kr-002",
+    "date": "2026-12-30",
+    "country": "kr",
+    "axis": "transparency",
+    "change_type": "guideline_draft",
+    "legal_stage": "final_guidance",
+    "source_kind": "official",
+    "title": "韓国個人情報保護委員会（PIPC）等、公共AIエージェント電話相談の緊急指針を策定",
+    "summary": {
+      "what": "公共機関の電話相談におけるAIエージェント応対や個人情報保護に関する緊急ガイドラインの策定",
+      "who": "韓国個人情報保護委員会（PIPC）および関係省庁",
+      "when_impact": "2026年12月30日の公表以降、公共機関およびAIエージェント開発・運営事業者に適用"
+    },
+    "detail": "韓国の個人情報保護委員会（PIPC）は関係省庁合同で、2026年12月30日に「公共分野AIエージェント電話相談緊急ガイドライン」を策定した。利用者を代理して電話問い合わせや予約を行うAIエージェントの急増に伴い、公共機関の電話相談現場での混乱や個人情報漏洩、相談員の負担増加を抑えることが目的である。本ガイドラインは、利用者の利便性向上やAI産業の発展と個人情報保護・業務負担軽減のバランスを重視し、相談員の応対要領、相談労働者の保護措置、利用者の勧告事項、開発・運営事業者の遵守事項などを規定している。",
+    "so_what": "韓国で公共機関向けのAI代理通話サービスを提供する事業者や公共窓口対応を行う企業は、個人情報管理や応対手順に関する緊急ガイドラインの遵守が求められる。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "South Korea issues emergency guideline for public sector AI agent telephone consultation",
+    "publication_date": "2026-12-30",
+    "discovered_at": "2027-01-01",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776"
+    ],
+    "country_anchor": "/country/kr/#axis-transparency"
+  },
+  {
+    "id": "2026-12-29-sa-001",
+    "date": "2026-12-29",
+    "country": "sa",
+    "axis": "general",
+    "change_type": "other",
+    "legal_stage": "other",
+    "source_kind": "media",
+    "title": "サウジデータ・AI庁（SDAIA）、11省庁と連携し職場の生産性向上に向けたAI研修プログラムを開始",
+    "summary": {
+      "what": "11省庁と連携し、職場でのAI活用を促進する「SAMAI 2」イニシアチブの研修プログラムを開始",
+      "who": "サウジデータ・AI庁（SDAIA）およびサウジアラビアの11省庁",
+      "when_impact": "2026年12月29日に公表・開始"
+    },
+    "detail": "サウジデータ・AI庁（SDAIA）は、11の省庁とパートナーシップを組み、2026年12月29日に「SAMAI 2」イニシアチブの研修プログラムを開始した。本イニシアチブは、対象分野の労働者が日々の業務で人工知能（AI）技術を活用し、生産性の向上と業務効率の改善を図ることを目的としている。参加しているのは、エネルギー省、産業鉱物資源省、スポーツ省、財務省、法務省、教育省、保健省、メディア省、運輸物流サービス省、人事社会開発省、自治住宅省の11省庁。研修プログラムはリモートで自己ペース型により配信され、AIの活用や能力・制限、生産性向上、自動化、プロンプトベースプログラミング、責任あるAI利用などをカバーする計10時間の6つのモジュールで構成されている。修了者にはSDAIA認定の修了証が授与される。",
+    "so_what": "サウジアラビア市場で事業を展開する企業は、SDAIAが主導する国家的なAI能力開発や政府部門との連携動向に留意しつつ、従業員のAIスキル向上や研修プログラムの活用機会を検討する必要がある。",
+    "impact": {
+      "diff_changed": false,
+      "diff_note": ""
+    },
+    "canonical_event": "Saudi Arabia SDAIA launches SAMAI 2 initiative for workplace AI training",
+    "publication_date": "2026-12-29",
+    "discovered_at": "2027-01-01",
+    "effective_date": null,
+    "deadline_date": null,
+    "sources": [
+      "https://english.aawsat.com/technology/5357990-sdaia-partners-11-saudi-ministries-launch-training-programs-workplace"
+    ],
+    "country_anchor": "/country/sa/#updates"
   }
 ]

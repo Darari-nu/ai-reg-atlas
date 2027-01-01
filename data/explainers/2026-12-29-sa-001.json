@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-29-sa-001",
+  "status": "published",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2027-01-01T02:01:19Z",
+  "record_id": "2026-12-29-sa-001",
+  "source_kind": "media",
+  "published_at": "2027-01-01T02:01:19Z",
+  "headline": "SDAIA、11省庁とAI研修プログラムを開始",
+  "lead": "サウジデータ・AI庁（SDAIA）は、11の省庁と連携し、「SAMAI 2」の研修プログラムを始めました。職場でAIを使い、生産性と業務効率を高めることが目的です。これは規制ではなく、人材育成の取り組みです。",
+  "facts": [
+    {
+      "text": "SDAIAは11省庁と連携し、SAMAI 2イニシアチブの研修プログラムを月曜日（記事の日付は2026年12月29日）に始めました。",
+      "source_url": "https://english.aawsat.com/technology/5357990-sdaia-partners-11-saudi-ministries-launch-training-programs-workplace"
+    },
+    {
+      "text": "対象分野の労働者が日々の業務でAIを使い、生産性を上げて業務効率を改善できるようにすることが目的です。",
+      "source_url": "https://english.aawsat.com/technology/5357990-sdaia-partners-11-saudi-ministries-launch-training-programs-workplace"
+    },
+    {
+      "text": "参加省庁は、エネルギー、産業鉱物資源、スポーツ、財務、法務、教育、保健、メディア、運輸物流サービス、人事社会開発、自治住宅の各省です。",
+      "source_url": "https://english.aawsat.com/technology/5357990-sdaia-partners-11-saudi-ministries-launch-training-programs-workplace"
+    },
+    {
+      "text": "研修はリモートの自己ペース型で、政府部門の職員が職務や関心に合う内容を選べます。",
+      "source_url": "https://english.aawsat.com/technology/5357990-sdaia-partners-11-saudi-ministries-launch-training-programs-workplace"
+    },
+    {
+      "text": "各プログラムは6モジュール、計10時間で、AIの能力と限界、自動化、プロンプトベースのプログラミング、責任あるAI利用などを扱います。",
+      "source_url": "https://english.aawsat.com/technology/5357990-sdaia-partners-11-saudi-ministries-launch-training-programs-workplace"
+    },
+    {
+      "text": "修了要件を満たした人には、SDAIA認定の修了証が出ます。",
+      "source_url": "https://english.aawsat.com/technology/5357990-sdaia-partners-11-saudi-ministries-launch-training-programs-workplace"
+    }
+  ],
+  "who_is_affected": "主な対象は、参加11省庁の分野で働く政府部門の職員です。各分野に関心のある市民も内容を利用できると記事は伝えています。民間企業への義務は、資料からは読み取れません。",
+  "japan_impact": "日本企業に新たな法的義務が生じる内容ではありません。サウジアラビアで政府部門と取引する企業は、相手の職員のAI理解が進む可能性を意識するとよいでしょう。自社の従業員研修の参考として、内容を確認するとよいでしょう。",
+  "next_steps": "今後の追加予定や期限は、資料に書かれていません。民間企業への開放や対象拡大があるかは、SDAIAの発表を確認するとよいでしょう。",
+  "unknowns": [
+    "民間企業の従業員が参加できるかどうか",
+    "研修の受講が義務かどうか",
+    "外国企業や外国人が受講できるかどうか",
+    "プログラムの実施期間や今後の拡大予定",
+    "修了証の法的な位置づけや用途"
+  ],
+  "glossary": [
+    {
+      "term": "SDAIA",
+      "explanation": "サウジデータ・AI庁です。サウジアラビアでデータとAIを担当する政府機関です。"
+    },
+    {
+      "term": "SAMAI 2",
+      "explanation": "SDAIAが11省庁と進める、AI人材育成のイニシアチブ（取り組み）の名称です。"
+    },
+    {
+      "term": "プロンプトベースプログラミング",
+      "explanation": "AIへの指示文（プロンプト）を工夫して、AIに作業をさせる方法です。"
+    }
+  ]
+}

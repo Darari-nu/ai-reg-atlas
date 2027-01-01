@@ -1,0 +1,8 @@
+{
+ "auto": true,
+ "model": "claude-sonnet-5-5",
+ "maxReads": 8,
+ "maxUsd": 1.0,
+ "lookbackDays": 240,
+ "ruleGapWeeks": 5
+}

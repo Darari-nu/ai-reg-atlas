@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>会社のAIの使い方と、AIのルール｜AIカイゼン</title>
+<meta name="claude:search" content="会社が生成AIをどう使っているかの実例49件と、世界のAIのルール、社内での見守り方、すぐ使えるひな形をまとめたサイト。トップには今週の面白い事例1つと関係するルール1つが、縦書きの文字でできた大きな月といっしょに出る。月から4本の線が、ルール、ガバナンス、事例、ツール集の部屋へのびる。">
+<meta name="description" content="会社が生成AIをどう使っているかの実例と、世界のAIのルール、社内での見守り方、すぐ使えるひな形を、出典つきで読めます。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AIカイゼン">
+<meta property="og:title" content="会社のAIの使い方と、AIのルール">
+<meta property="og:description" content="会社の実例、世界のAIのルール、社内での見守り方、すぐ使えるひな形を、出典つきで。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=Zen+Old+Mincho:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1b2a57;--sub:#55618a;--g:14px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);--c:#1d3f82;--ct:#1d3f82;--on:#fff;--gx:22px;--tx:52px;font:400 16px/2 "Zen Old Mincho",serif;overflow-wrap:break-word;word-break:auto-phrase}
+h1,h2,p,figure{margin:0}h1,h2{font-weight:400}img,canvas,svg{display:block}a{color:inherit}
+:focus-visible{outline:2px solid #c23a1e;outline-offset:4px}
+[hidden]{display:none!important}
+#home{position:relative;overflow:hidden}
+#ln{position:absolute;left:0;top:0;z-index:2;pointer-events:none}
+.hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 20px;padding:14px 6vw 6px;position:relative;z-index:5}
+.lg{font-weight:600;font-size:17px;letter-spacing:.1em}.hd nav{display:flex;gap:14px}.hd nav a{min-height:44px;display:inline-flex;align-items:center;white-space:nowrap;font-size:15px;text-underline-offset:6px;text-decoration-thickness:1px;text-decoration-color:#b7bed2}
+/* hero */
+.mo{position:relative;height:calc(8.9*min(10.4vw,56px) + 104vw)}
+h1{position:absolute;right:6vw;top:8px;z-index:4;writing-mode:vertical-rl;font-size:min(10.4vw,56px);line-height:1.5;letter-spacing:.08em}
+h1 span{display:block;white-space:nowrap}h1 i{font-style:normal;text-combine-upright:all}
+#cv{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+#rn{position:absolute;left:6vw;top:14px;width:calc(86vw - var(--n,4)*1.5*min(10.4vw,56px) - 14px);height:calc(6.4*min(10.4vw,56px))}
+#mb{position:absolute;left:-20vw;width:104vw;height:104vw;bottom:0}
+#fr{position:absolute;z-index:4;border:0;background:none;padding:0;cursor:pointer;transform-origin:40% 96%}
+#fr img{width:100%;height:auto;pointer-events:none}
+.cr{position:absolute;z-index:4;width:var(--s);height:var(--s);background:var(--c);clip-path:polygon(20% 0,100% 30%,75% 100%,0 70%);animation:cr .95s cubic-bezier(.2,.6,.5,1) forwards;pointer-events:none}
+@keyframes cr{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+@keyframes hop{0%,100%{transform:none}35%{transform:translateY(-46%) rotate(-16deg)}70%{transform:translateY(0) rotate(5deg)}}
+.hop{animation:hop .7s cubic-bezier(.3,.6,.4,1)}
+@keyframes land{0%{transform:translateY(-70vh) rotate(-40deg)}78%{transform:none}88%{transform:rotate(9deg)}100%{transform:none}}
+.land{animation:land 1.05s cubic-bezier(.5,.05,.75,.6)}
+/* text */
+.ag{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:4px}.ag button{min-height:44px;padding:0;border:0;background:none;font:inherit;color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;cursor:pointer}
+.ct{padding-left:52px;padding-right:6vw;position:relative;z-index:4}
+.cap{font-size:13px;line-height:1.9;color:var(--sub);padding-top:16px;max-width:42em}
+.cap a{text-underline-offset:4px}
+.k{font-size:14px;color:var(--sub);margin-bottom:8px}
+.ld{padding-top:60px;max-width:calc(34em + 52px)}
+.go{display:inline-flex;align-items:center;min-height:48px;font-weight:600;text-decoration:none;border-bottom:1px solid;margin-top:14px}
+
+h2{font-size:clamp(25px,3.2vw,42px);line-height:1.6;letter-spacing:.03em;margin-bottom:16px}h2 span{display:inline-block;white-space:nowrap}
+.ru{padding-top:112px}.ru p{max-width:36em}.lk{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:12px!important}.lk a{min-height:44px;display:inline-flex;align-items:center;text-underline-offset:7px;text-decoration-thickness:1px}
+.rm{padding:100px 6vw 64px 52px;display:grid;gap:22px;position:relative;z-index:4}
+.rm a{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;align-items:center;min-height:148px;text-decoration:none;line-height:1.65}
+.rm b{display:block;font-weight:600;font-size:23px;line-height:1.45;letter-spacing:.04em;word-break:keep-all}.rm a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}
+.rm span{display:block;font-size:15px;word-break:keep-all}.rm small{display:block;font-size:12.5px;color:var(--sub);margin-top:2px}
+.fo{padding-top:112px;padding-bottom:110px}.fo p{max-width:34em}.bt{display:flex;flex-wrap:wrap;gap:8px 36px;margin-top:22px!important}.bt .go{margin:0}
+@media(min-width:900px){
+ body{font-size:18px}
+ .hd{padding:22px 5vw 0}
+ .mo{height:64vw}h1{right:6vw;top:1.2vw;font-size:4vw}
+ #rn{left:6vw;top:1.6vw;width:58vw;height:17vw}#mb{left:15vw;width:44vw;height:44vw}
+ 
+ .ct{padding-left:15vw;padding-right:5vw}.cap{max-width:none;padding-left:66vw;margin-top:-10.5vw;min-height:10.5vw;font-size:14px}
+ .ld{padding-top:7vw;max-width:none}.ld>p{max-width:33em}
+ .ru{padding-top:12vw}
+ .rm{padding:13vw 5vw 6vw 15vw;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.6vw}
+ .rm a{display:block;padding-top:200px;min-height:0}.rm b{font-size:min(26px,1.9vw)}.rm span{font-size:min(16px,1.25vw)}
+ .fo{padding-top:14vw;padding-bottom:10vw}
+}
+@media(prefers-reduced-motion:reduce){.cr,.hop,.land{animation:none}}
+
+@@ROOMCSS@@</style></head>
+<body data-room="home">
+<noscript><p style="padding:20px">このページは、JavaScriptを使って表示します。ブラウザの設定でオンにしてください。</p></noscript>
+<header class="hd"><a class="lg" href="#home">AIカイゼン</a><nav aria-label="部屋"><a href="#rules" data-v="rules">ルール</a><a href="#gov" data-v="gov">ガバナンス</a><a href="#top" data-v="top">事例</a><a href="#tools" data-v="tools">ツール集</a></nav></header>
+<main id="home"><svg id="ln" aria-hidden="true"></svg>
+<section class="mo" id="mo"><h1 id="h1"></h1><div id="rn"></div><div id="mb"></div>
+<canvas id="cv" aria-hidden="true"></canvas>
+<button id="fr" type="button"><img alt=""></button></section>
+<div class="ct cap"><p id="cap"></p><p id="rnote"></p><p class="ag"><button type="button" id="wkb"></button><button type="button" id="re">月をもう一度見る</button></p></div>
+<section class="ct ld" id="ld"><p class="k" data-t="2" id="wl"></p><p id="lead"></p><a class="go" id="goc" href="#top">この事例を読む</a></section>
+<section class="ct ru"><p class="k" data-t="0">関係するルール</p><h2 id="ruh"></h2><p id="rup"></p><p class="lk" id="rul"></p></section>
+<section class="rm" aria-label="4つの部屋"><a data-n="35" href="#rules"><i></i><div><b>ルール</b><span>世界のAI規制を<wbr>Atlasで読む</span><small>点は、いま読める<wbr>35の国と地域</small></div></a><a data-n="12" href="#gov"><i></i><div><b>ガバナンス</b><span>1年の回し方と、<wbr>報告資料の見本</span><small>点は、1年の12か月</small></div></a><a data-n="49" id="rcase" href="#top"><i></i><div><b>事例</b><span>会社の使い方を<b class="in" data-count>49</b>件</span><small>点は、集めた<span class="in" data-count>49</span>件</small></div></a><a data-n="3" href="#tools"><i></i><div><b>すぐ使える<wbr>ツール集</b><span>空らんを埋めて<wbr>使うひな形3つ</span><small>点は、ひな形3つ</small></div></a></section>
+</main>
+<main id="rules" hidden>
+<section class="hero r1"><svg class="pic" id="p-rule" viewBox="0 0 720 420" aria-hidden="true"></svg><h1>ルール</h1></section>
+<section class="in0"><div class="w"><p class="big0">世界のAI規制を、<br>EUを基準に、ちがいで読む。</p><p>くわしい中身は、AI Reg Atlasの各ページで読めます。この部屋は、そこへの入口です。</p><p class="lk"><a class="go" href="https://darari-nu.com/atlas/">AI Reg Atlasを開く</a></p></div></section>
+
+<section><div class="w"><h2>いつ、何が始まるか</h2><p class="sub">日付は、各行の公式の資料で2026年12月23日と24日に確かめました。</p><ol class="days" id="days"></ol><p class="lk"><a href="https://darari-nu.com/atlas/timeline/">日付の一覧をAtlasでぜんぶ見る</a></p></div></section>
+<section><div class="w"><h2>35の国と地域</h2><p>名前を押すと、Atlasのその国のページが開きます。</p><nav class="a35" id="a35" aria-label="35の国と地域"></nav></div></section>
+<section><div class="w"><h2>その国の会社は、どう使っている？</h2><div class="xc" id="xc"></div></div></section>
+</main>
+<main id="gov" hidden>
+<section class="hero r5"><svg class="pic" id="p-gov" viewBox="60 0 440 430" aria-hidden="true"></svg><h1>ガバナンス</h1></section>
+<section class="in0"><div class="w"><p class="big0">AIを使う会社の、<br>1年の回し方。</p><p>ぼくは以前、AIガバナンスの部署で、会社の仕組みをつくっていました。今は現場に入りこんで、AIの活用を進めています。いわゆるFDE（現場に入って、いっしょに形にしていくエンジニア）のような仕事です。その経験から「こう回すといいんじゃないかな」と思う形を1枚にしました。</p></div></section>
+
+<section><div class="w"><h2>1月から12月まで</h2><div class="yr" id="yr"></div>
+<p class="yk"><span><i></i>ぼくが例に挙げた時期</span><span><i class="p"></i>仮に置いた月</span></p>
+<p>12月まで来たら、結果を持って翌年の1月へ。月はどれも例なので、忙しい時期を避けて決めてください。</p>
+<p class="lk"><a class="go" href="#gov-report">役員に見せる1枚の見本へ</a></p></div></section>
+<section><div class="w">
+<h2>回す輪は3つ。<br>最後に、役員への報告でまとめる</h2>
+<p class="lead">AIガバナンスは、ものすごくざっくり言うと「AIの社内ルールをつくって、守って、直し続けること」です。</p>
+<p class="sub">ぼくの考えと、あとから足した「提案」「資料では」は、分けて書いています。</p>
+<div id="loops" style="margin-top:22px"></div>
+</div></section>
+
+<section id="gov-add" class="side"><div class="w">
+<h2>調べて、輪に足したいこと</h2>
+<p class="lead">ここは、ぼくの話ではありません。国や業界団体の資料を読んで、足すとよさそうなものを7つ選びました。</p>
+<div class="g g2 s" id="adds"></div>
+<p style="margin-top:14px"><a href="#risk">自分たちでつくったツールは、14項目チェックで見る&nbsp;→</a></p>
+</div></section>
+
+<section id="gov-report"><div class="w">
+<h2>役員に見せる1枚の見本</h2>
+<p class="lead">「いつ、何の法律が始まるか」と「うちは大丈夫か」を、ひと目で。法律の日付は本物で、会社と中身は架空です。</p>
+<div class="paper">
+<div class="ph"><b>AI活用の四半期報告</b><span>2027年1月（2026年10〜12月分）<br>みほん製作所（架空の会社・60人・国内とEUに販売）</span></div>
+<p class="vd">今すぐ困るものはありません。<br>6つのうち4つは大丈夫、1つは見守り中、1つは確認中です。</p>
+<h3>1. 法規制：いつ、何が始まり、うちは大丈夫か</h3>
+<table id="regs"><thead><tr><th>いつ</th><th>何が始まる</th><th>うちに関係ある？</th><th>対応</th><th>大丈夫と言える理由</th></tr></thead><tbody></tbody></table>
+<h3>2. 社内の回り具合</h3>
+<div class="g g2 s" id="tiles"></div>
+<h3>3. 今日、決めてほしいこと</h3>
+<p class="dec"><b>AIエージェント（自分で動くAI）に、注文メールの送信まで任せるか</b>提案は「下書きまではAI、送るのは人」。3か月ためして、次の報告で見直します。</p>
+</div>
+<div class="tip" style="margin-top:16px"><b>提案：「大丈夫」と書いていいのは、3つそろったとき</b>
+<ol><li>使うAIと作るAIの両方で、関係があるかを見た</li><li>直すものを直した。関係がないなら、その理由を書いた</li><li>だれが、いつ、何を見て確かめたかを書いた</li></ol>
+1つでも欠けたら「確認中」にします。正直に「確認中」と書いてあるほうが、残りの「大丈夫」も信用してもらえます。</div>
+<p class="lk"><a href="#tool-report">空らんのひな形を使う&nbsp;→</a></p>
+<p class="sub" style="margin-top:14px">日付は<a href="https://darari-nu.com/atlas/timeline/#deadlines">Atlasの年表</a>を入口に、各行の公式ページで2026-12-23に確かめました。自社に当てはまるかどうかは、専門家にも確認してください。</p>
+</div></section>
+
+<section id="gov-src"><div class="w">
+<h2>国や業界の資料と、くらべてみた</h2>
+<div class="g g3 s">
+<div class="card"><h3>合っていたところ</h3><p>法律を見てルールを直す、教育する、自分たちで点検する、四半期ごとに経営層へ報告する。どれも近い考えが資料にありました。</p></div>
+<div class="card"><h3>決まりがなかったところ</h3><p>教育や調査を「何月に、年に何回」とは決めていません。5月や6月は、ぼくの例です。会社に合わせて動かせます。</p></div>
+<div class="card"><h3>全部は見られなかったところ</h3><p>AIガバナンス協会の自己診断は37項目あります。公開ページで名前を読めた項目だけを参考にしました。</p></div>
+</div>
+<div class="lv"><h3>読んだ資料</h3><span class="sub">確認日 2026-12-23</span></div>
+<ul class="src" id="gsrc"></ul>
+<div class="lv"><h3>国や団体が配っているひな形</h3></div>
+<ul class="src" id="gtpl"></ul>
+</div></section>
+</main>
+<main id="top" hidden>
+<section class="hero r2"><svg class="pic" id="p-case" viewBox="0 0 580 420" aria-hidden="true"></svg><h1>事例</h1></section>
+<section class="in0"><div class="w"><p class="big0">会社の生成AIの使い方を、<br>「数字の確かさ」で読む。</p><p>公開されている事例<span id="n0"></span>件を、出典・発表時期・使ったAIつきで集めました。実際の業務で出た数字を示していたのは<span id="n1"></span>件でした。</p></div></section>
+
+<section><div class="w"><h2>点の形で、確かさが分かる</h2><div class="box4" id="box"></div>
+<p class="sub">点ひとつが1件。押すと、その事例だけに絞れます。どの数字も各社の自己申告で、このサイトが測ったものではありません。</p></div></section>
+<section><div class="w">
+<h2>まず読んでほしい、面白い事例</h2>
+<p class="lead">どこから手をつけたのかが、よく分かる6件です。従業員数は、出典か採用ページに書かれていたものだけ載せています。</p>
+<div class="g g2 s" id="sme"></div>
+</div></section>
+
+<section id="list"><div class="w">
+<h2>事例を探す</h2>
+<div class="f">
+<label for="fg">業務<select id="fg"></select></label>
+<label for="fs">会社<select id="fs"><option value="">すべて</option><option value="JP">国内すべて</option><option value="EU">海外・EU</option><option value="US">海外・米国</option></select></label>
+<label for="fm">使ったAIの公開度<select id="fm"><option value="">すべて</option><option value="3">版まで公開</option><option value="2">会社・系統まで</option><option value="1">非公開</option></select></label>
+<label for="fq">ことば<input id="fq" type="search" placeholder="例：図面、FAX"></label>
+</div>
+<div class="res"><output id="cnt" aria-live="polite"></output><button id="rst" type="button" hidden>絞り込みを外す</button></div>
+<div class="led" id="cases"></div>
+</div></section>
+
+<section id="build"><div class="w">
+<h2>自分たちで作れるかもしれないSaaS</h2>
+<p class="lead">AIにコードを書いてもらう「バイブコーディング」で、月額サービスの一部は自作に置き換えられます。15種類を、始めやすさで分けました。</p>
+<p class="sub">始めやすさと期間は、このサイトの見立てです。易は数日〜2週間、中は1〜2か月が目安。価格は2026-12-21〜22に公式ページで確認しました。原則は税抜で、Sansan・Asanaは税の表記がなく、DeepLは税込です。</p>
+<div id="saas"></div>
+<div class="lv"><h3>作らずに買うほうがいいもの</h3></div>
+<div class="card"><ul>
+<li>会計・給与・経費精算：法改正を毎年追いかけることになる</li>
+<li>電子契約：法的な証拠力と、相手も使えることが前提</li>
+<li>安否確認：災害のときに一緒に止まると意味がない</li>
+<li>ログイン管理・セキュリティ・メール：事故の影響が全社に及ぶ</li>
+<li>生産スケジューラ・MES：専門の計算と設備連携が要る</li></ul></div>
+</div></section>
+
+<section id="risk"><div class="w">
+<h2>作る前に、転んだ話も読んでおく</h2>
+<div class="g g3 s" id="fail"></div>
+<div class="lv"><h3>自作ツールの14項目チェック</h3></div>
+<p class="sub">下の「参考にした資料」をもとに、このサイトで整理したものです。</p>
+<div class="g g3 s chk" id="chk"></div>
+<p class="sub" style="margin-top:14px">参考にした資料：<a href="https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html">AI事業者ガイドライン第1.2版</a>（2026-03-31）、<a href="https://aisi.go.jp/assets/pdf/caio-ai-governance-manual.pdf">CAIO設置・AIガバナンス実務マニュアル（案）</a>（2026年2月）、<a href="https://kintone.cybozu.co.jp/material/pdf/kintone_governance_guideline.pdf">kintoneガバナンス構築ガイドライン</a>（2026年10月）</p>
+</div></section>
+
+<section id="rule" class="side"><div class="w">
+<h2>面白いと思ったら、ルールも一緒に</h2>
+<p class="lead">その国のルールはAI Reg Atlasで、その国の会社の使い方はこのページで。行ったり来たりしながら読めます。</p>
+<div class="g" id="rl"></div>
+<p style="margin-top:14px"><a href="https://darari-nu.com/atlas/timeline/">いつから何が義務になるかを、日付順で見る&nbsp;→</a></p>
+</div></section>
+
+</main>
+
+<main id="tools" hidden>
+<section class="hero r5 t2"><svg class="pic" id="p-tool" viewBox="0 0 400 430" aria-hidden="true"></svg><h1><span>すぐ使える</span><span>ツール集</span></h1></section>
+<section class="in0"><div class="w"><p class="big0">渡すと、AIが動きだす。<br>そんなskillの置き場です。</p><p>skill（スキル）は、ざっくりいうと「AIに渡す仕事の手順書」です。いま、2つを準備しています。</p>
+<div class="g g2"><article class="card"><h3 class="wh">タスク管理アプリが作れるskill<span class="wip">準備中</span></h3><p>チームのタスク管理アプリを、AIが作ります。用意するのは、共有フォルダだけ。</p></article>
+<article class="card"><h3 class="wh">動画標準書skill<span class="wip">準備中</span></h3><p>声で説明しながら撮った作業の動画を、AIが動画の標準書（正しいやり方の手本）にします。</p></article></div></div></section>
+<section><div class="w"><h2>空らんのひな形、3つ</h2><p>画面で書きこんで、コピーして、メールや文書に貼るだけです。書いた中身は、どこにも送られません。</p></div></section>
+
+<div id="tl"></div>
+<section><div class="w">
+<p class="sub">ひな形は情報提供で、法律の助言ではありません。もとにした資料は<a href="#gov-src">ガバナンスの部屋</a>にあります。使う前に、自分の会社に合うかを専門家にも確認してください。中身の確認日 <time>2026-12-23</time></p>
+</div></section>
+<section id="later" class="side" hidden><div class="w">
+<h2>ぼくが作った道具の話</h2>
+<p>AIにコードを書いてもらう「バイブコーディング」で、自分でも道具を作っています。</p>
+<div class="g g2 s" id="mine2"></div>
+</div></section>
+<section><div class="w">
+<h2>あわせて読める記事</h2>
+<p class="sub">AIカイゼンのホームページに載っている記事です。</p>
+<div class="g g3 s" id="art"></div>
+<p style="margin-top:14px"><a href="https://darari-nu.com/articles/">記事をぜんぶ見る&nbsp;→</a></p>
+</div></section>
+</main>
+<section id="next"><div class="w"><h2>新しい事例を、<br>続けて受け取る</h2><p>面白い事例と、気をつけたいルール。2つを合わせて届けます。</p><p class="bt"><a class="go" href="https://dararinu.substack.com">フォローする</a><a class="sub2" href="https://darari-nu.com/contact/">相談する</a></p></div></section>
+<footer><div class="w"><p>事例の調査日 <time>2026-12-22</time>から<time id="lastv"></time>。調査と下書きにAI（AnthropicのClaude）を使っています。まちがいを見つけたら、<a href="https://darari-nu.com/contact/">お問い合わせ</a>から教えてください。</p>
+<p>トップの「今週の話」と新しい事例は、AIが週に1回、自動で集めて書いて公開しています（公開前の人の確認なし）。ルールの文と月の小物は、先に用意したものから選んでいます。</p>
+<p>「非公開」は、出典のページにモデル名が書かれていないという意味です。掲載企業との提携や、推薦を示すものではありません。</p>
+<p>本ページは情報提供であり、法的助言ではありません。実務判断は必ず原文と専門家の確認を。</p>
+<p><a href="https://darari-nu.com/">AIカイゼンのホームページへ</a>　<a href="https://darari-nu.com/privacy/">プライバシーポリシー</a></p>
+</div></footer>
+<script>const WEEKS=@@WEEKS@@;</script>
+<script>@@JS@@</script>
+</body></html>

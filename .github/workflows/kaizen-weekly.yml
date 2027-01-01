@@ -1,0 +1,62 @@
+name: kaizen-weekly
+# darari-nu.com/kaizen/ の週1の自動更新。集める → 読む → 確かめる → のせる → ページを作る（くわしくは kaizen/README.md）
+# 公開は cf-deploy.yml が引きつぐ。止めるときは kaizen/config.json の auto を false に
+on:
+  schedule:
+    # 日曜 23:23 UTC = 月曜 08:23 JST（Atlas の週報のあと）。実際に動くのは1〜3時間おくれることがある
+    - cron: "23 23 * * 0"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kaizen-weekly
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+
+      # ここで落ちたら、何も残さず、何も公開しない（ページは前の週のまま）
+      - name: 集めて、確かめて、ページを作る
+        run: node kaizen/scripts/weekly.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          KAIZEN_NOTIFY: /tmp/pipeline_notifications.json
+      - name: できたものを、もう一度検査する
+        run: node --test kaizen/test/kaizen.test.mjs
+
+      - name: 残す
+        run: |
+          git config user.name "kaizen-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add kaizen/data kaizen/public
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(kaizen): $(TZ=Asia/Tokyo date +%F) の週の更新"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase origin main
+            sleep 5
+          done
+          exit 1
+
+      - name: 止まったときの知らせを用意する
+        if: failure()
+        run: |
+          echo '[{"type":"explainer","label":"AIカイゼン：今週の自動更新が途中で止まりました。ページは前の週のままです","links":[{"title":"いまのページ","url":"https://darari-nu.com/kaizen/"},{"title":"止まった所","url":"'"$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"'"}]}]' > /tmp/pipeline_notifications.json
+      - name: Discord に知らせる
+        if: always()
+        run: node scripts/notify-discord.mjs
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}

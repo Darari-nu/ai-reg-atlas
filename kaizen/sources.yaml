@@ -1,0 +1,42 @@
+# 事例の集め先。足すとき・外すときは、このファイルだけを直す。
+# 検索は Bing ニュースのRSS（Atlas と同じ取り方）。見つけた記事は、下の media か company のドメインだけを読む。
+queries:
+  - 生成AI 製造業 導入
+  - AIエージェント 工場
+  - 生成AI 業務 削減時間
+  - 生成AI 内製 アプリ 現場
+  - generative AI manufacturing plant employees   # 海外を最低1本は探す
+
+# 本文を読んでよい報道（サブドメインも含む）
+media:
+  - itmedia.co.jp
+  - impress.co.jp
+  - mynavi.jp
+  - enterprisezine.jp
+  - sbbit.jp
+  - newswitch.jp
+  - businessinsider.jp
+
+# 会社の公式発表として扱うドメイン。ここに無い会社サイトは読まない（似た名前の偽サイトを避けるため）
+company:
+  - hitachi.com
+  - hitachi.co.jp
+  - takenaka.co.jp
+  - amada.co.jp
+  - toyota.co.jp
+  - mitsubishielectric.co.jp
+  - panasonic.com
+  - siemens.com
+  - bmwgroup.com
+  - mercedes-benz.com
+  - bosch-presse.de
+  - airbus.com
+  - se.com
+  - geaerospace.com
+  - honeywell.com
+  - microsoft.com
+  - aws.amazon.com
+  - cloud.google.com
+
+# サイトの文に入れない言葉（本人の決まり）。1つでも入ったら載せない
+ng_words: [中小企業, 小さい会社, 小規模, 町工場]

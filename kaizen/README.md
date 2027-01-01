@@ -1,6 +1,6 @@
 # darari-nu.com/kaizen/ の週1の自動更新
 
-毎週月曜の朝（日本時間 8:23 に予約。実際は1〜3時間おくれることがある）に `.github/workflows/kaizen-weekly.yml` が動きます。
+毎週月曜（日本時間 2:23 に予約。GitHub の混みぐあいで、実際は朝から昼すぎになることがある）に `.github/workflows/kaizen-weekly.yml` が動きます。
 
 1. ニュース検索で会社の生成AIの記事を集める（`sources.yaml` にあるサイトだけ）
 2. AIが読む → 数字・会社名・日付・引用が記事にあるかを機械で調べる → 別のAIの回が見直す

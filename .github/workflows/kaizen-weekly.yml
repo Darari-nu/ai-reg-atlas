@@ -3,8 +3,9 @@ name: kaizen-weekly
 # 公開は cf-deploy.yml が引きつぐ。止めるときは kaizen/config.json の auto を false に
 on:
   schedule:
-    # 日曜 23:23 UTC = 月曜 08:23 JST（Atlas の週報のあと）。実際に動くのは1〜3時間おくれることがある
-    - cron: "23 23 * * 0"
+    # 日曜 17:23 UTC = 月曜 02:23 JST。GitHub の混みぐあいで何時間もおくれる（Atlas の週報は予約から3〜12時間おくれ）ので、
+    # 月曜の朝に間に合うよう早めに置く。月曜 00:00 JST（日曜 15:00 UTC）より前にすると前の週になるので注意
+    - cron: "23 17 * * 0"
   workflow_dispatch: {}
 
 permissions:

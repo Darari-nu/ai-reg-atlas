@@ -1,0 +1,15 @@
+{
+ "auto": true,
+ "maxUsdPerWeek": 1,
+ "maxReads": 14,
+ "maxCalls": 90,
+ "maxPages": 170,
+ "maxMinutes": 45,
+ "models": {
+  "search": "claude-haiku-5-5",
+  "look": "claude-haiku-5-5",
+  "read": "claude-sonnet-5-5",
+  "check": "claude-sonnet-5-5"
+ },
+ "never": []
+}

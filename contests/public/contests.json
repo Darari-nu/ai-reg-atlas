@@ -1,0 +1,444 @@
+{
+ "version": 1,
+ "updated": "2027-01-01",
+ "contests": [
+  {
+   "id": "chroma-awards-s2",
+   "name": "Chroma Awards シーズン2",
+   "host": "ElevenLabs",
+   "country": "アメリカ",
+   "kind": [
+    "video"
+   ],
+   "deadline": "2027-01-08T16:45:00+09:00",
+   "deadline_note": "公式トップは1月7日締切、規約は1月10日23:59（太平洋時間）と書いています。この表は早いほうに合わせました。16:45という時刻は、別の案内サイトの情報です。",
+   "prize_short": "ジャンル1位 2,000ドル",
+   "prize": "MVのジャンルごとに1位2,000ドル、2位1,000ドル、3位500ドル。ほかに年間MV賞や、使ったツール別の賞もあります。",
+   "submit": [
+    "MVの公開リンク",
+    "ダウンロード用のリンク",
+    "サムネイル画像",
+    "歌詞の英語字幕、または説明欄の英訳"
+   ],
+   "works": "existing",
+   "works_note": "募集前に作ったものも出せます。過去のシーズンに出した作品は出せません。",
+   "ai_basis": "AIツールを1つ以上使うことが条件です。全部AIで作った音楽も認めています。",
+   "fee": "free",
+   "public": "required",
+   "public_note": "限定公開や非公開のリンクは使えません。",
+   "paid_plan": "unstated",
+   "japan": "yes",
+   "japan_note": "対象外の国に日本は入っていません。18歳以上が対象です。",
+   "rights": "作品の権利は本人に残ります。主催者は、宣伝などに期限なく使えます。",
+   "url": "https://chromaawards.com/terms",
+   "link_label": "公式の規約（英語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "okko-flower-cm-2027",
+   "name": "韓国の花配達サービス AI CMソング公募",
+   "original_name": "착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+   "host": "착한전국꽃배달",
+   "country": "韓国",
+   "kind": [
+    "video"
+   ],
+   "deadline": "2027-01-10T23:59:00+09:00",
+   "prize_short": "1位 50万ウォン",
+   "prize": "1位50万ウォン、2位20万ウォン、3位10万ウォン。抽選の賞もあります。発表は1月20日です。",
+   "submit": [
+    "20〜60秒のCMソング動画（MP4）",
+    "店名・価格・電話番号を入れた歌詞",
+    "SNSに出した投稿のURL"
+   ],
+   "works": "new",
+   "ai_basis": "Suno、Udioなどの生成AIと、AI映像ツールを自由に使えると書かれています。",
+   "fee": "unstated",
+   "public": "required",
+   "public_note": "YouTubeショートやInstagramなどに全体公開で出します。受賞発表から6か月以上の公開が必要です。",
+   "paid_plan": "required",
+   "plan_note": "商用利用できるプランとライセンスを守ることが条件です。",
+   "japan": "unstated",
+   "rights": "受賞すると、主催側の宣伝に無料で使われることに同意します。",
+   "url": "https://con.okko.kr/campaign.php?code=flower",
+   "link_label": "応募ページ（韓国語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "jangbogo-island-sea-2027",
+   "name": "張保皐 島と海の映画祭 AI音楽部門",
+   "original_name": "장보고 섬바다영화제",
+   "host": "国立木浦大学校",
+   "country": "韓国",
+   "kind": [
+    "song"
+   ],
+   "deadline": "2027-01-15T18:00:00+09:00",
+   "prize_short": "大賞1・優秀賞2（金額の記載なし）",
+   "prize": "大賞1曲、優秀賞2曲。賞金の額は書かれていません。発表は1月29日です。",
+   "submit": [
+    "2〜4分のオリジナル曲（歌ものも演奏曲も可）",
+    "韓国の島と海、冒険などをテーマにした内容"
+   ],
+   "works": "existing",
+   "works_note": "前に作った作品も出せます。",
+   "ai_basis": "AI音楽部門があります。",
+   "fee": "unstated",
+   "public": "unstated",
+   "paid_plan": "unstated",
+   "japan": "yes",
+   "japan_note": "応募資格に制限はないと書かれています。",
+   "rights": "記載なし。受賞曲は、映画の音楽に使われることがあります。",
+   "caution": "公式ページが見つからず、韓国の新聞記事だけで確認しました。応募方法は記事の案内から確かめてください。",
+   "url": "https://www.gbnews.kr/news/articleView.html?idxno=89064",
+   "link_type": "news",
+   "link_label": "募集を伝える新聞記事（韓国語）",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "soundboost-video-awards-2026",
+   "name": "SoundBoost Video Awards",
+   "host": "SoundBoost",
+   "country": "",
+   "kind": [
+    "video"
+   ],
+   "deadline": "2027-01-16T13:59:00+09:00",
+   "deadline_note": "公式の書き方は「1月15日の終わりまで（米国東部時間）」です。",
+   "prize_short": "1位 1,000ドル",
+   "prize": "最優秀MVは1位1,000ドル、2位300ドル、3位200ドル。物語・撮影・色の賞が各200ドルです。",
+   "submit": [
+    "1分より長いMV",
+    "2026年12月1日よりあとに、SoundBoostで新しく作ったもの"
+   ],
+   "works": "new",
+   "ai_basis": "SoundBoostで作ったAIのMVが対象です。",
+   "fee": "unstated",
+   "public": "required",
+   "public_note": "SoundBoostの「Discover」で公開すると応募になります。",
+   "paid_plan": "unstated",
+   "japan": "unstated",
+   "rights": "記載なし",
+   "url": "https://mastering.soundboost.ai/awards/2026",
+   "link_label": "公式の応募案内（英語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "flick-ai-film-festival-2027",
+   "name": "Flick AI Film Festival AI MV部門",
+   "host": "Flick",
+   "country": "アメリカ",
+   "kind": [
+    "video"
+   ],
+   "deadline": "2027-01-16T16:59:00+09:00",
+   "prize_short": "最優秀 10,000ドル",
+   "prize": "全部門から最優秀10,000ドル、アニメ賞5,000ドル、監督賞2,500ドル、ほかの賞が各2,000ドルです。",
+   "submit": [
+    "英語字幕つきのMV",
+    "右上に公式マークを入れた動画",
+    "SNSの公開投稿のリンク"
+   ],
+   "works": "existing",
+   "works_note": "2026年3月1日よりあとに完成した作品が対象です。公開ずみでも出せます。",
+   "ai_basis": "AI MV部門があります。Flick以外のツールで作ったものも出せます。",
+   "fee": "free",
+   "public": "required",
+   "public_note": "2月20日まで公開しておきます。応募作はFlickTVにも自動でのります。",
+   "paid_plan": "unstated",
+   "japan": "yes",
+   "japan_note": "世界中から応募できます。18歳未満は保護者の同意が必要です。",
+   "rights": "権利は本人に残ります。AIの学習には使わないと書かれています。",
+   "url": "https://flick.art/festival/rules",
+   "link_label": "公式の規約（英語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "youcam-muse-mv-jp",
+   "name": "YouCam Muse AI MVコンテスト（日本向け）",
+   "host": "パーフェクト株式会社",
+   "country": "日本",
+   "kind": [
+    "video"
+   ],
+   "deadline": "2027-01-18T23:59:00+09:00",
+   "time_stated": false,
+   "prize_short": "グランプリ 30万円",
+   "prize": "賞金総額48万円、うちグランプリ30万円です。",
+   "submit": [
+    "AIを使って作ったオリジナルのMV"
+   ],
+   "works": "new",
+   "ai_basis": "AIを使って作ったオリジナルMVを募集しています。",
+   "fee": "unstated",
+   "public": "unstated",
+   "paid_plan": "unstated",
+   "japan": "yes",
+   "japan_note": "日本に住む人は、海外版には応募できません。こちらの日本向けを使います。",
+   "rights": "記載なし",
+   "caution": "主催者の発表文で確認しました。くわしい条件は、日本から公式ページを開いて確かめてください。海外版では、YouCam Museで作った60秒以内の動画とSNSでの公開が条件です。",
+   "url": "https://youcammuse.ai/ja/contest",
+   "link_label": "公式の応募ページ",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "gamsung-sound-ai-2027",
+   "name": "感性サウンド AI作曲コンテスト",
+   "original_name": "감성사운드 AI 작곡 콘테스트",
+   "host": "感性サウンド",
+   "country": "韓国",
+   "kind": [
+    "song"
+   ],
+   "deadline": "2027-01-24T18:00:00+09:00",
+   "prize_short": "1位 200万ウォンと正式リリース",
+   "prize": "1位200万ウォンと共同制作・正式リリース、2位50万ウォン、3位30万ウォン、4位5万ウォンが4人。発表は1月27日です。",
+   "submit": [
+    "4分前後のMP3",
+    "歌詞（歌のない曲は対象外）",
+    "決められた形のファイル名"
+   ],
+   "works": "existing",
+   "works_note": "1人1曲です。発売ずみの曲、ほかで受賞した曲、著作権の管理団体に登録した曲は出せません。",
+   "ai_basis": "AIで作った曲を募集しています。",
+   "fee": "unstated",
+   "public": "unstated",
+   "paid_plan": "required",
+   "plan_note": "商用利用できる有料プランで作った曲だけが対象です。",
+   "japan": "yes",
+   "japan_note": "韓国・日本・中国の人が対象です。",
+   "rights": "原曲の権利は本人に残ります。受賞しなくても、曲と歌詞が主催者の動画やSNSに使われることがあります。",
+   "url": "https://aicontest.pages.dev/",
+   "link_label": "公式の応募ページ（韓国語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "kira-liga-s2",
+   "name": "K.I.R.A. Liga 予選",
+   "host": "K.I.R.A. Liga",
+   "country": "ドイツ",
+   "kind": [
+    "song"
+   ],
+   "opens": "2027-01-11T08:00:00+09:00",
+   "deadline": "2027-01-25T07:59:00+09:00",
+   "prize_short": "現金なし（リーグ本戦へ）",
+   "prize": "現金の賞はありません。通るとリーグ本戦に進み、優勝者はアルバムに1曲入る権利をもらえます。",
+   "submit": [
+    "TikTokに出した40〜50秒の曲",
+    "#KiraLiga と公式アカウントへのメンション",
+    "応募フォーム"
+   ],
+   "works": "new",
+   "works_note": "応募の投稿まで、どこにも公開していない曲だけです。",
+   "ai_basis": "自分のAI音楽プロジェクトで出ることが条件です。",
+   "fee": "unstated",
+   "public": "required",
+   "public_note": "判定と異議の期間が終わるまで、TikTokで公開しておきます。",
+   "paid_plan": "unstated",
+   "japan": "unstated",
+   "japan_note": "18歳以上という条件だけが書かれています。",
+   "rights": "権利は本人に残ります。主催者は、大会と告知に使えます。",
+   "url": "https://kiraliga.de/regeln/",
+   "link_label": "公式の規約（ドイツ語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "nexmuse-2027",
+   "name": "NEXMUSE AI MVコンテスト 2027",
+   "host": "AIART",
+   "country": "韓国",
+   "kind": [
+    "video"
+   ],
+   "deadline": "2027-01-31T23:59:00+09:00",
+   "deadline_note": "公式の書き方は「1月31日24:00」です。",
+   "prize_short": "大賞 1,000万ウォン",
+   "prize": "一般部門の大賞1,000万ウォン、金賞300万ウォン、銀賞100万ウォンなど。学生部門もあり、総額2,100万ウォンです。",
+   "submit": [
+    "2〜4分のMV（YouTubeの公開リンク）",
+    "公式のキャラクター「MUSE」を主役に使うこと",
+    "同意書の書類"
+   ],
+   "works": "new",
+   "ai_basis": "映像も音楽も、生成AIで100%作ることが原則です。",
+   "fee": "unstated",
+   "public": "required",
+   "public_note": "YouTubeで「公開」にします。限定公開は受けつけません。再生数と高評価も審査に入ります。",
+   "paid_plan": "unstated",
+   "japan": "yes",
+   "japan_note": "世界向けの大会で、海外の受賞者の手続きも案内されています。",
+   "rights": "公式の質問集に、権利がだれのものになるかは書かれていません。応募のときに著作権の同意書を出すので、内容を必ず読んでください。",
+   "url": "https://nexmuse.kr/community/faq",
+   "link_label": "公式のよくある質問（英語・韓国語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "bloom-2027",
+   "name": "BLOOM 生成AI映像コンテスト",
+   "host": "C3Film × LightKing",
+   "country": "日本",
+   "kind": [
+    "video"
+   ],
+   "deadline": "2027-02-08T23:59:00+09:00",
+   "prize_short": "グランプリ 30万円×2",
+   "prize": "実写とアニメの各部門でグランプリ30万円、審査員特別賞が8万円×5です。",
+   "submit": [
+    "1〜3分の映像（クレジットの時間もふくむ。MVも可）",
+    "動画のURL",
+    "使ったAIツールと作り方の説明"
+   ],
+   "works": "existing",
+   "works_note": "公開ずみの作品も出せます。ほかのコンテストで受賞した作品は出せません。",
+   "ai_basis": "生成AIを、制作の中心に使った作品が対象です。",
+   "fee": "unstated",
+   "public": "no",
+   "public_note": "YouTubeの限定公開で出せます。4月30日まで見られるようにしておきます。",
+   "paid_plan": "recommended",
+   "plan_note": "商用利用とコンテスト出品ができるプランをすすめています。",
+   "japan": "yes",
+   "japan_note": "国籍も年齢も問いません。18歳未満は保護者の同意が必要です。",
+   "rights": "著作権は本人に残ります。主催者は、宣伝や上映に無料で期限なく使えます。",
+   "url": "https://bloom-aicontest.com/guidelines",
+   "link_label": "公式の募集要項",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "hkust-pulsant-2027",
+   "name": "HKUST AI Music Festival「Pulsant」",
+   "host": "香港科技大学",
+   "country": "香港",
+   "kind": [
+    "song",
+    "video"
+   ],
+   "deadline": "2027-02-15T00:59:00+09:00",
+   "prize_short": "金賞 1,000香港ドル",
+   "prize": "金賞1,000、銀賞800、銅賞500香港ドル（1作品ごと）。賞金の総額は10,000香港ドルです。",
+   "submit": [
+    "3〜8分のWAV（部門Aの場合）",
+    "作品の説明と、技術の説明",
+    "署名した書類4枚（チームは5枚）"
+   ],
+   "works": "existing",
+   "works_note": "1人2作品まで。発表ずみの作品は、そのことを伝えれば出せます。",
+   "ai_basis": "どの部門でも、AIが技術か考え方の大事な役目をもつことが条件です。",
+   "fee": "free",
+   "public": "unstated",
+   "paid_plan": "unstated",
+   "japan": "yes",
+   "japan_note": "世界中から応募できます。18歳以上が対象です。",
+   "rights": "権利は本人に残ります。主催者は、審査と営利でない目的に使えます。",
+   "url": "https://amc.hkust.edu.hk/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
+   "link_label": "公式の募集案内（英語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "foco-anti-scam-2027",
+   "name": "台湾 反詐欺AI創作大会 AI音楽部門",
+   "original_name": "2027就「AI」護台灣！反詐騙 AI 公益創作大賽",
+   "host": "孵科未來 FOCO Future",
+   "country": "台湾",
+   "kind": [
+    "song"
+   ],
+   "deadline": "2027-02-22T00:59:00+09:00",
+   "deadline_note": "公式の書き方は「2月21日24:00（台湾時間）」です。",
+   "prize_short": "1位 10,000台湾ドル",
+   "prize": "1位10,000、2位8,000、3位6,000台湾ドル。佳作2,000台湾ドルが10人です。",
+   "submit": [
+    "詐欺を防ぐことをテーマにした曲",
+    "動画にしたもの・音源・楽譜・歌詞",
+    "作り方の説明と、作業中の画像3枚"
+   ],
+   "works": "new",
+   "ai_basis": "AI音楽部門があります。作品にAIツールのロゴや透かしは入れられません。",
+   "fee": "unstated",
+   "public": "required",
+   "public_note": "主催者が、公式のYouTubeに作品を公開します。",
+   "paid_plan": "unstated",
+   "japan": "yes",
+   "japan_note": "年齢も国籍も問いません。歌詞は日本語でも出せます。",
+   "rights": "受賞すると、作品の使用を認める同意書に署名します。主催者は、営利でない活動に使えます。",
+   "url": "https://www.focofuture.com/2027aiprotectstaiwan-globalanti-scam-aicreativecompetitionforpublicwelfare",
+   "link_label": "公式の募集要項（中国語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "jindo-sea-parting-2027",
+   "name": "珍島 神秘の海割れ祭り AI創作ソング動画公募",
+   "original_name": "제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
+   "host": "珍島郡",
+   "country": "韓国",
+   "kind": [
+    "video"
+   ],
+   "deadline": "2027-02-28T23:59:00+09:00",
+   "time_stated": false,
+   "prize_short": "1位 150万ウォン",
+   "prize": "1位150万、2位100万、3位50万ウォン。人気賞20万ウォンが10人です。",
+   "submit": [
+    "珍島の祭りをテーマにした3分前後の動画",
+    "自分で書いた歌詞",
+    "YouTubeのリンクとチャンネル名"
+   ],
+   "works": "new",
+   "works_note": "1人（1チーム）1作品です。",
+   "ai_basis": "歌詞は自分で書き、作曲・歌・映像などにAIを使います。",
+   "fee": "unstated",
+   "public": "required",
+   "public_note": "自分のYouTubeに、決められたハッシュタグをつけて出します。",
+   "paid_plan": "unstated",
+   "japan": "yes",
+   "japan_note": "韓国の国内からも国外からも応募できます。",
+   "rights": "記載なし。受賞作は、祭りと観光の宣伝に使われる予定です。",
+   "url": "https://www.jindo.go.kr/home/board/B0016.cs?m=22&act=read&articleId=200277",
+   "link_label": "珍島郡の公式案内（韓国語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  },
+  {
+   "id": "fairovision-2027",
+   "name": "FairoVision 2027",
+   "host": "FairoVision",
+   "country": "オランダ",
+   "kind": [
+    "song"
+   ],
+   "deadline": "2027-02-28T23:59:00+09:00",
+   "time_stated": false,
+   "prize_short": "現金なし（紹介と称号）",
+   "prize": "現金の賞はありません。優勝すると、サイトやSNSでの紹介と「FairoVision Winner 2027」の称号がもらえます。上位3人には協賛会社の賞もあります。",
+   "submit": [
+    "Suno、Mureka、ElevenLabs Musicで作った曲の公開リンク",
+    "サイトの会員登録"
+   ],
+   "works": "existing",
+   "works_note": "1アーティスト1曲です。カバー曲は出せません。",
+   "ai_basis": "AIで作った曲のためのコンテストです。",
+   "fee": "free",
+   "public": "required",
+   "public_note": "曲の公開リンクが必要です。審査のあと、サイトでも公開されます。",
+   "paid_plan": "unstated",
+   "japan": "yes",
+   "japan_note": "どの国からも応募できます。",
+   "rights": "権利は本人に残ります。応募はあとから取り下げられます。",
+   "url": "https://fairovision.com/ai-music-contest",
+   "link_label": "公式の応募案内（英語）",
+   "checked": "2027-01-01",
+   "link_type": "official"
+  }
+ ]
+}

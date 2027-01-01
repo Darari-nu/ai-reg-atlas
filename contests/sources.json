@@ -1,0 +1,30 @@
+{
+ "_": "コンテストを探す場所。足す・外すときは、ここだけ直す。ここのページの文はAIに送らない（住所と締切を手がかりに使うだけ）",
+ "lists": [
+  {"name": "AI Contest Board（韓国）", "type": "board", "url": "https://raw.githubusercontent.com/junyeo217/ai-contest-board/main/data/contests.json"},
+  {"name": "AI Contest Board（海外）", "type": "board", "url": "https://raw.githubusercontent.com/junyeo217/ai-contest-board/main/data/overseas-contests.json"},
+  {"name": "theailiveshow", "type": "links", "url": "https://theailiveshow.com/events"},
+  {"name": "vidfare", "type": "links", "url": "https://vidfare.com/ai-video-contests"},
+  {"name": "kajimelo", "type": "links", "url": "https://kajimelo.com/ai-film-festivals"},
+  {"name": "aifilmcontests（無料）", "type": "items", "url": "https://aifilmcontests.com/contests/free", "item": "^https://aifilmcontests\\.com/contests?/(?!free|paid)[^/?#]+$"},
+  {"name": "aifilmcontests（MV）", "type": "items", "url": "https://aifilmcontests.com/categories/music-video", "item": "^https://aifilmcontests\\.com/contests?/(?!free|paid)[^/?#]+$"},
+  {"name": "jackrighteous（AI音楽の暦）", "type": "links", "url": "https://jackrighteous.com/pages/ai-music-awards-competitions-calendar"},
+  {"name": "aimusic.events", "type": "items", "url": "https://aimusic.events/opportunities", "item": "^https://aimusic\\.events/opportunities/[^/?#]+$"},
+  {"name": "bhuntr（AI）", "type": "items", "url": "https://bhuntr.com/tw/category/AI%20%E7%94%9F%E6%88%90", "item": "^https://bhuntr\\.com/tw/competitions/[^/?#]+$"},
+  {"name": "bhuntr（作詞作曲）", "type": "items", "url": "https://bhuntr.com/tw/category/%E8%A9%9E%E6%9B%B2%E5%89%B5%E4%BD%9C", "item": "^https://bhuntr\\.com/tw/competitions/[^/?#]+$"},
+  {"name": "koubo（作詞・作曲）", "type": "items", "url": "https://koubo.jp/category/music/all", "item": "^https://koubo\\.jp/contest/\\d+$"},
+  {"name": "run-digital", "type": "rss", "url": "https://newsletter.run-digital.com/opencalls/feed"}
+ ],
+ "search": {"_": "Claude のネット検索。1つの言葉につき max 回まで（1回0.01ドル）。{year} は今年、{month} と {m} は来月", "max": 3, "langs": [
+  {"name": "英語", "lang": "English", "country": "US", "query": "AI music contest {year} free entry official rules submissions open deadline {month} {year}"},
+  {"name": "日本語", "lang": "Japanese", "country": "JP", "query": "生成AI 音楽 楽曲 MV コンテスト {year}年{m}月 締切 応募 参加無料"},
+  {"name": "韓国語", "lang": "Korean", "country": "KR", "query": "AI 음악 공모전 {year} 참가 접수 {m}월 마감 생성형 AI 작곡 뮤직비디오"},
+  {"name": "中国語・台湾", "lang": "Traditional Chinese", "country": "TW", "query": "AI 音樂 創作 競賽 {year} 徵件 報名 截止 {m}月 免報名費"},
+  {"name": "中国語・大陸", "lang": "Simplified Chinese", "query": "AI音乐 创作大赛 {year} 征集 报名 免费 截止 {m}月"},
+  {"name": "ドイツ語", "lang": "German", "country": "DE", "query": "KI Musik Contest {year} Bewerbung KI-Song Regelwerk Teilnahme"},
+  {"name": "フランス語", "lang": "French", "country": "FR", "query": "concours musique intelligence artificielle {year} appel à candidatures gratuit chanson IA"},
+  {"name": "スペイン語・ポルトガル語", "lang": "Spanish, then Portuguese", "country": "ES", "query": "concurso canciones inteligencia artificial {year} bases participación gratuita música IA"}
+ ]},
+ "notOfficial": ["junyeo217.github.io", "githubusercontent.com", "theailiveshow.com", "vidfare.com", "kajimelo.com", "aifilmcontests.com", "aimusic.events", "bhuntr.com", "koubo.jp", "run-digital.com", "jackrighteous.com", "wevity.com", "thinkyou.co.kr", "all-con.co.kr", "linkareer.com", "prtimes.jp", "prtimes.com", "bit.ly", "t.co", "tinyurl.com", "goo.gl", "lnkd.in", "forms.gle", "google.com", "notion.site", "claude.ai", "youtube.com", "youtu.be", "instagram.com", "facebook.com", "x.com", "twitter.com", "tiktok.com", "threads.net", "linkedin.com", "discord.gg", "discord.com", "line.me", "naver.com", "kakao.com", "typeform.com", "github.com", "apple.com", "spotify.com", "wikipedia.org", "reddit.com", "forbes.com", "forbesjapan.com", "musicbusinessworldwide.com", "mubert.com", "amazon.com", "soundcloud.com", "medium.com"],
+ "cannotRead": {"filmfreeway.com": "応募サイト。プログラムでは読めず、ほとんど有料", "festhome.com": "応募サイト。参加費はスクリプトの中にあり、ほとんど有料", "filmmakers.festhome.com": "同上"}
+}

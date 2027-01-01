@@ -1,0 +1,63 @@
+name: contests-weekly
+# darari-nu.com/ai-music-contests/ の週1の自動更新（くわしくは contests/README.md）。公開は cf-deploy.yml が引きつぐ
+# 止めるときは contests/config.json の auto を false に
+on:
+  schedule:
+    # 土曜 0:37 JST（金曜 15:37 UTC）。GitHub の都合で3〜12時間おくれるので、土曜の朝に間に合うよう早めに置く。金曜 15:00 UTC より前にすると前の週の分になるので注意
+    - cron: "37 15 * * 5"
+    - cron: "37 8 * * 6" # 土曜 17:37 JST。朝の分が動かなかったとき、Claude が混んで途中で終わったときだけの予備
+    - cron: "23 2 * * 0" # 日曜 11:23 JST。もう1つの予備。お金の上限は、土曜からの1週間を合わせて数える
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contests-weekly
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22 # Chrome とのやりとりに WebSocket を使う
+          cache: npm
+      - run: npm ci
+
+      # ここで落ちたら、何も残さず、何も公開しない（ページは前の週のまま）
+      - name: 探して、読んで、確かめて、一覧を直す
+        timeout-minutes: 58
+        run: node contests/scripts/weekly.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CONTESTS_NOTIFY: /tmp/pipeline_notifications.json
+      - name: 残す（落ちたときは、使ったお金の記録だけ）
+        if: always()
+        run: |
+          git config user.name "contests-bot"
+          git config user.email "bot@users.noreply.github.com"
+          if [ "${{ job.status }}" = success ]; then git add contests/data contests/public/contests.json; elif [ -f contests/data/state/spend.json ]; then git add contests/data/state/spend.json; fi
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(contests): $(TZ=Asia/Tokyo date +%F) の週の更新"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase origin main
+            sleep 5
+          done
+          exit 1
+
+      - name: 止まったときの知らせを用意する
+        if: failure()
+        run: |
+          echo '[{"type":"explainer","label":"AI音楽コンテスト：今週の自動更新が途中で止まりました。ページは前の週のままです","links":[{"title":"いまのページ","url":"https://darari-nu.com/ai-music-contests/"},{"title":"止まった所","url":"'"$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"'"}]}]' > /tmp/pipeline_notifications.json
+      - name: Discord に知らせる
+        if: always()
+        run: node scripts/notify-discord.mjs
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "url": "https://www.bloomberg.com/jp/news/articles/2027-01-01/TQYDX6KJH6V500",
+    "title": "中国、初の包括的AI法案を公表－外国の規制への対抗措置可能に",
+    "snippet": "中国は12月31日、AIを規制する初の包括的な法案を公表した。AIを人間の管理下に置く方針を明示するとともに、中国の利益を損なう外国の「差別的な」規制に対し、対抗措置を可能にする内容だ。",
+    "country_hint": "cn",
+    "source_type": "rss",
+    "source_group": "news_queries",
+    "countries": [
+      "cn"
+    ],
+    "priority": "high",
+    "canonical_event": "China publishes comprehensive AI bill with countermeasure provisions",
+    "queued_at": "2027-01-02",
+    "attempts": 1
+  }
+]

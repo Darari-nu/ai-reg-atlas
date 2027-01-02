@@ -5786,5 +5786,89 @@
   "https://www.ey.gov.tw/Page/9277F759E41CCD91//58a12669-14a5-4ff4-afac-9edda9b431d8": {
     "verdict": "blocked-or-js-only-page",
     "date": "2027-01-01"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/thailand-plans-online-marketplace-with-5-commission-to-rival-shopee-lazada-and-tiktok-shop-5161879.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/27-year-old-canadian-builds-1-4b-robotics-startup-after-10-failed-ventures-5162327.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/singapore-s-thomson-medical-reports-unauthorized-access-to-it-systems-5162160.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://e.vnexpress.net/news/tech/challenge-hub/which-southeast-asian-country-has-the-biggest-electric-car-market-5161952.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/23-year-old-harvard-dropout-and-cognition-co-founder-walden-yan-sees-fortune-hit-5-6b-in-2026-5161162.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://e.vnexpress.net/news/tech/tech-news/singapore-banks-will-compensate-customers-for-losses-from-cybersecurity-breaches-5161934.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://e.vnexpress.net/news/tech/personalities/tech-billionaire-mark-zuckerberg-shares-photos-of-newborn-son-5162553.html": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://www.estadao.com.br/einvestidor/fabricio-tota/se-a-inteligencia-artificial-sabia-a-empresa-sabia/": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "http://www.trai.gov.in/consumer/events/consumer-awareness-program-pudukkottai-tamil-nadu-consumer-research-education": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://mst.gov.vn/bo-khcn-quyet-tam-tao-dot-pha-trong-cai-cach-thu-tuc-hanh-chinh-dua-tren-du-lieu-19726123111341799.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://mst.gov.vn/thong-bao-ve-viec-tuyen-chon-de-xuat-tham-gia-cac-hoat-dong-cua-mang-luoi-chuyen-gia-tri-tue-nhan-tao-ai-viet-nam-toan-cau-dot-1-nam-2027-197270101111047995.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://mst.gov.vn/mang-luoi-chuyen-gia-ai-viet-nam-toan-cau-mo-dang-ky-tham-gia-cac-hoat-dong-nam-2027-197270101110325311.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://mst.gov.vn/tai-lieu-gioi-thieu-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-so-huu-tri-tue-va-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-do-luong-19726123123361532.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://mst.gov.vn/bo-khoa-hoc-va-cong-nghe-tra-loi-kien-nghi-cua-cu-tri-tinh-ca-mau-gui-toi-truoc-ky-hop-thu-2-quoc-hoi-khoa-xvi-197261231232244851.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://mst.gov.vn/bo-khoa-hoc-va-cong-nghe-tra-loi-kien-nghi-cua-cu-tri-tinh-lang-son-gui-toi-truoc-ky-hop-thu-2-quoc-hoi-khoa-xvi-197261231231913224.htm": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://www.sanews.gov.za/south-africa/president-ramaphosa-saddened-passing-queen-ntokozo-kamayisela": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://www.sanews.gov.za/south-africa/saps-shines-spotlight-officer-committed-protecting-women-and-children": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://www.sanews.gov.za/south-africa/which-baby-names-will-be-most-popular-2027": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "https://www.sanews.gov.za/south-africa/dont-let-festive-splurges-cancel-your-insurance-cover": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "http://en.kremlin.ru/acts/news/81790": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
+  },
+  "http://en.kremlin.ru/acts/news/81792": {
+    "verdict": "triage-irrelevant",
+    "date": "2027-01-02"
   }
 }

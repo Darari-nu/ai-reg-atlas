@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "contests": [
   {
    "id": "chroma-awards-s2",
@@ -32,7 +32,7 @@
    "rights": "作品の権利は本人に残ります。主催者は、宣伝などに期限なく使えます。",
    "url": "https://chromaawards.com/terms",
    "link_label": "公式の規約（英語）",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   },
   {
@@ -63,7 +63,7 @@
    "rights": "受賞すると、主催側の宣伝に無料で使われることに同意します。",
    "url": "https://con.okko.kr/campaign.php?code=flower",
    "link_label": "応募ページ（韓国語）",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   },
   {
@@ -95,7 +95,7 @@
    "url": "https://www.gbnews.kr/news/articleView.html?idxno=89064",
    "link_type": "news",
    "link_label": "募集を伝える新聞記事（韓国語）",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   {
    "id": "soundboost-video-awards-2026",
@@ -123,7 +123,7 @@
    "rights": "記載なし",
    "url": "https://mastering.soundboost.ai/awards/2026",
    "link_label": "公式の応募案内（英語）",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   },
   {
@@ -154,7 +154,7 @@
    "rights": "権利は本人に残ります。AIの学習には使わないと書かれています。",
    "url": "https://flick.art/festival/rules",
    "link_label": "公式の規約（英語）",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   },
   {
@@ -215,7 +215,7 @@
    "rights": "原曲の権利は本人に残ります。受賞しなくても、曲と歌詞が主催者の動画やSNSに使われることがあります。",
    "url": "https://aicontest.pages.dev/",
    "link_label": "公式の応募ページ（韓国語）",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   },
   {
@@ -247,7 +247,7 @@
    "rights": "権利は本人に残ります。主催者は、大会と告知に使えます。",
    "url": "https://kiraliga.de/regeln/",
    "link_label": "公式の規約（ドイツ語）",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   },
   {
@@ -278,7 +278,7 @@
    "rights": "公式の質問集に、権利がだれのものになるかは書かれていません。応募のときに著作権の同意書を出すので、内容を必ず読んでください。",
    "url": "https://nexmuse.kr/community/faq",
    "link_label": "公式のよくある質問（英語・韓国語）",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   },
   {
@@ -310,7 +310,7 @@
    "rights": "著作権は本人に残ります。主催者は、宣伝や上映に無料で期限なく使えます。",
    "url": "https://bloom-aicontest.com/guidelines",
    "link_label": "公式の募集要項",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   },
   {
@@ -341,7 +341,7 @@
    "rights": "権利は本人に残ります。主催者は、審査と営利でない目的に使えます。",
    "url": "https://amc.hkust.edu.hk/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
    "link_label": "公式の募集案内（英語）",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   },
   {
@@ -373,7 +373,7 @@
    "rights": "受賞すると、作品の使用を認める同意書に署名します。主催者は、営利でない活動に使えます。",
    "url": "https://www.focofuture.com/2027aiprotectstaiwan-globalanti-scam-aicreativecompetitionforpublicwelfare",
    "link_label": "公式の募集要項（中国語）",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   },
   {
@@ -406,38 +406,7 @@
    "rights": "記載なし。受賞作は、祭りと観光の宣伝に使われる予定です。",
    "url": "https://www.jindo.go.kr/home/board/B0016.cs?m=22&act=read&articleId=200277",
    "link_label": "珍島郡の公式案内（韓国語）",
-   "checked": "2027-01-01",
-   "link_type": "official"
-  },
-  {
-   "id": "fairovision-2027",
-   "name": "FairoVision 2027",
-   "host": "FairoVision",
-   "country": "オランダ",
-   "kind": [
-    "song"
-   ],
-   "deadline": "2027-02-28T23:59:00+09:00",
-   "time_stated": false,
-   "prize_short": "現金なし（紹介と称号）",
-   "prize": "現金の賞はありません。優勝すると、サイトやSNSでの紹介と「FairoVision Winner 2027」の称号がもらえます。上位3人には協賛会社の賞もあります。",
-   "submit": [
-    "Suno、Mureka、ElevenLabs Musicで作った曲の公開リンク",
-    "サイトの会員登録"
-   ],
-   "works": "existing",
-   "works_note": "1アーティスト1曲です。カバー曲は出せません。",
-   "ai_basis": "AIで作った曲のためのコンテストです。",
-   "fee": "free",
-   "public": "required",
-   "public_note": "曲の公開リンクが必要です。審査のあと、サイトでも公開されます。",
-   "paid_plan": "unstated",
-   "japan": "yes",
-   "japan_note": "どの国からも応募できます。",
-   "rights": "権利は本人に残ります。応募はあとから取り下げられます。",
-   "url": "https://fairovision.com/ai-music-contest",
-   "link_label": "公式の応募案内（英語）",
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "link_type": "official"
   }
  ]

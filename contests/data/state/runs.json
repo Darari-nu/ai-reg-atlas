@@ -1,0 +1,48 @@
+[
+ {
+  "on": "2027-01-02",
+  "open": 13,
+  "found": 608,
+  "fresh": 489,
+  "reads": 15,
+  "calls": 39,
+  "usd": 0.859128,
+  "searches": 18,
+  "models": {
+   "claude-sonnet-5-5": 0.647205,
+   "claude-haiku-5-5": 0.211923
+  },
+  "searched": true,
+  "busy": false,
+  "added": [],
+  "changed": [],
+  "removed": [
+   "fairovision-2027"
+  ],
+  "unread": 1,
+  "waiting": 185,
+  "sources": [
+   "AI Contest Board（韓国）:40",
+   "AI Contest Board（海外）:141",
+   "theailiveshow:709",
+   "vidfare:120",
+   "kajimelo:69",
+   "aifilmcontests（無料）:31",
+   "aifilmcontests（MV）:14",
+   "jackrighteous（AI音楽の暦）:8",
+   "aimusic.events:0",
+   "bhuntr（AI）:0",
+   "bhuntr（作詞作曲）:0",
+   "koubo（作詞・作曲）:0",
+   "run-digital:0",
+   "ネット検索（英語）:9",
+   "ネット検索（日本語）:3",
+   "ネット検索（韓国語）:3",
+   "ネット検索（中国語・台湾）:13",
+   "ネット検索（中国語・大陸）:7",
+   "ネット検索（ドイツ語）:1",
+   "ネット検索（フランス語）:3",
+   "ネット検索（スペイン語・ポルトガル語）:1"
+  ]
+ }
+]

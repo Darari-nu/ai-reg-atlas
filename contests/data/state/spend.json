@@ -1,0 +1,12 @@
+[
+ {
+  "week": "2027-01-02",
+  "usd": 0.859128,
+  "calls": 39,
+  "searches": 18,
+  "models": {
+   "claude-sonnet-5-5": 0.647205,
+   "claude-haiku-5-5": 0.211923
+  }
+ }
+]

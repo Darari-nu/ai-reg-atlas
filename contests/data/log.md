@@ -1,0 +1,102 @@
+## 2027-01-02
+- 募集中と募集前：13件。見直して変わりなし：12件。AIを呼んだ回数：39回（途中まで：1週間の上限（1ドル）に近づいた）
+- 使ったお金：今回 0.86ドル、今週の合計 0.86ドル（上限 1.00ドル）。うちネット検索 18回で 0.18ドル。モデル：claude-sonnet-5-5 0.65ドル、claude-haiku-5-5 0.21ドル
+- 外した：fairovision-2027（曲を、決められたツールで作らないといけない（Supported platforms: Suno, Mureka and ElevenLabs Music. Entrants submit the publ））
+- 確かめられなかった（一覧はそのまま）：youcam-muse-mv-jp（応募できるコンテストのページではない / AIで作った作品を出せると書いていない / 締切が書いていない / 曲もMVも出せない）
+- 次に持ちこし：185件
+  - https://www.aitop100.cn/infomation/details/35140.html
+  - https://xiangkuoai.com/activity/2/
+  - https://www.runninghub.cn/mv/site/
+  - https://trendatai.com/en/nexmuse-ai-music-video-contest-2027-en/
+  - https://www.spettacolo.eu/primo-maggio-2027-iscrizioni-1mnext-concertone/
+  - https://www.sankyungilbo.com/news/articleView.html?idxno=543598
+  - https://www.synthalia.net/
+  - https://indianpixels.com/ai-film-festival
+  - https://worldaifilmfestival.com/napoli/
+  - https://worldaifilmfestival.com/cannes-2027
+  - https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05
+  - https://mvland.cn/activity/3
+  - https://yu-shirota.jp/
+  - https://www.upf.edu/en/web/rainfilmfest
+  - https://worldaifilmfestival.jp/
+  - https://www.showrunnerstudio.com/gossip-goblin
+  - https://ingvrew-cyber.github.io/jeju-ai-cinema-awards/
+  - https://quebec.aicinemafestival.com/
+  - https://worldaifilmfest.com/
+  - https://www.bisff.org/eng/page/?pid=recruitment01
+- のせなかったもの（音楽の手がかりがあるもの）：36件
+  - 제2회 대전국제AI영화제(DIAIF) 출품 공모 https://filmfreeway.com/DaejeonAI
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - World AI Music Festival (2027년 1월 월간 회차) https://filmfreeway.com/WorldAIMusicFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Napoli AI Film Festival https://filmfreeway.com/NapoliAIFilmFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Hollywood AI Short Film Awards 2027 (HASFA) https://filmfreeway.com/HollywoodAIShortFilmAwards
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Chicago AI Film Festival hosted by Playground Pastime https://filmfreeway.com/PlaygroundPastime_Chicago
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Golden State AI Film Festival https://filmfreeway.com/GoldenStateAIFilmFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Bali International AI Film Festival https://filmfreeway.com/BaliAiFilmFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - WAIFF London 2027 https://filmfreeway.com/WAIFFLondon
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Genflick AI Film Festival https://filmfreeway.com/GenflickAIFilmFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - AI Global Film Festival | LifeArt 2027 https://filmfreeway.com/AIGlobalFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - 1st annual Twin Rivers AI Film Fest https://filmfreeway.com/trmf
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Czech International AI Film Festival (CIAIFF) https://filmfreeway.com/CIAIFF
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - AI Film Awards 2027 (French Riviera: Cannes) https://filmfreeway.com/Aifilmawards2027
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Global AI Music Video Awards 2027 (GAIMVA) https://filmmakers.festhome.com/en/festival/global-ai-music-video-awards
+    - 応募サイト。参加費はスクリプトの中にあり、ほとんど有料
+  - Meta Morph AI Film Award https://filmfreeway.com/metamorph-award
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Toronto AI Shorts Film Festival https://filmfreeway.com/TorontoAIShortsFilmFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Neu Wave AI Film Festival https://filmfreeway.com/aineuwavefilmfestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Recife Music & Video 2027 – AI Music Video of the Year https://filmfreeway.com/recifemusicvideo
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - AI Independent Montreal Festival https://filmfreeway.com/AIIndependentMontrealFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Artificial Intelligence Film Festival https://filmfreeway.com/ArtificialIntelligence-1
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - CSFCCA International AI Film Festival – Winter 2026 https://filmfreeway.com/CSFCCAAIFilmFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Veritas AI Film Festival https://filmfreeway.com/VeritasAIFF
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - AI Global Film Festival (LifeArt), 12th edition https://filmmakers.festhome.com/en/festival/ai-global-film-festival-lifeart
+    - 応募サイト。参加費はスクリプトの中にあり、ほとんど有料
+  - Melbourne AI Film Festival: April 2027 https://filmfreeway.com/MelbourneAIFilmFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - But-Parasti International (AI) Film Festival 2027 https://filmfreeway.com/ButParastiInternationalFilmFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Horizons IA 2027 https://filmmakers.festhome.com/festival/10218
+    - 応募サイト。参加費はスクリプトの中にあり、ほとんど有料
+  - Seoul International AI Film Festival (SIAFF) 2027, 6th edition https://filmfreeway.com/SEOULINTERNATIONALAIFILMFESTIVAL
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Detroit AI Film Festival 2027 (1st edition) https://filmfreeway.com/DetroitAIFilmFestival
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Official page and rules https://filmfreeway.com/CinePrague
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - [ Visit & Submit ] https://filmmakers.festhome.com/festival/horizons-ia
+    - 応募サイト。参加費はスクリプトの中にあり、ほとんど有料
+  - [ View Past Call ] https://filmfreeway.com/AIFilmFestivalJapan2026
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - HKUST AI Music Festival - FilmFreeway https://filmfreeway.com/HKUST-AI-Music
+    - 応募サイト。プログラムでは読めず、ほとんど有料
+  - Free AI Music Contest 2027: Enter from Any Country https://fairovision.com/ai-music-contest
+    - ページと合わない文：確認したページに記載がありません。 → ページには参加条件、料金、AIの利用、締め切りなどがはっきり書かれています。
+  - 1st Huayun Intelligent Music Festival & 1st North American Chinese AI Music Contest 2026–2027 https://chinesemusic.ai/en/
+    - host は1〜40文字
+  - AI乐之城首届AI音乐创作大会 https://news.sina.com.cn/sx/2026-12-21/detail-inkewkky3095108.shtml
+    - ページと合わない文：音楽映像は、オリジナルか許諾を得た音楽で作る必要があります。 → ページには、オリジナルか許諾を得た音楽で作った完成した音楽映像を募集すると書いてあります。これは合っています。
+  - SOMO·SUNO – Somos Uno Festival Internacional de Música creada con IA https://somosunofestival.com/
+    - 下見：参加費がかかる（El pago se realiza en un único cobro al cerrar la inscripción: 9 € por tema, has）
+- ほかに、音楽の手がかりがないもの：69件
+- 探した場所：AI Contest Board（韓国） 40件、AI Contest Board（海外） 141件、theailiveshow 709件、vidfare 120件、kajimelo 69件、aifilmcontests（無料） 31件、aifilmcontests（MV） 14件、jackrighteous（AI音楽の暦） 8件、aimusic.events ×（1件も見つからない（ページの形が変わったかもしれない））、bhuntr（AI） ×（1件も見つからない（ページの形が変わったかもしれない））、bhuntr（作詞作曲） ×（1件も見つからない（ページの形が変わったかもしれない））、koubo（作詞・作曲） ×（1件も見つからない（ページの形が変わったかもしれない））、run-digital ×（1件も見つからない（ページの形が変わったかもしれない））、ネット検索（英語） 9件、ネット検索（日本語） 3件、ネット検索（韓国語） 3件、ネット検索（中国語・台湾） 13件、ネット検索（中国語・大陸） 7件、ネット検索（ドイツ語） 1件、ネット検索（フランス語） 3件、ネット検索（スペイン語・ポルトガル語） 1件
+

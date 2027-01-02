@@ -41,8 +41,8 @@
    "https://flick.art/festival/rules"
   ],
   "quotes": {
-   "deadline": "Submission deadline | January 15, 2027, 11:59 PM PT",
-   "ai": "The Flick AI Film Festival (the \"Festival\") is a free, global online festival for filmmakers using AI to bring their visions to life.",
+   "deadline": "Submission deadline January 15, 2027, 11:59 PM PT",
+   "ai": "Films made with outside tools (e.g. DaVinci Resolve, Premiere Pro, other AI tools) remain fully eligible",
    "fee": "Free to submit. Free to attend the virtual premiere."
   },
   "read": "2027-01-02",
@@ -77,11 +77,13 @@
   "url": "https://nexmuse.kr/community/faq",
   "pages": [
    "https://nexmuse.kr/community/faq",
-   "https://nexmuse.kr/awards"
+   "https://nexmuse.kr/awards",
+   "https://nexmuse.kr/apply",
+   "https://nexmuse.kr/community/qna"
   ],
   "quotes": {
-   "deadline": "Submissions run from September 21, 2026 to January 31, 2027, 24:00 KST (UTC+9).",
-   "ai": "As a rule, both the video and the music must be produced 100% with generative AI."
+   "deadline": "2026년 9월 21일부터 2027년 1월 31일 24:00(한국시간)까지 접수합니다.",
+   "ai": "네, 영상과 음원은 100% 생성형 AI로 제작하는 것을 원칙으로 합니다. 다양한 생성형 AI 도구를 사용할 수 있습니다."
   },
   "read": "2027-01-02",
   "body_moved": 0
@@ -93,11 +95,11 @@
    "https://bloom-aicontest.com/terms"
   ],
   "quotes": {
-   "deadline": "Friday, December 4, 2026, 10:00 – Monday, February 8, 2027, 23:59 (JST)",
-   "ai": "Only works that use generative AI tools (video, image, voice, music or script generation, etc.) as a major element of production are eligible."
+   "deadline": "2026年12月4日（金）10:00 〜 2027年2月8日（月）23:59",
+   "ai": "生成AIツール（映像生成・画像生成・音声生成・音楽生成・脚本生成など）を制作の主要な要素として使用した作品に限ります。"
   },
   "read": "2027-01-02",
-  "body_moved": 1
+  "body_moved": 16
  },
  "hkust-pulsant-2027": {
   "url": "https://amc.hkust.edu.hk/events/call-submissions-1st-hkust-ai-music-festival-pulsant",
@@ -124,20 +126,6 @@
   "read": "2027-01-02",
   "body_moved": 0
  },
- "fairovision-2027": {
-  "url": "https://fairovision.com/ai-music-contest",
-  "pages": [
-   "https://fairovision.com/ai-music-contest",
-   "https://fairovision.com/rules"
-  ],
-  "quotes": {
-   "deadline": "Submissions close\n28 February 2027",
-   "ai": "Choose an original AI-made track you created on Suno, Mureka or ElevenLabs Music.",
-   "fee": "Artists from any country can enter FairoVision for free."
-  },
-  "read": "2027-01-02",
-  "body_moved": 0
- },
  "chroma-awards-s2": {
   "url": "https://chromaawards.com/terms",
   "pages": [
@@ -151,5 +139,17 @@
   },
   "read": "2027-01-02",
   "body_moved": 99
+ },
+ "jindo-sea-parting-2027": {
+  "url": "https://www.jindo.go.kr/home/board/B0016.cs?m=22&act=read&articleId=200277",
+  "pages": [
+   "https://www.jindo.go.kr/home/board/B0016.cs?m=22&act=read&articleId=200277"
+  ],
+  "quotes": {
+   "deadline": "2027년 2월 28일까지 접수",
+   "ai": "인공지능(AI) 기술을 활용한 창작 음악 작품을 발굴하고 축제의 매력을 널리 알리기 위해 마련됐다."
+  },
+  "read": "2027-01-02",
+  "body_moved": 0
  }
 }

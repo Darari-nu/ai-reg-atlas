@@ -151,5 +151,19 @@
   },
   "read": "2027-01-02",
   "body_moved": 0
+ },
+ "fairovision-2027": {
+  "url": "https://fairovision.com/ai-music-contest",
+  "pages": [
+   "https://fairovision.com/ai-music-contest",
+   "https://fairovision.com/rules"
+  ],
+  "quotes": {
+   "deadline": "Submissions close\n28 February 2027",
+   "ai": "Choose an original AI-made track you created on Suno, Mureka or ElevenLabs Music.",
+   "fee": "Artists from any country can enter FairoVision for free."
+  },
+  "read": "2027-01-02",
+  "body_moved": 0
  }
 }

@@ -1,4 +1,5 @@
 ## 2027-01-02
+- 手直し（1月2日、公式ページを開いて確かめた）：FairoVision は Suno・Mureka・ElevenLabs からえらべるので、外したのはまちがい。もとにもどし、原因も直した
 - 募集中と募集前：13件。見直して変わりなし：12件。AIを呼んだ回数：39回（途中まで：1週間の上限（1ドル）に近づいた）
 - 使ったお金：今回 0.86ドル、今週の合計 0.86ドル（上限 1.00ドル）。うちネット検索 18回で 0.18ドル。モデル：claude-sonnet-5-5 0.65ドル、claude-haiku-5-5 0.21ドル
 - 外した：fairovision-2027（曲を、決められたツールで作らないといけない（Supported platforms: Suno, Mureka and ElevenLabs Music. Entrants submit the publ））

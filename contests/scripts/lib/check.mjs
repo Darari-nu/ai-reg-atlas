@@ -28,7 +28,10 @@ export function worthReading(g, today) {
 
 const q4 = (b, r, k, why) => (!r[k] ? [`${k} が空（${why}）`] : hasQuote(b, r[k]) ? [] : [`${k} がページの文と合わない`]);
 /** 曲そのものを、主催者の決めた1つのツールで作らないといけないか。自分のAI音楽を持っていけないので、のせない */
-const oneTool = (b, r) => (r.song_from === 'one_tool' && hasQuote(b, r.song_from_quote ?? '') ? `曲を、決められたツールで作らないといけない（${r.song_from_quote.replace(/\s+/g, ' ').slice(0, 80)}）` : null);
+const TOOLS = /suno|udio|mureka|eleven\s?labs|riffusion|stable audio|soundraw|aiva|minimax|lyria|musicfx|boomy|beatoven|loudly|sonauto|happyshrimp|ace-?step|天谱乐|海绵音乐|天工/gi;
+/** 元の文に、えらべるツールが2つ以上あるか（あれば「1つのツールだけ」ではない） */
+const manyTools = (q) => new Set((q.match(TOOLS) ?? []).map((x) => x.toLowerCase().replace(/\s/g, ''))).size > 1 || /\b(?:platforms|any of|one of the)\b|いずれか|どれか|중 (?:하나|택)|任选|任選/i.test(q);
+const oneTool = (b, r) => (r.song_from === 'one_tool' && hasQuote(b, r.song_from_quote ?? '') && !manyTools(r.song_from_quote) ? `曲を、決められたツールで作らないといけない（${r.song_from_quote.replace(/\s+/g, ' ').slice(0, 80)}）` : null);
 /** 下見の答えのうち、元の文がページにあって、はっきり対象外とわかるものだけ落とす */
 export function lookNo(r, g) {
   const b = g.body; const q = (k) => r[k] && hasQuote(b, r[k]);
@@ -58,6 +61,12 @@ export function checkCore(r, g, today) {
   return { stop, hold, when };
 }
 
+/** 主催者の名前が長いときは、はじめの何人かだけにして「ほか」をつける */
+export function shortHost(h) {
+  if (h.length <= 40) return h;
+  const p = h.split(/\s*[、，,;；／/]\s*|\s+[×xX&]\s+/).filter(Boolean); let s = p[0].slice(0, 36); for (const x of p.slice(1)) { if (`${s}、${x}`.length > 36) break; s = `${s}、${x}`; }
+  return `${s} ほか`;
+}
 const COUNTRY_OK = /^[ァ-ヶー一-龠]{2,12}$/;
 const bad = (s) => /https?:|www\.|@|[<>]|\d{2,4}-\d{3,4}-\d{4}|\p{Extended_Pictographic}/u.test(s);
 /** 全部の検査。通ったら check.py の形の1件を作る */
@@ -81,7 +90,7 @@ export function checkRead(r, g, { today, taken = new Set() }) {
   if (r.prize_short_ja.length > 24 || !r.prize_short_ja) hold.push('prize_short_ja は1〜22文字');
   if (!r.submit_ja.length || r.submit_ja.length > 8) hold.push('submit_ja は1〜5こ');
   for (const k of ['prize_ja', 'rights_ja', 'ai_basis_ja']) if (!r[k]) hold.push(`${k} が空`);
-  if ((r.host_ja || r.host).length > 40 || !r.host) hold.push('host は1〜40文字');
+  if (!r.host) hold.push('host が空');
   if (/[가-힣]/.test(r.host_ja ?? '')) hold.push('host_ja に韓国語が残っている');
   if (hold.length) return { stop, hold };
 
@@ -98,7 +107,7 @@ export function checkRead(r, g, { today, taken = new Set() }) {
   const cls = r.country_ja && COUNTRY_OK.test(r.country_ja) ? r.country_ja : '';
   const lang = /[가-힣]/.test(b.slice(0, 3000)) ? '（韓国語）' : /[ぁ-ん]/.test(b.slice(0, 3000)) ? '' : /[一-龠]{6}/.test(b.slice(0, 3000)) ? '（中国語）' : /\b(?:und|der|die|mit)\b/.test(b.slice(0, 3000)) ? '（ドイツ語）' : '（英語）';
   const caution = `${r.page_by === 'news' ? '主催者の公式ページではなく、記事をもとにしています。応募の前に公式の案内を確かめてください。' : ''}${r.caution_ja}`;
-  const c = { id: idFor(r, g.url, taken), name: r.name_ja, host: r.host_ja || r.host, country: cls, kind: ['song', 'video'].filter((k) => kind.includes(k)), ...(opens ? { opens } : {}), deadline: when.deadline, ...(when.time_stated === false ? { time_stated: false } : {}), ...(note.length ? { deadline_note: note.join('') } : {}),
+  const c = { id: idFor(r, g.url, taken), name: r.name_ja, host: shortHost(r.host_ja || r.host), country: cls, kind: ['song', 'video'].filter((k) => kind.includes(k)), ...(opens ? { opens } : {}), deadline: when.deadline, ...(when.time_stated === false ? { time_stated: false } : {}), ...(note.length ? { deadline_note: note.join('') } : {}),
     prize_short: r.prize_short_ja, prize: r.prize_ja, submit: r.submit_ja, works: r.works, ...(r.works_note_ja ? { works_note: r.works_note_ja } : {}), ai_basis: r.ai_basis_ja, fee: r.fee_status === 'free' ? 'free' : 'unstated', public: r.public, paid_plan: r.paid_plan, japan: r.japan_status === 'open' ? 'yes' : 'unstated', ...(r.japan_note_ja ? { japan_note: r.japan_note_ja } : {}), rights: r.rights_ja, url: g.url, link_type: r.page_by === 'news' ? 'news' : 'official', link_label: `${r.page_by === 'news' ? '募集を伝える記事' : '公式の応募案内'}${lang}`, checked: today, ...(caution ? { caution } : {}) };
   if (norm(r.name) !== norm(r.name_ja) && r.name.length <= 120 && hasQuote(b, r.name) && !bad(r.name)) c.original_name = r.name;
   return { stop, hold, entry: c, evidence: { url: g.url, pages: g.pages.map((p) => p.url), quotes: { deadline: r.deadline_quote, ai: r.ai_quote, ...(r.fee_quote && r.fee_status === 'free' ? { fee: r.fee_quote } : {}) }, read: today } };
@@ -111,12 +120,12 @@ export function agree(r, v) {
   if (v.ai_status !== 'allowed') why.push(`2人目の読み：AIは「${v.ai_status}」`);
   if (v.fee_status === 'paid') why.push(`2人目の読み：参加費は「${v.fee_status}」${v.fee_quote.slice(0, 60)}`);
   if (v.japan_status === 'excluded') why.push(`2人目の読み：日本は対象外 ${v.japan_quote.slice(0, 60)}`);
-  if (v.song_from === 'one_tool' && r.song_from !== 'own') why.push(`2人目の読み：曲を、決められたツールで作らないといけない ${(v.song_from_quote ?? '').slice(0, 60)}`);
+  if (v.song_from === 'one_tool' && r.song_from !== 'own' && !manyTools(v.song_from_quote ?? '')) why.push(`2人目の読み：曲を、決められたツールで作らないといけない ${(v.song_from_quote ?? '').slice(0, 60)}`);
   if (v.deadline_date !== r.deadline_date) why.push(`2人目の読み：締切は ${v.deadline_date || 'なし'}（1人目 ${r.deadline_date}）`);
   else if (v.deadline_time && r.deadline_time && v.deadline_time !== r.deadline_time) why.push(`2人目の読み：時刻は ${v.deadline_time}（1人目 ${r.deadline_time}）`);
   return why;
 }
-export const proseOf = (c) => [c.prize, c.works_note, c.ai_basis, c.rights, c.japan_note, c.caution, `出すもの：${c.submit.join('、')}`, `賞：${c.prize_short}`].filter(Boolean);
+export const proseOf = (c) => [`賞：${c.prize}`, c.works_note, c.ai_basis, /記載がありません/.test(c.rights) ? '' : `権利：${c.rights}`, c.japan_note, c.caution, `出すもの：${c.submit.join('、')}`, `賞：${c.prize_short}`].filter(Boolean);
 
 export function idFor(r, url, taken) {
   const y = (r.deadline_date || '').slice(0, 4);

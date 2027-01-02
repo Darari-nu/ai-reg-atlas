@@ -46,7 +46,7 @@ export async function run({ root = path.resolve(path.dirname(fileURLToPath(impor
         const v = await reader.check(g, proseOf(a.entry));
         no = agree(r, v);
         if (no.some((x) => /参加費は「paid」|日本は対象外|AIは「not_allowed」|曲もMVも/.test(x))) return { no, final: true };
-        const wrong = v.wrong.filter((w) => proseOf(a.entry).some((p) => p.includes(w.sentence) || similar(p, w.sentence) > 0.7)).map((w) => `ページと合わない文：${w.sentence.slice(0, 60)} → ${w.why.slice(0, 80)}`);
+        const wrong = v.wrong.filter((w) => w.verdict !== 'supported' && proseOf(a.entry).some((p) => p.includes(w.sentence) || similar(p, w.sentence) > 0.7)).map((w) => `ページと合わない文：${w.sentence.slice(0, 60)} → ${w.why.slice(0, 80)}`);
         if (!no.length && !wrong.length) return a;
         no = [...no, ...wrong];
       }
@@ -74,15 +74,20 @@ export async function run({ root = path.resolve(path.dirname(fileURLToPath(impor
           if (n.time_stated === false && n.deadline.slice(0, 10) === c.deadline.slice(0, 10) && diff[0] === 'deadline') diff.shift();
           // 締切をうしろへ動かすのは、前の締切の文がページから消えたときだけ（ページどうしで日付がちがう所で、のばしてしまわないため）
           if (diff[0] === 'deadline' && n.deadline > c.deadline && (!e || hasQuote(g.body, e.quotes.deadline))) { out.unread.push({ id: c.id, why: `もっと遅い締切（${n.deadline.slice(0, 16)}）の文があるが、前の締切が消えたと確かめられない` }); continue; }
-          const later = Date.parse(n.deadline) - Date.parse(c.deadline);
+          const gap = Date.parse(n.deadline) - Date.parse(c.deadline);
           ev[c.id] = { ...a.evidence, body_moved: moved(g.body) };
           if (!diff.length) { c.checked = today; out.same++; } else {
             for (const k of ['deadline', 'time_stated', 'deadline_note', 'fee', 'fee_note', 'japan', 'japan_note', 'opens']) { if (n[k] === undefined) { if (k !== 'fee' && k !== 'japan') delete c[k]; } else c[k] = n[k]; }
-            c.checked = today; allowChange.add(c.id); out.changed.push({ id: c.id, name: c.name, what: diff.map((k) => (k === 'deadline' ? `締切${later > 0 ? 'がのびた' : 'が早まった'}（${c.deadline.slice(0, 16)}）` : k)).join('、') });
+            c.checked = today; allowChange.add(c.id); out.changed.push({ id: c.id, name: c.name, what: diff.map((k) => (k === 'deadline' ? `締切${gap > 0 ? 'がのびた' : 'が早まった'}（${c.deadline.slice(0, 16)}）` : k)).join('、') });
           }
           continue;
         }
-        if (a.final && !/締切が(過ぎ|書いて)|コンテストのページではない|曲もMVも/.test(a.no[0])) { drop(c.id, a.no.join(' / ')); continue; }
+        if (a.final && !/締切が(過ぎ|書いて)|コンテストのページではない|曲もMVも/.test(a.no[0])) {
+          // のっているものを外すのは、もう一度べつに読んで、同じ答えになったときだけ
+          const v = await reader.check(g, []); const same = lookNo({ ...v, is_contest: true }, g);
+          if (same) { drop(c.id, a.no.join(' / ')); continue; }
+          a.no.push('2人目の読みは、対象外ではない');
+        }
         out.unread.push({ id: c.id, why: a.no.join(' / ') });
       } catch (x) { if (reader.st.stopped) out.waiting.push(c.url); else out.unread.push({ id: c.id, why: x.message }); }
     }
@@ -97,7 +102,7 @@ export async function run({ root = path.resolve(path.dirname(fileURLToPath(impor
     for (const l of w.leads) { const e = got.leads.find((x) => x.key === l.key); if (e) { e.from.push(...l.from); e.music = true; } else got.leads.push(l); }
   }
   const known = new Set(list.map((c) => key(c.url))); const hosts = new Map(open().filter((c) => c.link_type === 'official' && !SHARED.test(new URL(c.url).hostname)).map((c) => [new URL(c.url).hostname.replace(/^www\./, ''), c.id]));
-  for (const [k, s] of Object.entries(seen)) if (s.url && s.retry && ago(s.on, today) >= s.retry && !got.leads.some((l) => l.key === k)) got.leads.push({ url: s.url, key: k, title: s.title ?? '', from: ['前に見たページ'], deadline: null, music: true, paid: false });
+  for (const [k, s] of Object.entries(seen)) if (s.url && s.retry != null && ago(s.on, today) >= s.retry && !got.leads.some((l) => l.key === k)) got.leads.push({ url: s.url, key: k, title: s.title ?? '', from: ['前に見たページ'], deadline: null, music: true, paid: false });
   const leads = got.leads.filter((l) => {
     if (known.has(l.key) || hosts.has(new URL(l.url).hostname.replace(/^www\./, '')) || conf.never.includes(l.url)) return false;
     const s = seen[l.key]; if (s && ago(s.on, today) < (s.retry ?? 45)) return false;
@@ -109,27 +114,45 @@ export async function run({ root = path.resolve(path.dirname(fileURLToPath(impor
 
   // 3 読む → 確かめる → 足す
   /** 次に持ちこす。まとめサイトの分は来週また見つかるが、検索で見つけた分は覚えておかないと消える */
-  const later = (l) => { out.waiting.push(l.url); if (l.picked !== undefined) seen[l.key] = { on: today, why: '次に持ちこし', retry: 1, title: l.title.slice(0, 80), url: l.url }; };
-  let pages = 0; const until = Date.now() + (conf.maxMinutes ?? 35) * 60_000; const taken = new Set(list.map((c) => c.id));
-  for (const l of leads) {
-    if (pages >= conf.maxPages || Date.now() > until) { later(l); continue; }
-    if (out.reads >= conf.maxReads * 2 || reader.st.stopped || out.added.length >= conf.maxReads) { if (l.music) later(l); continue; }
-    let g; pages++;
-    try { g = await gather(net, l.url, { today, maxPages: l.music ? 5 : 3 }); } catch (x) { note(l, [`開けない：${x.message}`], /robots|404|410/.test(x.message) ? 60 : 6); continue; }
-    const no = worthReading(g, today); if (no) { note(l, [no], /中身が読めない/.test(no) ? 13 : 45); continue; }
-    if (twin({ name: l.title, host: '', deadline: `${l.deadline ?? '2000-01-01'}T23:59:00+09:00` }, open())) { note(l, ['もうのっているコンテストの、別の入口らしい'], 30); continue; }
+  const later = (l, why) => { out.waiting.push(l.url); (out.queue ??= {})[why] = (out.queue[why] ?? 0) + 1; seen[l.key] = { on: today, why: `次に持ちこし：${why}`, retry: 0, title: l.title.slice(0, 80), url: l.url }; };
+  const t0 = Date.now(); const mins = conf.maxMinutes ?? 45; const taken = new Set(list.map((c) => c.id)); const ready = []; let pages = 0;
+  // 3-1 ページを開いて、コードだけでふるい落とす（お金はかからない）。ちがうサイトは同時に開く
+  const queue = [...leads]; const open1 = async () => {
+    for (let l = queue.shift(); l; l = queue.shift()) {
+      if (pages >= conf.maxPages || Date.now() - t0 > mins * 0.55 * 60_000) { if (l.music) later(l, 'ページをまだ開いていない'); continue; }
+      pages++; let g;
+      try { g = await gather(net, l.url, { today, maxPages: l.music ? 5 : 3 }); } catch (x) { note(l, [`開けない：${x.message}`], /robots|404|410/.test(x.message) ? 60 : 6); continue; }
+      const no = worthReading(g, today); if (no) { note(l, [no], /中身が読めない/.test(no) ? 13 : 45); continue; }
+      if (twin({ name: l.title, host: '', deadline: `${l.deadline ?? '2000-01-01'}T23:59:00+09:00` }, open())) { note(l, ['もうのっているコンテストの、別の入口らしい'], 30); continue; }
+      ready.push({ l, g });
+    }
+  };
+  await Promise.all(Array.from({ length: conf.atOnce ?? 6 }, open1)); ready.sort((a, b) => leads.indexOf(a.l) - leads.indexOf(b.l)); out.opened = pages;
+  // 3-2 安いモデルの下見
+  const good = [];
+  for (const [i, x] of ready.entries()) {
+    if (reader.st.stopped || i >= (conf.maxLooks ?? 80)) { later(x.l, '下見をまだしていない'); continue; }
+    try { const r = await reader.look(x.g); const no = lookNo(r, x.g); if (no) note(x.l, [no], 45); else if (/^20\d\d-\d\d-\d\d$/.test(r.deadline_date) && r.deadline_date < today && hasQuote(x.g.body, r.deadline_quote)) note(x.l, [`下見：締切が過ぎている（${r.deadline_date}）`], 45); else if (twin({ name: r.name, host: '', deadline: `${r.deadline_date || '2000-01-01'}T23:59:00+09:00` }, open())) note(x.l, ['もうのっているコンテストの、別の入口らしい'], 30); else good.push({ ...x, r }); } catch (e) { if (reader.st.stopped) later(x.l, '下見をまだしていない'); else note(x.l, [e.message], 6); }
+  }
+  // 3-3 見こみのある順に、ていねいに読む。公式ページ → AIと無料がはっきり → 締切が近い
+  const rank = ({ r }) => (r.page_by === 'organizer' ? 4 : 0) + (r.ai_status === 'allowed' ? 2 : 0) + (r.fee_status === 'free' ? 1 : 0); const end = ({ r }) => r.deadline_date || '9';
+  good.sort((a, b) => rank(b) - rank(a) || end(a).localeCompare(end(b)));
+  const done = []; const sameOne = (a, b) => similar(a.r.name, b.r.name) > 0.55 && (!a.r.deadline_date || !b.r.deadline_date || Math.abs(Date.parse(a.r.deadline_date) - Date.parse(b.r.deadline_date)) <= 3 * DAY);
+  for (const x of good) {
+    const { l, g } = x; const twins = done.filter((d) => sameOne(d, x));
+    if (twins.some((d) => d.closed) || twins.length > 1) { note(l, [`同じコンテスト「${twins[0].r.name.slice(0, 40)}」の別のページ`], 30); continue; }
+    if (reader.st.stopped || out.reads >= conf.maxReads * 2) { later(l, '読む順番まち'); continue; }
     try {
-      const first = lookNo(await reader.look(g), g); if (first) { note(l, [first], 45); continue; }
-      const a = await judge(g, taken);
-      if (!a.entry) { note(l, a.no, a.final ? 60 : 27); continue; }
+      const a = await judge(g, taken); done.push(x);
+      if (!a.entry) { x.closed = Boolean(a.final); note(l, a.no, a.final ? 60 : 27); continue; }
       const c = a.entry; const t = twin(c, open()); const more = [];
-      if (t) { note(l, [`もうのっている「${t.name}」と同じらしい`], 30); continue; }
+      if (t) { x.closed = true; note(l, [`もうのっている「${t.name}」と同じらしい`], 30); continue; }
       if (c.fee === 'unstated' && l.paid) more.push('公式に参加費の記載がなく、まとめサイトには有料らしい言葉がある');
       if (l.deadline && Math.abs(Date.parse(`${l.deadline}T23:59:00+09:00`) - Date.parse(c.deadline)) > 4 * DAY) more.push(`締切が、まとめサイト（${l.deadline}）と大きくちがう（${c.deadline.slice(0, 10)}）`);
       if (Date.parse(c.deadline) < now + DAY) more.push('締切まで1日もない');
       if (more.length) { note(l, more, 20); continue; }
-      list.push(c); taken.add(c.id); known.add(l.key); ev[c.id] = { ...a.evidence, body_moved: moved(g.body) }; out.added.push(c); log.log(`[contests] のせた：${c.name}`);
-    } catch (x) { if (reader.st.stopped) later(l); else note(l, [x.message], 6); }
+      x.closed = true; list.push(c); taken.add(c.id); ev[c.id] = { ...a.evidence, body_moved: moved(g.body) }; out.added.push(c); log.log(`[contests] のせた：${c.name}`);
+    } catch (e) { if (reader.st.stopped) later(l, '読む順番まち'); else note(l, [e.message], 6); }
   }
 
   // 4 check.py に通す。新しい1件のせいで落ちるなら、その1件だけ外してもう一度
@@ -149,7 +172,7 @@ export async function run({ root = path.resolve(path.dirname(fileURLToPath(impor
   fs.mkdirSync(f('data/state'), { recursive: true });
   const save = (p, d) => fs.writeFileSync(f(p), `${JSON.stringify(d, null, 1)}\n`);
   fs.copyFileSync(r.tmp, f('public/contests.json')); save('data/evidence.json', ev); save('data/state/seen.json', seen); save('data/state/items.json', items);
-  save('data/state/runs.json', [...runs, { on: today, open: out.open, found: out.found, fresh: out.fresh, reads: out.reads, calls: out.calls, usd: wallet.run.usd, searches: wallet.run.searches, models: wallet.run.models, searched: Boolean(out.searched), busy: Boolean(reader.st.busy && out.waiting.length), added: out.added.map((c) => c.id), changed: out.changed.map((c) => c.id), removed: out.removed.map((c) => c.id), unread: out.unread.length, waiting: out.waiting.length, sources: out.health.map((h) => `${h.name}:${h.n}`) }].slice(-120));
+  save('data/state/runs.json', [...runs, { on: today, open: out.open, found: out.found, fresh: out.fresh, reads: out.reads, calls: out.calls, usd: wallet.run.usd, searches: wallet.run.searches, models: wallet.run.models, searched: Boolean(out.searched), busy: Boolean(reader.st.busy && out.waiting.length), added: out.added.map((c) => c.id), changed: out.changed.map((c) => c.id), removed: out.removed.map((c) => c.id), unread: out.unread.length, waiting: out.waiting.length, queue: out.queue ?? {}, opened: out.opened, sources: out.health.map((h) => `${h.name}:${h.n}`) }].slice(-120));
   const lf = f('data/log.md'); fs.writeFileSync(lf, `${report(out)}\n${fs.existsSync(lf) ? fs.readFileSync(lf, 'utf8') : ''}`.slice(0, 200_000));
   if (notifyFile) fs.writeFileSync(notifyFile, JSON.stringify(notice(out)));
   log.log(`[contests] 終わり：募集中${out.open}・足した${out.added.length}・変えた${out.changed.length}・外した${out.removed.length}・AI ${out.calls}回・${usd(out.cost.usd)}・持ちこし${out.waiting.length}`);
@@ -170,7 +193,7 @@ export function report(o) {
   for (const c of o.changed) L.push(`- 変えた：${c.name}（${c.what}）`);
   for (const c of o.removed) L.push(`- 外した：${c.id}（${c.why}）`);
   for (const c of o.unread) L.push(`- 確かめられなかった（一覧はそのまま）：${c.id}（${c.why}）`);
-  if (o.waiting.length) L.push(`- 次に持ちこし：${o.waiting.length}件`, ...o.waiting.slice(0, 20).map((u) => `  - ${u}`));
+  if (o.waiting.length) L.push(`- 次に持ちこし：${o.waiting.length}件（${Object.entries(o.queue ?? {}).map(([k, v]) => `${k} ${v}`).join('、')}）`, ...o.waiting.slice(0, 20).map((u) => `  - ${u}`));
   const s = o.skipped.filter((x) => x.music); if (s.length) L.push(`- のせなかったもの（音楽の手がかりがあるもの）：${s.length}件`, ...s.map((x) => `  - ${x.title} ${x.url}\n    - ${x.why.join(' / ')}`));
   if (o.skipped.length > s.length) L.push(`- ほかに、音楽の手がかりがないもの：${o.skipped.length - s.length}件`);
   L.push(`- 探した場所：${o.health.map((h) => `${h.name} ${h.error ? `×（${h.error}）` : `${h.n}件`}`).join('、')}`, '');

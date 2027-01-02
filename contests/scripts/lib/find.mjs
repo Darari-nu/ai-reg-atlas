@@ -13,7 +13,7 @@ const walk = (x, f) => { if (Array.isArray(x)) x.forEach((y) => walk(y, f)); els
 const isOff = (u, conf) => { const h = new URL(u).hostname.replace(/^www\./, ''); return !conf.notOfficial.some((d) => h === d || h.endsWith(`.${d}`)); };
 const OFFICIAL_TEXT = /official|公式|主催者|競賽官網|官網|官网|official source|apply on|공식|원문|visit|website|応募/i;
 
-export async function find({ net, conf, today, seenItems = {}, log = console, maxItems = 40 }) {
+export async function find({ net, conf, today, seenItems = {}, log = console, maxItems = 30 }) {
   const leads = new Map(); const health = [];
   const add = (src, u, o) => {
     const url = u && tidy(u); if (!url || !isOff(url, conf)) return false;
@@ -23,9 +23,8 @@ export async function find({ net, conf, today, seenItems = {}, log = console, ma
     leads.set(k, e); return true;
   };
   const alive = (text) => { const d = datesIn(text, today); return !d.length || d.some((x) => x.date >= today); };
-  let opened = 0;
   for (const s of conf.lists) {
-    let n = 0;
+    let n = 0; let opened = 0; let looked = 0; // 開く数の上限は、まとめサイトごと（1つのサイトで使い切って、ほかが0件にならないように）
     try {
       if (s.type === 'board') {
         walk(JSON.parse(await net.text(s.url)), (x) => {
@@ -35,7 +34,7 @@ export async function find({ net, conf, today, seenItems = {}, log = console, ma
       } else if (s.type === 'rss') {
         for (const m of (await net.text(s.url)).matchAll(/<item\b[\s\S]*?<\/item>/gi)) {
           const g = (t) => unescapeHtml((new RegExp(`<${t}\\b[^>]*>(?:\\s*<!\\[CDATA\\[)?([\\s\\S]*?)(?:\\]\\]>\\s*)?</${t}>`, 'i').exec(m[0])?.[1] ?? '').trim());
-          const text = `${g('title')} ${g('description')}`; const u = g('link'); if (!AI.test(text) || !MUSIC.test(`${text} 映像`) || !alive(text) || opened >= maxItems) continue;
+          const text = `${g('title')} ${g('description')}`; const u = g('link'); looked++; if (!AI.test(text) || !MUSIC.test(`${text} 映像`) || !alive(text) || opened >= maxItems) continue;
           const done = seenItems[u]; let off = done?.url; if (!done) { opened++; off = await official(net, u, conf); if (off !== undefined) seenItems[u] = { url: off, on: today }; }
           if (off && add(s.name, off, { title: g('title'), text })) n++;
         }
@@ -45,13 +44,14 @@ export async function find({ net, conf, today, seenItems = {}, log = console, ma
           const text = `${l.text} ${l.near}`;
           if (s.type === 'links') { if (site(l.url) !== own && AI.test(text) && alive(l.near) && add(s.name, l.url, { title: l.text, text: l.near })) n++; } else if (new RegExp(s.item).test(tidy(l.url) ?? '') && alive(l.near)) items.set(tidy(l.url), { text, title: l.text });
         }
+        looked = p.links.filter((l) => s.item && new RegExp(s.item).test(tidy(l.url) ?? '')).length || /(?:共有|共|有)\s*0\s*(?:項|件)|0 results/.test(p.text);
         for (const [u, x] of items) {
-          const done = seenItems[u]; if (!done && opened >= maxItems) break;
+          const done = seenItems[u]; if (!done && opened >= maxItems) continue;
           let off = done?.url; if (!done) { opened++; off = await official(net, u, conf); if (off !== undefined) seenItems[u] = { url: off, on: today }; }
           if (off && add(s.name, off, x)) n++;
         }
       }
-      if (!n) throw new Error('1件も見つからない（ページの形が変わったかもしれない）');
+      if (!n && !looked) throw new Error('1件も見つからない（ページの形が変わったかもしれない）');
       health.push({ name: s.name, n });
     } catch (e) { health.push({ name: s.name, n: 0, error: e.message }); log.warn(`[contests] 探せない：${s.name}（${e.message}）`); }
   }

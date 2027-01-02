@@ -706,24 +706,17 @@
   "title": "HKUST AI Music Festival - FilmFreeway",
   "url": "https://filmfreeway.com/HKUST-AI-Music"
  },
- "fairovision.com/ai-music-contest": {
-  "on": "2027-01-02",
-  "why": "ページと合わない文：確認したページに記載がありません。 → ページには参加条件、料金、AIの利用、締め切りなどがはっきり書かれています。",
-  "retry": 27,
-  "title": "Free AI Music Contest 2027: Enter from Any Country",
-  "url": "https://fairovision.com/ai-music-contest"
- },
  "chinesemusic.ai/en": {
   "on": "2027-01-02",
   "why": "host は1〜40文字",
-  "retry": 27,
+  "retry": 0,
   "title": "1st Huayun Intelligent Music Festival & 1st North American Chinese AI Music Cont",
   "url": "https://chinesemusic.ai/en/"
  },
  "news.sina.com.cn/sx/2026-12-21/detail-inkewkky3095108.shtml": {
   "on": "2027-01-02",
   "why": "ページと合わない文：音楽映像は、オリジナルか許諾を得た音楽で作る必要があります。 → ページには、オリジナルか許諾を得た音楽で作った完成した音楽映像を募集すると書いてあります。これは合っています。",
-  "retry": 27,
+  "retry": 0,
   "title": "AI乐之城首届AI音乐创作大会",
   "url": "https://news.sina.com.cn/sx/2026-12-21/detail-inkewkky3095108.shtml"
  },
@@ -737,196 +730,196 @@
  "aitop100.cn/infomation/details/35140.html": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "HappyShrimp×MVLAND「音画无界」AIMV大赛",
   "url": "https://www.aitop100.cn/infomation/details/35140.html"
  },
  "xiangkuoai.com/activity/2": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "「声绘恩施·智创乐章」象括AI AIMV创作大赛",
   "url": "https://xiangkuoai.com/activity/2/"
  },
  "runninghub.cn/mv/site": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "网易云音乐×RunningHub「AI音乐影像大赛」",
   "url": "https://www.runninghub.cn/mv/site/"
  },
  "trendatai.com/en/nexmuse-ai-music-video-contest-2027-en": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "NEXMUSE AI Music Video Contest 2027",
   "url": "https://trendatai.com/en/nexmuse-ai-music-video-contest-2027-en/"
  },
  "spettacolo.eu/primo-maggio-2027-iscrizioni-1mnext-concertone": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "1MNEXT 2027 (Primo Maggio, Rome)",
   "url": "https://www.spettacolo.eu/primo-maggio-2027-iscrizioni-1mnext-concertone/"
  },
  "sankyungilbo.com/news/articleview.html?idxno=543598": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
   "url": "https://www.sankyungilbo.com/news/articleView.html?idxno=543598"
  },
  "synthalia.net": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "Synthalia 2027",
   "url": "https://www.synthalia.net/"
  },
  "vi-control.net/community/threads/fairovision-a-global-contest-for-ai-generated-music.171995": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "FairoVision a global contest for AI-generated music",
   "url": "https://vi-control.net/community/threads/fairovision-a-global-contest-for-ai-generated-music.171995/"
  },
  "jiemian.com/article/15469932.html": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "“AI乐之城”首届AI音乐创作大会启动|界面新闻",
   "url": "https://www.jiemian.com/article/15469932.html"
  },
  "tech.ifeng.com/c/8z2ijzhqgkm": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "“AI乐之城”首届AI音乐创作大会启动_凤凰网",
   "url": "https://tech.ifeng.com/c/8z2IJzhQgKm"
  },
  "cn.geceo.com/hangye/156488.html": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "“AI乐之城”首届AI音乐创作大会启动-资讯中国",
   "url": "https://cn.geceo.com/hangye/156488.html"
  },
  "laurelume.com/ai-video-contests/music-videos": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "AI Music Video Contests",
   "url": "https://laurelume.com/ai-video-contests/music-videos"
  },
  "screenweaver.ai/zh/nexmuse-ai-music-video-contest": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "NEXMUSE 2027 AI 音乐视频大赛获奖指南",
   "url": "https://www.screenweaver.ai/zh/nexmuse-ai-music-video-contest"
  },
  "pixai.art/ja/contest/pixai-newyear-mv-2027": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "PixAI 新春MV リリース記念創作コンテスト：一富士二鷹三茄子!",
   "url": "https://pixai.art/ja/contest/pixai-newyear-mv-2027"
  },
  "getnews.co.kr/news/articleview.html?idxno=890407": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "진도신비의바닷길축제, AI 창작 노래 영상 공모전…내년 2월까지 작품 접수",
   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890407"
  },
  "chinesemusic.ai/zh-tw/register": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "報名表 · 首屆華韻智能音樂節暨首屆北美智能華韻大賽 2026–2027 · ChineseMusic.AI",
   "url": "https://chinesemusic.ai/zh-TW/register/"
  },
  "jiemian.com/article/15448747.html": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "“AI乐之城”中国AI音乐创作大会 共创会在京举行|界面新闻",
   "url": "https://www.jiemian.com/article/15448747.html"
  },
  "cn.chinadaily.com.cn/a/202606/09/ws6a27c5b1a310942cc49b0d0c.html": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "总奖金100万元 网易云音乐第2届百万奖金AI音乐创作大赛正式启动 - 中国日报网",
   "url": "https://cn.chinadaily.com.cn/a/202606/09/WS6a27c5b1a310942cc49b0d0c.html"
  },
  "xyxww.com.cn/jhtml/chanjing/108051.html": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "“AI乐之城”中国AI音乐创作大会 共创会在京举行_产经_资讯频道",
   "url": "https://www.xyxww.com.cn/jhtml/chanjing/108051.html"
  },
  "tech.ifeng.com/c/8ysngowsmua": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "“AI乐之城”中国AI音乐创作大会 共创会在京举行_凤凰网",
   "url": "https://tech.ifeng.com/c/8ysNGowSMUA"
  },
  "baike.baidu.com/item/%e2%80%9cai%e4%b9%90%e4%b9%8b%e5%9f%8e%e2%80%9d%e4%b8%ad%e5%9b%bdai%e9%9f%b3%e4%b9%90%e5%88%9b%e4%bd%9c%e5%a4%a7%e4%bc%9a/70125221": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "“AI乐之城”中国AI音乐创作大会_百度百科",
   "url": "https://baike.baidu.com/item/%E2%80%9CAI%E4%B9%90%E4%B9%8B%E5%9F%8E%E2%80%9D%E4%B8%AD%E5%9B%BDAI%E9%9F%B3%E4%B9%90%E5%88%9B%E4%BD%9C%E5%A4%A7%E4%BC%9A/70125221"
  },
  "aitop100.cn/infomation/details/30159.html": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "AIGC大赛：音纪元-全国AI歌曲创作大赛，总奖金30万！-AITOP100,AI资讯",
   "url": "https://www.aitop100.cn/infomation/details/30159.html"
  },
  "zinstrel.com/features/ai-music-contests": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "It’s Always AI Music Contest Season",
   "url": "https://zinstrel.com/features/ai-music-contests"
  },
  "news.sina.cn/sx/2026-12-21/detail-inkewkky3095108.d.html?vt=4": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "“AI乐之城”首届AI音乐创作大会启动|“十五五”规划|学习强国|AI音频生成|中央|总台_手机新浪网",
   "url": "https://news.sina.cn/sx/2026-12-21/detail-inkewkky3095108.d.html?vt=4"
  },
  "chinesemusic.ai/register": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "报名表 · 首届华韵智能音乐节暨首届北美智能华韵大赛 2026–2027 · ChineseMusic.AI",
   "url": "https://chinesemusic.ai/register/"
  },
  "chinesemusic.ai/zh-cn": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "首届华韵智能音乐节 暨首届北美智能华韵大赛 2026–2027 · ChineseMusic.AI",
   "url": "https://chinesemusic.ai/zh-cn/"
  },
  "chinesemusic.ai": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "首届华韵智能音乐节 暨首届北美智能华韵大赛 2026–2027 · ChineseMusic.AI",
   "url": "https://chinesemusic.ai/"
  },
  "meiweb.it/rete-dei-festival/nascono-gli-italian-ai-music-awards-il-primo-premio-italiano-per-la-musica-creata-con-lintelligenza-artificiale": {
   "on": "2027-01-02",
   "why": "次に持ちこし",
-  "retry": 1,
+  "retry": 0,
   "title": "NASCONO GLI ITALIAN AI MUSIC AWARDS, IL PRIMO PREMIO ITALIANO PER LA MUSICA CREA",
   "url": "https://meiweb.it/rete-dei-festival/nascono-gli-italian-ai-music-awards-il-primo-premio-italiano-per-la-musica-creata-con-lintelligenza-artificiale/"
  }

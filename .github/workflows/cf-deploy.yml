@@ -14,12 +14,12 @@ name: cf-deploy
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ["daily-pipeline", "weekly-digest", "kaizen-weekly"]
+    workflows: ["daily-pipeline", "weekly-digest", "kaizen-weekly", "contests-weekly"]
     types: [completed]
   # AIカイゼンのページを手で直したとき・取り下げたとき（自動の分は上の workflow_run が引きつぐ）
   push:
     branches: [main]
-    paths: ["kaizen/public/**"]
+    paths: ["kaizen/public/**", "contests/public/**"]
 
 permissions:
   contents: read
@@ -56,6 +56,7 @@ jobs:
           mkdir -p deploy_atlas/atlas
           cp -r dist/. deploy_atlas/atlas/
           cp -r kaizen/public deploy_atlas/kaizen # darari-nu.com/kaizen/（できあがりを写すだけ）
+          cp -r contests/public deploy_atlas/ai-music-contests # darari-nu.com/ai-music-contests/（同じく写すだけ）
 
       # wrangler-action@v3 は古い wrangler 3.90.0 を入れた上に APIトークンを渡し損ねて
       # 9106(認証ヘッダ無し)で落ちたため、ローカルの scripts/deploy-cloudflare.sh と同じく

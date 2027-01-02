@@ -1,8 +1,4 @@
 {
- "https://aifilmcontests.com/contests/closing-soon": {
-  "url": "https://www.ruminatex.com/",
-  "on": "2027-01-02"
- },
  "https://aifilmcontests.com/contests/higgsfield-arena-zero-2027": {
   "url": "https://higgsfield.ai/contests/arena-zero",
   "on": "2027-01-02"
@@ -109,18 +105,6 @@
  },
  "https://aifilmcontests.com/contests/upstream-ai-short-film-festival-2027": {
   "url": "https://upstreamfilmfest.wixsite.com/upstream",
-  "on": "2027-01-02"
- },
- "https://aifilmcontests.com/contests/cash-prizes": {
-  "url": "https://www.ruminatex.com/",
-  "on": "2027-01-02"
- },
- "https://aifilmcontests.com/contests/student": {
-  "url": "https://www.ruminatex.com/",
-  "on": "2027-01-02"
- },
- "https://aifilmcontests.com/contests/new": {
-  "url": "https://www.ruminatex.com/",
   "on": "2027-01-02"
  },
  "https://aifilmcontests.com/contests/napoli-ai-film-festival-2027": {

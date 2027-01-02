@@ -6,10 +6,10 @@
   {"name": "theailiveshow", "type": "links", "url": "https://theailiveshow.com/events"},
   {"name": "vidfare", "type": "links", "url": "https://vidfare.com/ai-video-contests"},
   {"name": "kajimelo", "type": "links", "url": "https://kajimelo.com/ai-film-festivals"},
-  {"name": "aifilmcontests（無料）", "type": "items", "url": "https://aifilmcontests.com/contests/free", "item": "^https://aifilmcontests\\.com/contests?/(?!free|paid)[^/?#]+$"},
-  {"name": "aifilmcontests（MV）", "type": "items", "url": "https://aifilmcontests.com/categories/music-video", "item": "^https://aifilmcontests\\.com/contests?/(?!free|paid)[^/?#]+$"},
+  {"name": "aifilmcontests（無料）", "type": "items", "url": "https://aifilmcontests.com/contests/free", "item": "^https://aifilmcontests\\.com/contests?/(?!free|paid|closing-soon|cash-prizes|student|new)[^/?#]+$"},
+  {"name": "aifilmcontests（MV）", "type": "items", "url": "https://aifilmcontests.com/categories/music-video", "item": "^https://aifilmcontests\\.com/contests?/(?!free|paid|closing-soon|cash-prizes|student|new)[^/?#]+$"},
   {"name": "jackrighteous（AI音楽の暦）", "type": "links", "url": "https://jackrighteous.com/pages/ai-music-awards-competitions-calendar"},
-  {"name": "aimusic.events", "type": "items", "url": "https://aimusic.events/opportunities", "item": "^https://aimusic\\.events/opportunities/[^/?#]+$"},
+  {"name": "aimusic.events", "type": "items", "url": "https://aimusic.events/deadlines", "item": "^https://aimusic\\.events/opportunities/[^/?#]+$"},
   {"name": "bhuntr（AI）", "type": "items", "url": "https://bhuntr.com/tw/category/AI%20%E7%94%9F%E6%88%90", "item": "^https://bhuntr\\.com/tw/competitions/[^/?#]+$"},
   {"name": "bhuntr（作詞作曲）", "type": "items", "url": "https://bhuntr.com/tw/category/%E8%A9%9E%E6%9B%B2%E5%89%B5%E4%BD%9C", "item": "^https://bhuntr\\.com/tw/competitions/[^/?#]+$"},
   {"name": "koubo（作詞・作曲）", "type": "items", "url": "https://koubo.jp/category/music/all", "item": "^https://koubo\\.jp/contest/\\d+$"},
@@ -25,6 +25,6 @@
   {"name": "フランス語", "lang": "French", "country": "FR", "query": "concours musique intelligence artificielle {year} appel à candidatures gratuit chanson IA"},
   {"name": "スペイン語・ポルトガル語", "lang": "Spanish, then Portuguese", "country": "ES", "query": "concurso canciones inteligencia artificial {year} bases participación gratuita música IA"}
  ]},
- "notOfficial": ["junyeo217.github.io", "githubusercontent.com", "theailiveshow.com", "vidfare.com", "kajimelo.com", "aifilmcontests.com", "aimusic.events", "bhuntr.com", "koubo.jp", "run-digital.com", "jackrighteous.com", "wevity.com", "thinkyou.co.kr", "all-con.co.kr", "linkareer.com", "prtimes.jp", "prtimes.com", "bit.ly", "t.co", "tinyurl.com", "goo.gl", "lnkd.in", "forms.gle", "google.com", "notion.site", "claude.ai", "youtube.com", "youtu.be", "instagram.com", "facebook.com", "x.com", "twitter.com", "tiktok.com", "threads.net", "linkedin.com", "discord.gg", "discord.com", "line.me", "naver.com", "kakao.com", "typeform.com", "github.com", "apple.com", "spotify.com", "wikipedia.org", "reddit.com", "forbes.com", "forbesjapan.com", "musicbusinessworldwide.com", "mubert.com", "amazon.com", "soundcloud.com", "medium.com"],
+ "notOfficial": ["junyeo217.github.io", "githubusercontent.com", "theailiveshow.com", "vidfare.com", "kajimelo.com", "aifilmcontests.com", "aimusic.events", "bhuntr.com", "koubo.jp", "run-digital.com", "jackrighteous.com", "wevity.com", "thinkyou.co.kr", "all-con.co.kr", "linkareer.com", "prtimes.jp", "prtimes.com", "bit.ly", "t.co", "tinyurl.com", "goo.gl", "lnkd.in", "forms.gle", "google.com", "notion.site", "claude.ai", "youtube.com", "youtu.be", "instagram.com", "facebook.com", "x.com", "twitter.com", "tiktok.com", "threads.net", "linkedin.com", "discord.gg", "discord.com", "line.me", "naver.com", "kakao.com", "typeform.com", "github.com", "apple.com", "spotify.com", "wikipedia.org", "reddit.com", "forbes.com", "forbesjapan.com", "musicbusinessworldwide.com", "mubert.com", "amazon.com", "soundcloud.com", "medium.com", "laurelume.com", "zinstrel.com", "screenweaver.ai", "trendatai.com", "baike.baidu.com", "vi-control.net", "ruminatex.com"],
  "cannotRead": {"filmfreeway.com": "応募サイト。プログラムでは読めず、ほとんど有料", "festhome.com": "応募サイト。参加費はスクリプトの中にあり、ほとんど有料", "filmmakers.festhome.com": "同上"}
 }

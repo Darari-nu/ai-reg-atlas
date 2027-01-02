@@ -143,7 +143,7 @@
     "SNSの公開投稿のリンク"
    ],
    "works": "existing",
-   "works_note": "2026年3月1日よりあとに完成した作品が対象です。公開ずみでも出せます。",
+   "works_note": "2026年3月1日以降に完成した作品が対象です。公開ずみでも出せます。",
    "ai_basis": "AI MV部門があります。Flick以外のツールで作ったものも出せます。",
    "fee": "free",
    "public": "required",
@@ -406,6 +406,37 @@
    "rights": "記載なし。受賞作は、祭りと観光の宣伝に使われる予定です。",
    "url": "https://www.jindo.go.kr/home/board/B0016.cs?m=22&act=read&articleId=200277",
    "link_label": "珍島郡の公式案内（韓国語）",
+   "checked": "2027-01-02",
+   "link_type": "official"
+  },
+  {
+   "id": "fairovision-2027",
+   "name": "FairoVision 2027",
+   "host": "FairoVision",
+   "country": "オランダ",
+   "kind": [
+    "song"
+   ],
+   "deadline": "2027-02-28T23:59:00+09:00",
+   "time_stated": false,
+   "prize_short": "現金なし（紹介と称号）",
+   "prize": "現金の賞はありません。優勝すると、サイトやSNSでの紹介と「FairoVision Winner 2027」の称号がもらえます。上位3人には協賛会社の賞もあります。",
+   "submit": [
+    "Suno、Mureka、ElevenLabs Musicで作った曲の公開リンク",
+    "サイトの会員登録"
+   ],
+   "works": "existing",
+   "works_note": "1アーティスト1曲です。カバー曲は出せません。",
+   "ai_basis": "AIで作った曲のためのコンテストです。",
+   "fee": "free",
+   "public": "required",
+   "public_note": "曲の公開リンクが必要です。審査のあと、サイトでも公開されます。",
+   "paid_plan": "unstated",
+   "japan": "yes",
+   "japan_note": "どの国からも応募できます。",
+   "rights": "権利は本人に残ります。応募はあとから取り下げられます。",
+   "url": "https://fairovision.com/ai-music-contest",
+   "link_label": "公式の応募案内（英語）",
    "checked": "2027-01-02",
    "link_type": "official"
   }
